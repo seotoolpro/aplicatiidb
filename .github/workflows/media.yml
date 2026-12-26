@@ -86,7 +86,8 @@ jobs:
       - name: Texte în română (Gemini)
         continue-on-error: true
         env:
-          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          # cheie separată, dintr-un proiect Gemini FĂRĂ facturare (nivel gratuit)
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY_GRATUIT }}
         run: python3 build/texte.py --fapte media/data/fapte.json --out media/data/texte.json --max 3000 --minutes 100
 
       - name: Fișiere pe aplicație
