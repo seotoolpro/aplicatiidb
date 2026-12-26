@@ -5,7 +5,6 @@
 """
 import argparse, json, os, re, sys, time, urllib.request
 
-API = 'https://models.github.ai/inference/chat/completions'
 MODELS = ['openai/gpt-4.1', 'openai/gpt-4.1-mini']
 PRET = {'g': 'gratuită', 'f': 'are variantă gratuită, cu funcții plătite', 'p': 'cu plată'}
 OSN = {'W': 'Windows', 'm': 'Mac', 'l': 'Linux', 'a': 'Android', 'i': 'iPhone/iPad', 'w': 'web (browser)'}
@@ -31,22 +30,38 @@ def clean(f):
     return {k: v for k, v in f.items() if v not in (None, '', [], {})}
 
 
+ENDPOINTS = [('https://models.github.ai/inference/chat/completions', lambda m: m,
+              {'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'}),
+             ('https://models.inference.ai.azure.com/chat/completions', lambda m: m.split('/')[-1], {'Accept': 'application/json'})]
+
+
 def ask(model, facts, token):
-    body = {'model': model, 'temperature': 0.3, 'response_format': {'type': 'json_object'},
-            'messages': [{'role': 'system', 'content': SYS},
-                         {'role': 'user', 'content': 'FAPTE:\n' + json.dumps(facts, ensure_ascii=False) + '\n\n' + FORMAT}]}
-    rq = urllib.request.Request(API, data=json.dumps(body).encode(), method='POST', headers={
-        'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'Accept': 'application/json'})
-    with urllib.request.urlopen(rq, timeout=120) as r:
-        raw = r.read().decode('utf-8', 'replace')
-    try:
-        c = json.loads(raw)['choices'][0]['message']['content']
-    except Exception:
-        raise ValueError('răspuns API neașteptat: ' + raw[:300])
-    m = re.search(r'\{.*\}', c or '', re.S)
-    if not m:
-        raise ValueError('fără JSON în răspuns: ' + (c or '')[:300])
-    return json.loads(m.group(0))
+    last = None
+    for url, mname, hdr in ENDPOINTS:
+        body = {'model': mname(model), 'temperature': 0.3, 'response_format': {'type': 'json_object'},
+                'messages': [{'role': 'system', 'content': SYS},
+                             {'role': 'user', 'content': 'FAPTE:\n' + json.dumps(facts, ensure_ascii=False) + '\n\n' + FORMAT}]}
+        rq = urllib.request.Request(url, data=json.dumps(body).encode('utf-8'), method='POST', headers={
+            'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json',
+            'User-Agent': 'AplicatiiDB-catalog/1.0', **hdr})
+        try:
+            with urllib.request.urlopen(rq, timeout=120) as r:
+                raw, code, ctype = r.read().decode('utf-8', 'replace'), r.status, r.headers.get('Content-Type')
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                raise
+            last = '%s HTTP %s %s' % (url, e.code, e.read().decode('utf-8', 'replace')[:200])
+            continue
+        try:
+            c = json.loads(raw)['choices'][0]['message']['content']
+        except Exception:
+            last = '%s %s %s răspuns: %s' % (url, code, ctype, raw[:200])
+            continue
+        m = re.search(r'\{.*\}', c or '', re.S)
+        if not m:
+            raise ValueError('fără JSON în răspuns: ' + (c or '')[:300])
+        return json.loads(m.group(0))
+    raise ValueError(last)
 
 
 def check(t, name):
