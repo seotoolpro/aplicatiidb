@@ -100,7 +100,7 @@
   }
   function ownBlock(list, title) {
     return '<section class="wrap sec"><div class="own"><div class="sh"><div><h2>' + (title || ' Aplicațiile noastre pentru Mac') + '</h2><p>Gratuite, native, făcute în România de echipa SEO Tool Pro.</p></div><a href="https://www.seotoolpro.ro/#aplicatii" rel="noopener">Toate →</a></div><div class="own-g">' +
-      list.map(function (o) { return '<a class="oc" href="' + o.u + '" rel="noopener"><b><i style="background:linear-gradient(135deg,' + tint(o.n) + ',#111827)">' + esc(o.n.charAt(0)) + '</i>' + esc(o.n) + '</b><p>' + esc(o.d) + '</p></a>'; }).join('') + '</div></div></section>';
+      list.map(function (o) { return '<a class="oc" href="' + o.u + '" rel="noopener"><b><i style="--t:' + tint(o.n) + '">' + esc(o.n.charAt(0)) + '</i>' + esc(o.n) + '</b><p>' + esc(o.d) + '</p></a>'; }).join('') + '</div></div></section>';
   }
   function crumbs(items) {
     return '<nav class="crumbs" aria-label="Navigare">' + items.map(function (x, k) { return (k ? SVG.chev : '') + (x[1] ? '<a href="' + x[1] + '">' + esc(x[0]) + '</a>' : '<span>' + esc(x[0]) + '</span>'); }).join('') + '</nav>';

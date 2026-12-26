@@ -4,12 +4,12 @@
 <head>
 <meta charset='UTF-8'/>
 <meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
-<meta content='#090b12' name='theme-color'/>
+<meta content='#f5f6fa' name='theme-color'/>
 <meta content='noindex,nofollow' name='robots'/>
 <meta content='light dark' name='color-scheme'/>
 <script>//<![CDATA[
 (function(){var r=document.documentElement,t=null;try{t=localStorage.getItem('adb-theme')}catch(e){}
-r.setAttribute('data-theme',t==='light'||t==='dark'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+r.setAttribute('data-theme',t==='dark'?'dark':'light');
 if(/\/p\/(aplicatie|exploreaza|ai|alternative)\.html$/.test(location.pathname))r.classList.add('app-page');})();
 //]]></script>
 <b:include data='blog' name='all-head-content'/>
