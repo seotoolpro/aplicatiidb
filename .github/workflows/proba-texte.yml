@@ -30,6 +30,13 @@ jobs:
           path: probe
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
+      - name: Diagnostic GitHub Models
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -sS -i https://models.github.ai/catalog/models -H "Authorization: Bearer $GITHUB_TOKEN" | head -c 600; echo
+          echo ----
+          curl -sS -i -X POST https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" -d '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Spune salut"}]}' | head -c 1200; echo
       - name: Texte de probă
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
