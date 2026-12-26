@@ -237,6 +237,8 @@
       if (!m) { box.innerHTML = ''; return; }
       var shots = (m.s || []).map(function (x) { return { u: /^https?:/.test(x.u) ? x.u : base + x.u, w: x.w, h: x.h }; }).filter(function (x) {
         // de pe Wikimedia păstrăm doar capturi de ecran, nu fotografii (clădiri, oameni)
+        // poza site-ului nu arată aplicația: o afișăm doar dacă e captură reală
+        if (m.src === 'site' || m.src === 'og') return false;
         return m.src !== 'wikipedia' || /screen|shot|captur/i.test(x.u) || /\.png(\?|$)/i.test(x.u.split('?')[0]);
       }), h = '';
       if (shots.length) {
