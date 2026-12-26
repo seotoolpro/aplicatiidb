@@ -1,22 +1,19 @@
 """Construiește tema mică + fișierele CDN (cdn/adb.js, cdn/adb.css).
 
-python3 tema/build.py            -> reconstruiește cu versiunea curentă
-python3 tema/build.py --release  -> crește versiunea (v1 -> v2) pentru o publicare nouă
-După --release: commit, `git tag vN`, push cu tag, apoi urci tema (doar dacă s-a schimbat).
+python3 tema/build.py  -> reconstruiește tema și cdn/
+Fișierele se servesc din ramura main prin jsDelivr. După push, golește cache-ul jsDelivr:
+  https://purge.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/adb.js
+  https://purge.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/adb.css
+Tema trebuie urcată din nou doar dacă se schimbă tema.tpl.xml sau CSS-ul de bază.
 """
 import re, os, sys, subprocess
 B = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(B)
 ESB = f'{R}/node_modules/.bin/esbuild'
 subprocess.run(['python3', '-I', R + '/build/gen.py'], check=True)
 
-VF = f'{R}/cdn/VERSION'
 os.makedirs(f'{R}/cdn', exist_ok=True)
-ver = int(open(VF).read().strip()) if os.path.exists(VF) else 0
-if '--release' in sys.argv or ver == 0:
-    ver += 1
-    open(VF, 'w').write(f'{ver}\n')
-V = f'v{ver}'
-CDN = f'https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@{V}/cdn/'
+V = 'main'
+CDN = 'https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/'
 
 css = open(f'{B}/tema.css').read(); js = open(f'{B}/tema.js').read()
 tpl = open(f'{B}/tema.tpl.xml').read(); data = open(f'{R}/build/date.js').read()
