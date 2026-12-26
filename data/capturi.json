@@ -1647,11 +1647,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/teams.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/teams.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "openscad",
@@ -1703,11 +1705,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/notion.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/notion.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "proton-mail",
@@ -2300,11 +2304,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/adobe-reader.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/adobe-reader.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "mkvtoolnix",
@@ -2874,11 +2880,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/figma.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/figma.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "copyq",
@@ -3251,11 +3259,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/opera-gx.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/opera-gx.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "ferdium",
@@ -3558,11 +3568,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/snes9x.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/snes9x.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "standard-notes",
@@ -4297,11 +4309,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/canva.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/canva.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "zulip",
@@ -4644,11 +4658,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/cleanshot.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/cleanshot.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "capcut",
@@ -4767,11 +4783,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/rectangle.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/rectangle.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "stats",
@@ -4779,11 +4797,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/stats.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/stats.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bluej",
@@ -4912,11 +4932,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/orbstack.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/orbstack.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "flutter",
@@ -4963,11 +4985,13 @@
 "src": "site",
 "shots": [
 {
-"u": "probe/site/cloudflare-warp.jpg",
-"w": 1366,
-"h": 854
+"u": "shots/cloudflare-warp.webp",
+"w": 1280,
+"h": 800
 }
-]
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "maccy",
@@ -5109,7 +5133,15 @@
 "i": "net-sdk",
 "n": ".NET SDK",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/net-sdk.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "keka",
@@ -5142,13 +5174,29 @@
 "i": "nordvpn",
 "n": "NordVPN",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/nordvpn.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "alt-tab",
 "n": "AltTab",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/alt-tab.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "reaper",
@@ -5224,7 +5272,15 @@
 "i": "betterdisplay",
 "n": "BetterDisplay",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/betterdisplay.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "ghostty",
@@ -5359,7 +5415,15 @@
 "i": "shutter-encoder",
 "n": "Shutter Encoder",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/shutter-encoder.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "mullvad",
@@ -5379,7 +5443,15 @@
 "i": "karabiner-elements",
 "n": "Karabiner-Elements",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/karabiner-elements.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "the-unarchiver",
@@ -5421,7 +5493,15 @@
 "i": "hammerspoon",
 "n": "Hammerspoon",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hammerspoon.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "utm",
@@ -5481,7 +5561,15 @@
 "i": "appcleaner",
 "n": "AppCleaner",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/appcleaner.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "proton-pass",
@@ -5572,7 +5660,15 @@
 "i": "logi-options",
 "n": "Logi Options+",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/logi-options.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "olive",
@@ -5590,7 +5686,15 @@
 "i": "balena-etcher",
 "n": "balenaEtcher",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/balena-etcher.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "chromium",
@@ -5644,7 +5748,15 @@
 "i": "mos",
 "n": "Mos",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mos.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dolphin-emulator",
@@ -5694,13 +5806,29 @@
 "i": "warp",
 "n": "Warp",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/warp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "monitorcontrol",
 "n": "MonitorControl",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/monitorcontrol.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tableplus",
@@ -5733,13 +5861,29 @@
 "i": "whisky",
 "n": "Whisky",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/whisky.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "shottr",
 "n": "Shottr",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/shottr.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "github-desktop",
@@ -5786,7 +5930,15 @@
 "i": "rancher-desktop",
 "n": "Rancher Desktop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/rancher-desktop.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tor-browser-launcher",
@@ -5804,7 +5956,15 @@
 "i": "ollama",
 "n": "Ollama",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ollama.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "easy-effects",
@@ -5934,7 +6094,15 @@
 "i": "lulu",
 "n": "LuLu",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lulu.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wine",
@@ -6062,13 +6230,29 @@
 "i": "sourcetree",
 "n": "Sourcetree",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/sourcetree.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "malwarebytes",
 "n": "Malwarebytes",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/malwarebytes.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "clamui",
@@ -6193,7 +6377,15 @@
 "i": "bettertouchtool",
 "n": "BetterTouchTool",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bettertouchtool.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "anaconda",
@@ -6279,7 +6471,15 @@
 "i": "onyx",
 "n": "OnyX",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/onyx.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "virtualbox",
@@ -6348,7 +6548,15 @@
 "i": "lm-studio",
 "n": "LM Studio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lm-studio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "parabolic",
@@ -6381,7 +6589,15 @@
 "i": "kiro",
 "n": "Kiro",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/kiro.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "remmina",
@@ -6428,13 +6644,22 @@
 "i": "skim",
 "n": "Skim",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "jetbrains",
 "n": "JetBrains Toolbox",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/jetbrains.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "foliate",
@@ -6533,7 +6758,15 @@
 "i": "macwhisper",
 "n": "MacWhisper",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/macwhisper.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dolphin",
@@ -6588,7 +6821,15 @@
 "i": "macs-fan-control",
 "n": "Macs Fan Control",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/macs-fan-control.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "zeal",
@@ -6655,7 +6896,15 @@
 "i": "fl-studio",
 "n": "FL Studio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/fl-studio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "betterbird",
@@ -6678,7 +6927,15 @@
 "i": "github-copilot",
 "n": "GitHub Copilot",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/github-copilot.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "azahar",
@@ -6711,7 +6968,15 @@
 "i": "netnewswire",
 "n": "NetNewsWire",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/netnewswire.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "file-roller",
@@ -6729,7 +6994,15 @@
 "i": "clipy",
 "n": "Clipy",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/clipy.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "duckstation",
@@ -6747,13 +7020,29 @@
 "i": "orion-browser",
 "n": "Orion Browser",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/orion-browser.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "espanso",
 "n": "Espanso",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/espanso.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "steam-link",
@@ -6819,7 +7108,15 @@
 "i": "downie",
 "n": "Downie",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/downie.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gwenview",
@@ -6949,7 +7246,15 @@
 "i": "istat-menus",
 "n": "iStat Menus",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/istat-menus.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "losslesscut",
@@ -7006,7 +7311,15 @@
 "i": "bbedit",
 "n": "BBEdit",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bbedit.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "kolourpaint",
@@ -7085,7 +7398,15 @@
 "i": "loom",
 "n": "Loom",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/loom.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "little-snitch",
@@ -7249,7 +7570,15 @@
 "i": "imageoptim",
 "n": "ImageOptim",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/imageoptim.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "collabora-office",
@@ -7282,7 +7611,15 @@
 "i": "notion-calendar",
 "n": "Notion Calendar",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/notion-calendar.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "ardour",
@@ -7339,13 +7676,22 @@
 "i": "beeper",
 "n": "Beeper",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "knockknock",
 "n": "KnockKnock",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/knockknock.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "webex",
@@ -7445,7 +7791,15 @@
 "i": "forklift",
 "n": "ForkLift",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/forklift.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tenacity",
@@ -7512,13 +7866,29 @@
 "i": "kap",
 "n": "Kap",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/kap.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "soundsource",
 "n": "SoundSource",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/soundsource.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "antimicrox",
@@ -7565,7 +7935,15 @@
 "i": "miro",
 "n": "Miro",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/miro.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "shotwell",
@@ -7642,7 +8020,15 @@
 "i": "plex-media-server",
 "n": "Plex Media Server",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/plex-media-server.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pdf-expert",
@@ -7687,7 +8073,15 @@
 "i": "gpg-suite",
 "n": "GPG Suite",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gpg-suite.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "cleanmymac",
@@ -7838,7 +8232,15 @@
 "i": "parallels",
 "n": "Parallels Desktop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/parallels.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "marktext",
@@ -8064,7 +8466,15 @@
 "i": "jan",
 "n": "Jan",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/jan.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dev-toolbox",
@@ -8173,7 +8583,15 @@
 "i": "betterzip",
 "n": "BetterZip",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/betterzip.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "teamspeak",
@@ -8360,13 +8778,29 @@
 "i": "blockblock",
 "n": "BlockBlock",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/blockblock.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "commander-one",
 "n": "Commander One",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/commander-one.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "numi",
@@ -8611,19 +9045,43 @@
 "i": "local",
 "n": "Local",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/local.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "chrome-remote-desktop",
 "n": "Chrome Remote Desktop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/chrome-remote-desktop.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "windscribe",
 "n": "Windscribe",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/windscribe.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "actual-budget",
@@ -8656,13 +9114,29 @@
 "i": "carbon-copy-cloner",
 "n": "Carbon Copy Cloner",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/carbon-copy-cloner.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "disk-drill",
 "n": "Disk Drill",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/disk-drill.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "nomachine",
@@ -9058,7 +9532,15 @@
 "i": "burp-suite-community",
 "n": "Burp Suite Community",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/burp-suite-community.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "vorta",
@@ -9230,7 +9712,15 @@
 "i": "audio-hijack",
 "n": "Audio Hijack",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/audio-hijack.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "kasts",
@@ -9253,13 +9743,29 @@
 "i": "keyboard-maestro",
 "n": "Keyboard Maestro",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/keyboard-maestro.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "hyper",
 "n": "Hyper",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hyper.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "caprine",
@@ -9365,7 +9871,15 @@
 "i": "loopback",
 "n": "Loopback",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/loopback.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-meet",
@@ -9443,25 +9957,57 @@
 "i": "oversight",
 "n": "OverSight",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/oversight.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tower",
 "n": "Tower",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tower.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "messenger",
 "n": "Messenger",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/messenger.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "screen-studio",
 "n": "Screen Studio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/screen-studio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "permute",
@@ -9535,7 +10081,15 @@
 "i": "folx",
 "n": "Folx",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/folx.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "android-messages",
@@ -9674,7 +10228,15 @@
 "i": "mimestream",
 "n": "Mimestream",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mimestream.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "superhuman",
@@ -9724,13 +10286,29 @@
 "i": "league-of-legends",
 "n": "League of Legends",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/league-of-legends.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dupeguru",
 "n": "dupeGuru",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/dupeguru.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "4k-video-downloader",
@@ -9907,7 +10485,8 @@
 "i": "qobuz",
 "n": "Qobuz",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "speedcrunch",
@@ -9940,13 +10519,22 @@
 "i": "ccleaner",
 "n": "CCleaner",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "snagit",
 "n": "Snagit",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/snagit.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "mixxx",
@@ -9992,7 +10580,15 @@
 "i": "tuta-mail",
 "n": "Tuta Mail",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tuta-mail.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "glaxnimate",
@@ -10191,7 +10787,15 @@
 "i": "private-internet-access",
 "n": "Private Internet Access",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/private-internet-access.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "processing",
@@ -10313,7 +10917,15 @@
 "i": "paste",
 "n": "Paste",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/paste.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "fontforge",
@@ -10331,7 +10943,8 @@
 "i": "unity",
 "n": "Unity",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "nordpass",
@@ -10422,7 +11035,15 @@
 "i": "tunnelbear",
 "n": "TunnelBear",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tunnelbear.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "konversation",
@@ -10457,7 +11078,15 @@
 "i": "sonarr",
 "n": "Sonarr",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/sonarr.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "fing",
@@ -10490,7 +11119,15 @@
 "i": "deezer",
 "n": "Deezer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/deezer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "minigalaxy",
@@ -10508,7 +11145,15 @@
 "i": "radarr",
 "n": "Radarr",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/radarr.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "em-client",
@@ -10672,7 +11317,15 @@
 "i": "path-finder",
 "n": "Path Finder",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/path-finder.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "claws-mail",
@@ -10788,7 +11441,15 @@
 "i": "krisp",
 "n": "Krisp",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/krisp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "clockify",
@@ -10821,19 +11482,43 @@
 "i": "nova",
 "n": "Nova",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/nova.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "msty",
 "n": "Msty",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/msty.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "universal-media-server",
 "n": "Universal Media Server",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/universal-media-server.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "trello",
@@ -10883,7 +11568,15 @@
 "i": "affinity-designer",
 "n": "Affinity Designer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/affinity-designer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "kalgebra",
@@ -10928,25 +11621,57 @@
 "i": "duplicati",
 "n": "Duplicati",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/duplicati.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "framer",
 "n": "Framer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/framer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "movist-pro",
 "n": "Movist Pro",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/movist-pro.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "picocrypt",
 "n": "Picocrypt",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/picocrypt.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "sumatra",
@@ -10993,13 +11718,29 @@
 "i": "descript",
 "n": "Descript",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/descript.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "filen",
 "n": "Filen",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/filen.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "winzip",
@@ -11098,7 +11839,15 @@
 "i": "wox",
 "n": "Wox",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wox.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "basecamp",
@@ -11175,19 +11924,36 @@
 "i": "textexpander",
 "n": "TextExpander",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/textexpander.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "camtasia",
 "n": "Camtasia",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/camtasia.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "artha",
 "n": "Artha",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "yed",
@@ -11238,13 +12004,29 @@
 "i": "swinsian",
 "n": "Swinsian",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/swinsian.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "airtable",
 "n": "Airtable",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/airtable.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "cyberghost",
@@ -11367,13 +12149,29 @@
 "i": "amazon-photos",
 "n": "Amazon Photos",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/amazon-photos.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "threema",
 "n": "Threema",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/threema.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "revolt",
@@ -11405,13 +12203,29 @@
 "i": "houdahspot",
 "n": "HoudahSpot",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/houdahspot.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "magicavoxel",
 "n": "MagicaVoxel",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/magicavoxel.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "virtualdj",
@@ -11472,13 +12286,29 @@
 "i": "photopea",
 "n": "Photopea",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/photopea.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gog",
 "n": "GOG Galaxy",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gog.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pale-moon",
@@ -11505,25 +12335,57 @@
 "i": "rescuetime",
 "n": "RescueTime",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/rescuetime.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "exifcleaner",
 "n": "ExifCleaner",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/exifcleaner.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "boosteroid",
 "n": "Boosteroid",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/boosteroid.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "morgen",
 "n": "Morgen",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/morgen.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "unclutter",
@@ -11651,7 +12513,15 @@
 "i": "softmaker-freeoffice",
 "n": "SoftMaker FreeOffice",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/softmaker-freeoffice.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "clip-studio-paint",
@@ -11738,37 +12608,78 @@
 "i": "gamemaker",
 "n": "GameMaker",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gamemaker.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "illustrator",
 "n": "Adobe Illustrator",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "goto-meeting",
 "n": "GoTo Meeting",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/goto-meeting.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "jubler",
 "n": "Jubler",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/jubler.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "qnap-qsync",
 "n": "QNAP Qsync",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/qnap-qsync.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "insync",
 "n": "Insync",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/insync.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "irfanview",
@@ -11836,7 +12747,15 @@
 "i": "lightworks",
 "n": "Lightworks",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lightworks.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "the-battle-for-wesnoth",
@@ -11856,13 +12775,29 @@
 "i": "blitz",
 "n": "Blitz",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/blitz.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "nextdns",
 "n": "NextDNS",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/nextdns.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "celestia",
@@ -11936,7 +12871,15 @@
 "i": "synthesia",
 "n": "Synthesia",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/synthesia.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "jottacloud",
@@ -11996,13 +12939,29 @@
 "i": "mpc-hc",
 "n": "MPC-HC",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mpc-hc.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "money-manager-ex",
 "n": "Money Manager Ex",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/money-manager-ex.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "amazon-music",
@@ -12030,13 +12989,22 @@
 "i": "potplayer",
 "n": "PotPlayer",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "mailbird",
 "n": "Mailbird",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mailbird.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-chat",
@@ -12110,25 +13078,57 @@
 "i": "wondershare-uniconverter",
 "n": "Wondershare UniConverter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wondershare-uniconverter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "acronis-true-image",
 "n": "Acronis True Image",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/acronis-true-image.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "serviio",
 "n": "Serviio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/serviio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "topaz-video-ai",
 "n": "Topaz Video AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/topaz-video-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "seamonkey",
@@ -12175,7 +13175,15 @@
 "i": "odrive",
 "n": "odrive",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/odrive.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "xampp",
@@ -12222,7 +13230,15 @@
 "i": "topaz-photo-ai",
 "n": "Topaz Photo AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/topaz-photo-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "guitar-pro",
@@ -12269,7 +13285,15 @@
 "i": "yousician",
 "n": "Yousician",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/yousician.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "greenshot",
@@ -12289,13 +13313,22 @@
 "i": "buttercup",
 "n": "Buttercup",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "doppler",
 "n": "Doppler",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/doppler.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "davinci",
@@ -12328,7 +13361,8 @@
 "i": "premiere",
 "n": "Adobe Premiere Pro",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "avast-secure-browser",
@@ -12355,13 +13389,29 @@
 "i": "clipchamp",
 "n": "Clipchamp",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/clipchamp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "yt-dlp",
 "n": "Stacher",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/yt-dlp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "winscp",
@@ -12381,13 +13431,29 @@
 "i": "guilded",
 "n": "Guilded",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/guilded.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bitdefender",
 "n": "Bitdefender",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bitdefender.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "7zip",
@@ -12407,7 +13473,15 @@
 "i": "winrar",
 "n": "WinRAR",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/winrar.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "everything",
@@ -12427,7 +13501,15 @@
 "i": "powertoys",
 "n": "PowerToys",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/powertoys.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "flow-launcher",
@@ -12460,19 +13542,36 @@
 "i": "ditto",
 "n": "Ditto",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "hwinfo",
 "n": "HWiNFO",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hwinfo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "cpu-z",
 "n": "CPU-Z",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cpu-z.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "crystaldiskinfo",
@@ -12513,7 +13612,15 @@
 "i": "revo",
 "n": "Revo Uninstaller",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/revo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "duckduckgo-browser",
@@ -12616,19 +13723,43 @@
 "i": "utorrent",
 "n": "uTorrent",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/utorrent.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bittorrent",
 "n": "BitTorrent",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bittorrent.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tixati",
 "n": "Tixati",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tixati.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "internet-download-manager",
@@ -12648,7 +13779,15 @@
 "i": "xtreme-download-manager",
 "n": "Xtreme Download Manager",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/xtreme-download-manager.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "media-downloader",
@@ -12666,7 +13805,15 @@
 "i": "microsoft-remote-desktop",
 "n": "Microsoft Remote Desktop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-remote-desktop.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "splashtop",
@@ -12716,19 +13863,43 @@
 "i": "mobaxterm",
 "n": "MobaXterm",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mobaxterm.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "expressvpn",
 "n": "ExpressVPN",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/expressvpn.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "hide-me-vpn",
 "n": "hide.me VPN",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hide-me-vpn.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wireguard",
@@ -12787,13 +13958,29 @@
 "i": "advanced-ip-scanner",
 "n": "Advanced IP Scanner",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/advanced-ip-scanner.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "netlimiter",
 "n": "NetLimiter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/netlimiter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "nmap",
@@ -12811,13 +13998,29 @@
 "i": "snapdrop",
 "n": "Snapdrop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/snapdrop.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wetransfer",
 "n": "WeTransfer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wetransfer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "feedly",
@@ -12918,7 +14121,8 @@
 "i": "bluejeans",
 "n": "BlueJeans",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "facetime",
@@ -13032,7 +14236,15 @@
 "i": "shift",
 "n": "Shift",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/shift.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "yahoo-mail",
@@ -13127,7 +14339,8 @@
 "i": "x",
 "n": "X",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "threads",
@@ -13236,7 +14449,15 @@
 "i": "pinterest",
 "n": "Pinterest",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pinterest.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "snapchat",
@@ -13283,7 +14504,15 @@
 "i": "ivory",
 "n": "Ivory",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ivory.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "hootsuite",
@@ -13370,13 +14599,29 @@
 "i": "calendly",
 "n": "Calendly",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/calendly.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "doodle",
 "n": "Doodle",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/doodle.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "nvidia-broadcast",
@@ -13447,7 +14692,15 @@
 "i": "microsip",
 "n": "MicroSIP",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsip.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "phone-link",
@@ -13467,37 +14720,85 @@
 "i": "intel-unison",
 "n": "Intel Unison",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/intel-unison.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "hexchat",
 "n": "HexChat",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hexchat.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "restream",
 "n": "Restream",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/restream.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "apple-pages",
 "n": "Apple Pages",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-pages.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "apple-numbers",
 "n": "Apple Numbers",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-numbers.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "apple-keynote",
 "n": "Apple Keynote",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-keynote.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gnumeric",
@@ -13517,25 +14818,57 @@
 "i": "zoho-workplace",
 "n": "Zoho Workplace",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/zoho-workplace.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-sheets",
 "n": "Google Sheets",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-sheets.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-slides",
 "n": "Google Slides",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-slides.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "prezi",
 "n": "Prezi",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/prezi.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "ia-writer",
@@ -13568,7 +14901,15 @@
 "i": "ulysses",
 "n": "Ulysses",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ulysses.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bear",
@@ -13601,7 +14942,15 @@
 "i": "apple-notes",
 "n": "Apple Notes",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-notes.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-keep",
@@ -13743,19 +15092,43 @@
 "i": "jira",
 "n": "Jira",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/jira.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "microsoft-whiteboard",
 "n": "Microsoft Whiteboard",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-whiteboard.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "excalidraw",
 "n": "Excalidraw",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/excalidraw.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "goodnotes",
@@ -13802,7 +15175,15 @@
 "i": "pdf-xchange-editor",
 "n": "PDF-XChange Editor",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pdf-xchange-editor.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pdf24-creator",
@@ -13936,7 +15317,15 @@
 "i": "mindnode",
 "n": "MindNode",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mindnode.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "simplemind",
@@ -13969,13 +15358,29 @@
 "i": "microsoft-visio",
 "n": "Microsoft Visio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-visio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "lucidchart",
 "n": "Lucidchart",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lucidchart.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dia",
@@ -13995,13 +15400,29 @@
 "i": "ynab",
 "n": "YNAB",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ynab.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wave",
 "n": "Wave",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wave.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "smartbill",
@@ -14034,19 +15455,36 @@
 "i": "oblio",
 "n": "Oblio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/oblio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "fgo",
 "n": "FGO",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/fgo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "saga",
 "n": "Saga",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "toggl-track",
@@ -14120,19 +15558,36 @@
 "i": "languagetool",
 "n": "LanguageTool",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/languagetool.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "adobe-scan",
 "n": "Adobe Scan",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "microsoft-lens",
 "n": "Microsoft Lens",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-lens.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "docusign",
@@ -14166,13 +15621,22 @@
 "i": "adobe-indesign",
 "n": "Adobe InDesign",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "overleaf",
 "n": "Overleaf",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/overleaf.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "photoshop-express",
@@ -14192,7 +15656,15 @@
 "i": "pixlr",
 "n": "Pixlr",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pixlr.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "fotor",
@@ -14225,7 +15697,15 @@
 "i": "luminar-neo",
 "n": "Luminar Neo",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/luminar-neo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pixelmator-pro",
@@ -14258,7 +15738,15 @@
 "i": "photodemon",
 "n": "PhotoDemon",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/photodemon.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "corel-paintshop-pro",
@@ -14305,13 +15793,29 @@
 "i": "procreate",
 "n": "Procreate",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/procreate.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "autodesk-sketchbook",
 "n": "Autodesk Sketchbook",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/autodesk-sketchbook.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "rebelle",
@@ -14339,7 +15843,15 @@
 "i": "aseprite",
 "n": "Aseprite",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/aseprite.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "coreldraw",
@@ -14372,7 +15884,15 @@
 "i": "vectornator",
 "n": "Vectornator",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/vectornator.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "penpot",
@@ -14392,7 +15912,8 @@
 "i": "adobe-express",
 "n": "Adobe Express",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "vistacreate",
@@ -14425,13 +15946,22 @@
 "i": "visme",
 "n": "Visme",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/visme.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "adobe-bridge",
 "n": "Adobe Bridge",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "google-photos",
@@ -14519,19 +16049,43 @@
 "i": "faststone-image-viewer",
 "n": "FastStone Image Viewer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/faststone-image-viewer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "imageglass",
 "n": "ImageGlass",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/imageglass.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "nomacs",
 "n": "nomacs",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/nomacs.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "imagemagick",
@@ -14551,25 +16105,50 @@
 "i": "squoosh",
 "n": "Squoosh",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/squoosh.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "caesium",
 "n": "Caesium",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/caesium.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "capture-one",
 "n": "Capture One",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/capture-one.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dxo-photolab",
 "n": "DxO PhotoLab",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "on1-photo-raw",
@@ -14602,7 +16181,15 @@
 "i": "art",
 "n": "ART",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/art.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "fooocus",
@@ -14636,13 +16223,22 @@
 "i": "autodesk-maya",
 "n": "Autodesk Maya",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "cinema-4d",
 "n": "Cinema 4D",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cinema-4d.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "zbrush",
@@ -14704,13 +16300,22 @@
 "i": "onshape",
 "n": "Onshape",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/onshape.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "coolors",
 "n": "Coolors",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "color-picker",
@@ -14733,7 +16338,15 @@
 "i": "nexusfont",
 "n": "NexusFont",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/nexusfont.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "imovie",
@@ -14793,25 +16406,36 @@
 "i": "adobe-premiere-elements",
 "n": "Adobe Premiere Elements",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "adobe-after-effects",
 "n": "Adobe After Effects",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "adobe-premiere-rush",
 "n": "Adobe Premiere Rush",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "vegas-pro",
 "n": "Vegas Pro",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/vegas-pro.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "filmora",
@@ -14871,7 +16495,15 @@
 "i": "movavi-video-editor",
 "n": "Movavi Video Editor",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/movavi-video-editor.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "fusion",
@@ -14891,7 +16523,15 @@
 "i": "cavalry",
 "n": "Cavalry",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cavalry.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bandicam",
@@ -14933,7 +16573,15 @@
 "i": "monosnap",
 "n": "Monosnap",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/monosnap.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "spectacle",
@@ -14970,7 +16618,15 @@
 "i": "screentogif",
 "n": "ScreenToGif",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/screentogif.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gifski",
@@ -15017,7 +16673,15 @@
 "i": "format-factory",
 "n": "Format Factory",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/format-factory.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "ffmpeg",
@@ -15037,19 +16701,36 @@
 "i": "any-video-converter",
 "n": "Any Video Converter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/any-video-converter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "xmedia-recode",
 "n": "XMedia Recode",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/xmedia-recode.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "adobe-audition",
 "n": "Adobe Audition",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "wavepad",
@@ -15109,7 +16790,15 @@
 "i": "ableton-live",
 "n": "Ableton Live",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ableton-live.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "logic-pro",
@@ -15183,55 +16872,120 @@
 "i": "studio-one",
 "n": "Studio One",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/studio-one.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "cakewalk",
 "n": "Cakewalk",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cakewalk.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "waveform-free",
 "n": "Waveform Free",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/waveform-free.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "serato-dj",
 "n": "Serato DJ",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/serato-dj.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "voicemeeter",
 "n": "Voicemeeter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/voicemeeter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "equalizer-apo",
 "n": "Equalizer APO",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "blackhole",
 "n": "BlackHole",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/blackhole.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "exact-audio-copy",
 "n": "Exact Audio Copy",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/exact-audio-copy.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dbpoweramp",
 "n": "dBpoweramp",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/dbpoweramp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "mp3tag",
@@ -15251,7 +17005,15 @@
 "i": "infuse",
 "n": "Infuse",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/infuse.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "kmplayer",
@@ -15306,7 +17068,8 @@
 "i": "media-player-classic-be",
 "n": "Media Player Classic BE",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "elmedia-player",
@@ -15348,7 +17111,15 @@
 "i": "quicktime-player",
 "n": "QuickTime Player",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/quicktime-player.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "netflix",
@@ -15381,7 +17152,8 @@
 "i": "hbo-max",
 "n": "HBO Max",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "disney",
@@ -15496,7 +17268,8 @@
 "i": "voyo",
 "n": "Voyo",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "antena-play",
@@ -15529,19 +17302,43 @@
 "i": "skyshowtime",
 "n": "SkyShowtime",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/skyshowtime.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pluto-tv",
 "n": "Pluto TV",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pluto-tv.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "apple-music-classical",
 "n": "Apple Music Classical",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-music-classical.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "youtube-music",
@@ -15602,19 +17399,43 @@
 "i": "winamp",
 "n": "Winamp",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/winamp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "strawberry",
 "n": "Strawberry",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/strawberry.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "navidrome",
 "n": "Navidrome",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/navidrome.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tunein-radio",
@@ -15647,7 +17468,15 @@
 "i": "radio-garden",
 "n": "Radio Garden",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/radio-garden.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "mytuner-radio",
@@ -15670,7 +17499,15 @@
 "i": "apple-podcasts",
 "n": "Apple Podcasts",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-podcasts.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "overcast",
@@ -15688,13 +17525,29 @@
 "i": "audible",
 "n": "Audible",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/audible.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "storytel",
 "n": "Storytel",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/storytel.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "shazam",
@@ -15741,7 +17594,15 @@
 "i": "k-lite-codec-pack",
 "n": "K-Lite Codec Pack",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/k-lite-codec-pack.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "microsoft-defender",
@@ -15788,13 +17649,29 @@
 "i": "eset-nod32",
 "n": "ESET NOD32",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/eset-nod32.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "norton-360",
 "n": "Norton 360",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/norton-360.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "avira-free-security",
@@ -15814,7 +17691,8 @@
 "i": "avg-antivirus-free",
 "n": "AVG AntiVirus Free",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "mcafee-total-protection",
@@ -15834,13 +17712,22 @@
 "i": "sophos-home",
 "n": "Sophos Home",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "trend-micro-maximum-security",
 "n": "Trend Micro Maximum Security",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/trend-micro-maximum-security.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "panda-dome",
@@ -15873,7 +17760,15 @@
 "i": "g-data-total-security",
 "n": "G DATA Total Security",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/g-data-total-security.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "f-secure-total",
@@ -15893,13 +17788,22 @@
 "i": "emsisoft-anti-malware",
 "n": "Emsisoft Anti-Malware",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/emsisoft-anti-malware.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "comodo-internet-security",
 "n": "Comodo Internet Security",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "clamav",
@@ -15919,13 +17823,22 @@
 "i": "intego-mac-internet-security",
 "n": "Intego Mac Internet Security",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "kaspersky-virus-removal-tool",
 "n": "Kaspersky Virus Removal Tool",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/kaspersky-virus-removal-tool.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "eset-online-scanner",
@@ -15966,25 +17879,43 @@
 "i": "hitmanpro",
 "n": "HitmanPro",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "emsisoft-emergency-kit",
 "n": "Emsisoft Emergency Kit",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/emsisoft-emergency-kit.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "microsoft-safety-scanner",
 "n": "Microsoft Safety Scanner",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-safety-scanner.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "virustotal",
 "n": "VirusTotal",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "dashlane",
@@ -16032,13 +17963,29 @@
 "i": "apple-passwords",
 "n": "Apple Passwords",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/apple-passwords.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-password-manager",
 "n": "Google Password Manager",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-password-manager.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "vaultwarden",
@@ -16078,13 +18025,28 @@
 "i": "2fas",
 "n": "2FAS",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/2fas.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "authy",
 "n": "Authy",
-"src": "site",
-"shots": []
+"src": "og",
+"shots": [
+{
+"u": "https://authy.com/content/dam/authy/global/en/legacy/authy-social-share-1.jpg",
+"w": 1200,
+"h": 630
+}
+],
+"tried": 1
 },
 {
 "i": "google-authenticator",
@@ -16144,61 +18106,141 @@
 "i": "aegis-authenticator",
 "n": "Aegis Authenticator",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/aegis-authenticator.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "glasswire",
 "n": "GlassWire",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/glasswire.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "simplewall",
 "n": "Simplewall",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/simplewall.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "tinywall",
 "n": "TinyWall",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tinywall.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "windows-firewall-control",
 "n": "Windows Firewall Control",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/windows-firewall-control.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "opensnitch",
 "n": "OpenSnitch",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/opensnitch.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gufw",
 "n": "Gufw",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gufw.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "portmaster",
 "n": "Portmaster",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/portmaster.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "o-o-shutup10",
 "n": "O&O ShutUp10++",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/o-o-shutup10.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "w10privacy",
 "n": "W10Privacy",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/w10privacy.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "privacy-badger",
@@ -16218,7 +18260,15 @@
 "i": "ublock-origin",
 "n": "uBlock Origin",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ublock-origin.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pi-hole",
@@ -16238,13 +18288,29 @@
 "i": "eraser",
 "n": "Eraser",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/eraser.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bitlocker",
 "n": "BitLocker",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bitlocker.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "axcrypt",
@@ -16277,31 +18343,71 @@
 "i": "gpg4win",
 "n": "Gpg4win",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gpg4win.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "cryptsetup",
 "n": "Cryptsetup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cryptsetup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "have-i-been-pwned",
 "n": "Have I Been Pwned",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/have-i-been-pwned.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "firefox-monitor",
 "n": "Firefox Monitor",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/firefox-monitor.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bitdefender-mobile-security",
 "n": "Bitdefender Mobile Security",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bitdefender-mobile-security.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "avast-one",
@@ -16321,25 +18427,50 @@
 "i": "process-explorer",
 "n": "Process Explorer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/process-explorer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "autoruns",
 "n": "Autoruns",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/autoruns.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "sandboxie-plus",
 "n": "Sandboxie Plus",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/sandboxie-plus.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "firejail",
 "n": "Firejail",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "i2p",
@@ -16436,13 +18567,29 @@
 "i": "hashcat",
 "n": "Hashcat",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hashcat.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "google-drive-for-desktop",
 "n": "Google Drive for desktop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-drive-for-desktop.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "icloud",
@@ -16475,7 +18622,15 @@
 "i": "box",
 "n": "Box",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/box.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "pcloud",
@@ -16508,13 +18663,29 @@
 "i": "sync-com",
 "n": "Sync.com",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/sync-com.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "icedrive",
 "n": "Icedrive",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/icedrive.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "koofr",
@@ -16601,7 +18772,15 @@
 "i": "yandex-disk",
 "n": "Yandex Disk",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/yandex-disk.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "seafile",
@@ -16635,7 +18814,15 @@
 "i": "unraid",
 "n": "Unraid",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/unraid.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "openmediavault",
@@ -16662,13 +18849,29 @@
 "i": "rclone",
 "n": "Rclone",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/rclone.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "cloudmounter",
 "n": "CloudMounter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cloudmounter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "veeam-agent",
@@ -16688,61 +18891,134 @@
 "i": "macrium-reflect",
 "n": "Macrium Reflect",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/macrium-reflect.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "easeus-todo-backup",
 "n": "EaseUS Todo Backup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/easeus-todo-backup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "aomei-backupper",
 "n": "AOMEI Backupper",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/aomei-backupper.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "time-machine",
 "n": "Time Machine",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/time-machine.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "arq-backup",
 "n": "Arq Backup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/arq-backup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "deja-dup",
 "n": "Déjà Dup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/deja-dup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "timeshift",
 "n": "Timeshift",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/timeshift.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "restic",
 "n": "Restic",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "cobian-reflector",
 "n": "Cobian Reflector",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cobian-reflector.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "file-history",
 "n": "File History",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/file-history.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "clonezilla",
@@ -16762,19 +19038,36 @@
 "i": "rescuezilla",
 "n": "Rescuezilla",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/rescuezilla.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "recuva",
 "n": "Recuva",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "photorec",
 "n": "PhotoRec",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/photorec.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "testdisk",
@@ -16794,13 +19087,29 @@
 "i": "easeus-data-recovery",
 "n": "EaseUS Data Recovery",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/easeus-data-recovery.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wise-data-recovery",
 "n": "Wise Data Recovery",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wise-data-recovery.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "windows-file-recovery",
@@ -16845,25 +19154,57 @@
 "i": "proton-drive-photos",
 "n": "Proton Drive Photos",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/proton-drive-photos.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "smash",
 "n": "Smash",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/smash.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "swisstransfer",
 "n": "Swisstransfer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/swisstransfer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wormhole",
 "n": "Wormhole",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wormhole.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "dropbox-transfer",
@@ -16883,25 +19224,57 @@
 "i": "google-takeout",
 "n": "Google Takeout",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-takeout.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "multcloud",
 "n": "MultCloud",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/multcloud.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "air-explorer",
 "n": "Air Explorer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/air-explorer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "spideroak-one",
 "n": "SpiderOak One",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/spideroak-one.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bandizip",
@@ -17011,7 +19384,15 @@
 "i": "files",
 "n": "Files",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/files.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "onecommander",
@@ -17029,37 +19410,78 @@
 "i": "xyplorer",
 "n": "XYplorer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/xyplorer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "qttabbar",
 "n": "QTTabBar",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/qttabbar.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "listary",
 "n": "Listary",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/listary.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "agent-ransack",
 "n": "Agent Ransack",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "bulk-rename-utility",
 "n": "Bulk Rename Utility",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bulk-rename-utility.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "alldup",
 "n": "AllDup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/alldup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gemini-2",
@@ -17092,25 +19514,57 @@
 "i": "glary-utilities",
 "n": "Glary Utilities",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/glary-utilities.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wise-disk-cleaner",
 "n": "Wise Disk Cleaner",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wise-disk-cleaner.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "stacer",
 "n": "Stacer",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/stacer.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "bulk-crap-uninstaller",
 "n": "Bulk Crap Uninstaller",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/bulk-crap-uninstaller.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "iobit-uninstaller",
@@ -17130,19 +19584,43 @@
 "i": "geek-uninstaller",
 "n": "Geek Uninstaller",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/geek-uninstaller.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "treesize-free",
 "n": "TreeSize Free",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/treesize-free.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "wiztree",
 "n": "WizTree",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wiztree.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gparted",
@@ -17162,13 +19640,29 @@
 "i": "minitool-partition-wizard",
 "n": "MiniTool Partition Wizard",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/minitool-partition-wizard.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "aomei-partition-assistant",
 "n": "AOMEI Partition Assistant",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/aomei-partition-assistant.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "crystaldiskmark",
@@ -17195,37 +19689,64 @@
 "i": "fan-control",
 "n": "Fan Control",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/fan-control.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "open-hardware-monitor",
 "n": "Open Hardware Monitor",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/open-hardware-monitor.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "librehardwaremonitor",
 "n": "LibreHardwareMonitor",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/librehardwaremonitor.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "gpu-z",
 "n": "GPU-Z",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "speccy",
 "n": "Speccy",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "process-hacker",
 "n": "Process Hacker",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "rainmeter",
@@ -17293,7 +19814,15 @@
 "i": "translucenttb",
 "n": "TranslucentTB",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/translucenttb.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "start11",
@@ -17313,13 +19842,29 @@
 "i": "open-shell",
 "n": "Open-Shell",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/open-shell.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "explorerpatcher",
 "n": "ExplorerPatcher",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/explorerpatcher.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "magnet",
@@ -17347,25 +19892,50 @@
 "i": "fancyzones",
 "n": "FancyZones",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/fancyzones.webp",
+"w": 1280,
+"h": 800
+}
+],
+"local": 1,
+"tried": 1
 },
 {
 "i": "displayfusion",
 "n": "DisplayFusion",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/displayfusion.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "twinkle-tray",
 "n": "Twinkle Tray",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/twinkle-tray.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "autohotkey",
 "n": "AutoHotkey",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "power-automate",
@@ -17398,7 +19968,15 @@
 "i": "sharpkeys",
 "n": "SharpKeys",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/sharpkeys.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "razer-synapse",
@@ -17418,7 +19996,15 @@
 "i": "linearmouse",
 "n": "LinearMouse",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/linearmouse.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "amphetamine",
@@ -17451,7 +20037,15 @@
 "i": "caffeine",
 "n": "Caffeine",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/caffeine.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ninite",
@@ -17485,13 +20079,29 @@
 "i": "unigetui",
 "n": "UniGetUI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/unigetui.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "patch-my-pc",
 "n": "Patch My PC",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/patch-my-pc.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "homebrew",
@@ -17511,19 +20121,43 @@
 "i": "ventoy2disk",
 "n": "Ventoy2Disk",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ventoy2disk.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "media-creation-tool",
 "n": "Media Creation Tool",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/media-creation-tool.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "wintousb",
 "n": "WinToUSB",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wintousb.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "hyper-v",
@@ -17570,43 +20204,85 @@
 "i": "virt-manager",
 "n": "Virt-Manager",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/virt-manager.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "vmware-fusion",
 "n": "VMware Fusion",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/vmware-fusion.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "windows-subsystem-for-linux",
 "n": "Windows Subsystem for Linux",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/windows-subsystem-for-linux.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "daemon-tools-lite",
 "n": "Daemon Tools Lite",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/daemon-tools-lite.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "wincdemu",
 "n": "WinCDEmu",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "imgburn",
 "n": "ImgBurn",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/imgburn.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "cdburnerxp",
 "n": "CDBurnerXP",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "qalculate",
@@ -17665,25 +20341,57 @@
 "i": "ulauncher",
 "n": "Ulauncher",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ulauncher.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "albert",
 "n": "Albert",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/albert.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "visual-studio",
 "n": "Visual Studio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/visual-studio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "xcode",
 "n": "Xcode",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/xcode.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "eclipse-ide",
@@ -17703,13 +20411,29 @@
 "i": "jupyter",
 "n": "Jupyter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/jupyter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "windsurf",
 "n": "Windsurf",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/windsurf.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "vim",
@@ -17736,7 +20460,8 @@
 "i": "notepad3",
 "n": "Notepad3",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "editplus",
@@ -17764,13 +20489,29 @@
 "i": "git",
 "n": "Git",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/git.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "fork",
 "n": "Fork",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/fork.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "tortoisegit",
@@ -17790,7 +20531,15 @@
 "i": "winmerge",
 "n": "WinMerge",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/winmerge.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "lens",
@@ -17808,19 +20557,43 @@
 "i": "hoppscotch",
 "n": "Hoppscotch",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hoppscotch.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "charles-proxy",
 "n": "Charles Proxy",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/charles-proxy.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "fiddler",
 "n": "Fiddler",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/fiddler.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "heidisql",
@@ -17840,7 +20613,15 @@
 "i": "pgadmin",
 "n": "pgAdmin",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pgadmin.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "sequel-ace",
@@ -17873,25 +20654,56 @@
 "i": "laragon",
 "n": "Laragon",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/laragon.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "node-js",
 "n": "Node.js",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/node-js.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "python",
 "n": "Python",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/python.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "java-jdk",
 "n": "Java JDK",
-"src": "site",
-"shots": []
+"src": "og",
+"shots": [
+{
+"u": "https://adoptium.net/images/social-image.jpg",
+"w": 1200,
+"h": 630
+}
+],
+"tried": 1
 },
 {
 "i": "rust",
@@ -17932,13 +20744,22 @@
 "i": "unreal-engine",
 "n": "Unreal Engine",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "rpg-maker-mz",
 "n": "RPG Maker MZ",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/rpg-maker-mz.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "alacritty",
@@ -17972,13 +20793,29 @@
 "i": "tabby",
 "n": "Tabby",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tabby.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "cmder",
 "n": "Cmder",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cmder.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "devtoys",
@@ -18025,7 +20862,15 @@
 "i": "x64dbg",
 "n": "x64dbg",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/x64dbg.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "claude-desktop",
@@ -18093,43 +20938,99 @@
 "i": "rockstar-games-launcher",
 "n": "Rockstar Games Launcher",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/rockstar-games-launcher.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "amazon-games",
 "n": "Amazon Games",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/amazon-games.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "itch-io",
 "n": "itch.io",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/itch-io.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "playnite",
 "n": "Playnite",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/playnite.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "legendary",
 "n": "Legendary",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/legendary.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "faugus-launcher",
 "n": "Faugus Launcher",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/faugus-launcher.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "geforce-now",
 "n": "GeForce NOW",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/geforce-now.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "xbox-cloud-gaming",
@@ -18156,13 +21057,22 @@
 "i": "playstation-app",
 "n": "PlayStation App",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/playstation-app.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "playstation-remote-play",
 "n": "PlayStation Remote Play",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "nintendo-switch-online",
@@ -18182,43 +21092,99 @@
 "i": "ryujinx",
 "n": "Ryujinx",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ryujinx.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "xenia",
 "n": "Xenia",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/xenia.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "mesen",
 "n": "Mesen",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mesen.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "emulationstation-de",
 "n": "EmulationStation DE",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/emulationstation-de.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "pegasus-frontend",
 "n": "Pegasus Frontend",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pegasus-frontend.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "launchbox",
 "n": "LaunchBox",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/launchbox.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "emudeck",
 "n": "EmuDeck",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/emudeck.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "minetest",
@@ -18252,7 +21218,8 @@
 "i": "chess-com",
 "n": "Chess.com",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "hearthstone",
@@ -18272,103 +21239,218 @@
 "i": "fortnite",
 "n": "Fortnite",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "valorant",
 "n": "Valorant",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/valorant.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "counter-strike-2",
 "n": "Counter-Strike 2",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/counter-strike-2.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "dota-2",
 "n": "Dota 2",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/dota-2.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "genshin-impact",
 "n": "Genshin Impact",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/genshin-impact.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "world-of-tanks",
 "n": "World of Tanks",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/world-of-tanks.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "warframe",
 "n": "Warframe",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/warframe.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "path-of-exile",
 "n": "Path of Exile",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/path-of-exile.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "riot-client",
 "n": "Riot Client",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/riot-client.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "vortex",
 "n": "Vortex",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "mod-organizer-2",
 "n": "Mod Organizer 2",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mod-organizer-2.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "r2modman",
 "n": "r2modman",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/r2modman.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "steamgriddb",
 "n": "SteamGridDB",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/steamgriddb.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "mangohud",
 "n": "MangoHud",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mangohud.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "gamemode",
 "n": "GameMode",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gamemode.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "gamescope",
 "n": "Gamescope",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/gamescope.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "amd-software-adrenalin",
 "n": "AMD Software Adrenalin",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "intel-graphics-software",
@@ -18388,37 +21470,71 @@
 "i": "rivatuner-statistics-server",
 "n": "RivaTuner Statistics Server",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "lossless-scaling",
 "n": "Lossless Scaling",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lossless-scaling.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "special-k",
 "n": "Special K",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/special-k.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ds4windows",
 "n": "DS4Windows",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "dsx",
 "n": "DSX",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/dsx.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "joytokey",
 "n": "JoyToKey",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/joytokey.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "controlly",
@@ -18451,37 +21567,85 @@
 "i": "medal",
 "n": "Medal",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/medal.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "outplayed",
 "n": "Outplayed",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/outplayed.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "overwolf",
 "n": "Overwolf",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/overwolf.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "howlongtobeat",
 "n": "HowLongToBeat",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/howlongtobeat.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "protondb",
 "n": "ProtonDB",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/protondb.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "decky-loader",
 "n": "Decky Loader",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/decky-loader.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "khan-academy",
@@ -18528,7 +21692,15 @@
 "i": "edx",
 "n": "edX",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/edx.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "udemy",
@@ -18561,7 +21733,8 @@
 "i": "skillshare",
 "n": "Skillshare",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "linkedin-learning",
@@ -18594,7 +21767,15 @@
 "i": "brilliant",
 "n": "Brilliant",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/brilliant.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ted",
@@ -18614,19 +21795,43 @@
 "i": "masterclass",
 "n": "MasterClass",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/masterclass.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "google-classroom",
 "n": "Google Classroom",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-classroom.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "microsoft-teams-for-education",
 "n": "Microsoft Teams for Education",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-teams-for-education.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "moodle",
@@ -18713,7 +21918,15 @@
 "i": "wordwall",
 "n": "Wordwall",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wordwall.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "padlet",
@@ -18746,7 +21959,15 @@
 "i": "classdojo",
 "n": "ClassDojo",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/classdojo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "mnemosyne",
@@ -18779,7 +22000,15 @@
 "i": "memrise",
 "n": "Memrise",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/memrise.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "babbel",
@@ -18812,7 +22041,15 @@
 "i": "busuu",
 "n": "Busuu",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/busuu.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "rosetta-stone",
@@ -18872,7 +22109,15 @@
 "i": "hellotalk",
 "n": "HelloTalk",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hellotalk.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "tandem",
@@ -18905,7 +22150,15 @@
 "i": "lingq",
 "n": "LingQ",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lingq.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "clozemaster",
@@ -18992,7 +22245,15 @@
 "i": "microsoft-math-solver",
 "n": "Microsoft Math Solver",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-math-solver.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "desmos",
@@ -19162,7 +22423,15 @@
 "i": "sky-guide",
 "n": "Sky Guide",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/sky-guide.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "star-walk-2",
@@ -19236,25 +22505,57 @@
 "i": "dex-online",
 "n": "DEX Online",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/dex-online.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "goldendict",
 "n": "GoldenDict",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/goldendict.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "monkeytype",
 "n": "Monkeytype",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/monkeytype.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "typingclub",
 "n": "TypingClub",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/typingclub.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "codecademy",
@@ -19287,7 +22588,15 @@
 "i": "freecodecamp",
 "n": "freeCodeCamp",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/freecodecamp.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "sololearn",
@@ -19320,25 +22629,50 @@
 "i": "mimo",
 "n": "Mimo",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mimo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "exercism",
 "n": "Exercism",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/exercism.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "code-org",
 "n": "Code.org",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/code-org.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "grasshopper",
 "n": "Grasshopper",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "phet-simulations",
@@ -19413,7 +22747,15 @@
 "i": "picturethis",
 "n": "PictureThis",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/picturethis.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "merlin-bird-id",
@@ -19446,25 +22788,57 @@
 "i": "seterra",
 "n": "Seterra",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/seterra.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "geoguessr",
 "n": "GeoGuessr",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/geoguessr.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "lumosity",
 "n": "Lumosity",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/lumosity.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "elevate",
 "n": "Elevate",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/elevate.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "blinkist",
@@ -19524,19 +22898,43 @@
 "i": "libby",
 "n": "Libby",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/libby.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "project-gutenberg",
 "n": "Project Gutenberg",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/project-gutenberg.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "open-library",
 "n": "Open Library",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/open-library.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "forest",
@@ -19596,25 +22994,57 @@
 "i": "studysmarter",
 "n": "Studysmarter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/studysmarter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "socratic",
 "n": "Socratic",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/socratic.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "notebooklm",
 "n": "NotebookLM",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/notebooklm.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "simply-piano",
 "n": "Simply Piano",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/simply-piano.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "fender-play",
@@ -19701,7 +23131,15 @@
 "i": "podcast-addict",
 "n": "Podcast Addict",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/podcast-addict.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "antennapod",
@@ -19721,25 +23159,50 @@
 "i": "radio-browser",
 "n": "Radio Browser",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/radio-browser.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "hypnotix",
 "n": "Hypnotix",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hypnotix.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "tivimate",
 "n": "TiviMate",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tivimate.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "trakt",
 "n": "Trakt",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "letterboxd",
@@ -19772,31 +23235,71 @@
 "i": "tv-time",
 "n": "TV Time",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/tv-time.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "justwatch",
 "n": "JustWatch",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/justwatch.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "mtdb",
 "n": "MTDb",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mtdb.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "icloud-photos",
 "n": "iCloud Photos",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/icloud-photos.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "onedrive-personal-vault",
 "n": "OneDrive Personal Vault",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/onedrive-personal-vault.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "degoo",
@@ -19829,43 +23332,99 @@
 "i": "hetzner-storage-box",
 "n": "Hetzner Storage Box",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/hetzner-storage-box.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "backblaze-b2",
 "n": "Backblaze B2",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/backblaze-b2.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "cloudflare-r2",
 "n": "Cloudflare R2",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/cloudflare-r2.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "wasabi",
 "n": "Wasabi",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/wasabi.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "s3-browser",
 "n": "S3 Browser",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/s3-browser.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "duplicacy",
 "n": "Duplicacy",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/duplicacy.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "urbackup",
 "n": "UrBackup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/urbackup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "backuppc",
@@ -19885,25 +23444,57 @@
 "i": "areca-backup",
 "n": "Areca Backup",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/areca-backup.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "paragon-backup-recovery",
 "n": "Paragon Backup & Recovery",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/paragon-backup-recovery.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "google-one",
 "n": "Google One",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/google-one.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "microsoft-365-basic",
 "n": "Microsoft 365 Basic",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/microsoft-365-basic.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "nextcloud-desktop",
@@ -19964,7 +23555,15 @@
 "i": "photoprism",
 "n": "PhotoPrism",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/photoprism.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "piwigo",
@@ -19984,7 +23583,15 @@
 "i": "pairdrop",
 "n": "PairDrop",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/pairdrop.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "edpuzzle",
@@ -20017,13 +23624,22 @@
 "i": "canva-for-education",
 "n": "Canva for Education",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "mentimeter",
 "n": "Mentimeter",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/mentimeter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "rufus",
@@ -20132,7 +23748,15 @@
 "i": "putty",
 "n": "PuTTY",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/putty.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "windows-terminal",
@@ -20160,7 +23784,8 @@
 "i": "ea-app",
 "n": "EA app",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "xbox-app",
@@ -20187,13 +23812,22 @@
 "i": "msi-afterburner",
 "n": "MSI Afterburner",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "nvidia-app",
 "n": "NVIDIA App",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/nvidia-app.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:chatgpt",
@@ -20234,25 +23868,57 @@
 "i": "ai:gemini",
 "n": "Gemini",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-gemini.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:copilot",
 "n": "Microsoft Copilot",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-copilot.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:perplexity",
 "n": "Perplexity",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-perplexity.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:deepseek",
 "n": "DeepSeek",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-deepseek.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:grok",
@@ -20293,13 +23959,29 @@
 "i": "ai:meta-ai",
 "n": "Meta AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-meta-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:poe",
 "n": "Poe",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-poe.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:midjourney",
@@ -20333,7 +24015,15 @@
 "i": "ai:dalle",
 "n": "ChatGPT Imagini",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-dalle.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:ideogram",
@@ -20409,37 +24099,64 @@
 "i": "ai:krea",
 "n": "Krea",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-krea.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:remove-bg",
 "n": "remove.bg",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "ai:canva-ai",
 "n": "Canva AI",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "ai:photoroom",
 "n": "Photoroom",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-photoroom.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:runway",
 "n": "Runway",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-runway.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:sora",
 "n": "Sora",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "ai:veo",
@@ -20459,121 +24176,274 @@
 "i": "ai:kling",
 "n": "Kling AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-kling.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:capcut-ai",
 "n": "CapCut",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-capcut-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:heygen",
 "n": "HeyGen",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-heygen.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:synthesia",
 "n": "Synthesia",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-synthesia.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:descript",
 "n": "Descript",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-descript.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:opus-clip",
 "n": "OpusClip",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-opus-clip.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:elevenlabs",
 "n": "ElevenLabs",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-elevenlabs.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:suno",
 "n": "Suno",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-suno.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:udio",
 "n": "Udio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-udio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:otter",
 "n": "Otter.ai",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-otter.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:turboscribe",
 "n": "TurboScribe",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-turboscribe.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:github-copilot",
 "n": "GitHub Copilot",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-github-copilot.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:cursor-ai",
 "n": "Cursor",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-cursor-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:claude-code",
 "n": "Claude Code",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-claude-code.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:lovable",
 "n": "Lovable",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-lovable.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:bolt",
 "n": "Bolt.new",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-bolt.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:v0",
 "n": "v0",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-v0.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:replit",
 "n": "Replit",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-replit.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:notebooklm",
 "n": "NotebookLM",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-notebooklm.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:quizlet",
 "n": "Quizlet",
 "src": "site",
-"shots": []
+"shots": [],
+"tried": 1
 },
 {
 "i": "ai:deepl",
@@ -20593,72 +24463,168 @@
 "i": "ai:grammarly",
 "n": "Grammarly",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-grammarly.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:khanmigo",
 "n": "Khanmigo",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-khanmigo.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:photomath",
 "n": "Photomath",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-photomath.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:gamma",
 "n": "Gamma",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-gamma.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:notion-ai",
 "n": "Notion AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-notion-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:otter-meet",
 "n": "Fathom",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-otter-meet.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:zapier",
 "n": "Zapier AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-zapier.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:jasper",
 "n": "Jasper",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-jasper.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:copy-ai",
 "n": "Copy.ai",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-copy-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:tidio",
 "n": "Tidio",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-tidio.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:manus",
 "n": "Manus",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-manus.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 },
 {
 "i": "ai:character-ai",
 "n": "Character.AI",
 "src": "site",
-"shots": []
+"shots": [
+{
+"u": "shots/ai-character-ai.webp",
+"w": 1280,
+"h": 800
+}
+],
+"tried": 1,
+"local": 1
 }
 ]
