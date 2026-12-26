@@ -1,0 +1,40 @@
+name: Proba capturi (depanare)
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        default: "avast,kaspersky,malwarebytes,avira-free-security,rectangle,alt-tab,adobe-reader,nordvpn"
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q pyyaml pillow
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'PY'
+          import os, sys, json, urllib.parse
+          sys.path.insert(0, 'build')
+          import media
+          apps = {a['i']: a for a in media.load_apps()}
+          brew = {c['token']: {'url': c.get('url'), 'homepage': c.get('homepage')} for c in json.load(open('data/raw/cask.json'))} if os.path.exists('data/raw/cask.json') else {}
+          for i in os.environ['IDS'].split(','):
+              a = apps.get(i)
+              if not a: print(i, 'lipsă'); continue
+              F = {}
+              if a.get('br') and brew.get(a['br']): F['homebrew'] = brew[a['br']]
+              print('==', i, {k: a.get(k) for k in ('n','s','o','wg','br')})
+              for n, fn in [('msstore', media.src_msstore), ('appstore', media.src_appstore), ('readme', media.src_readme)]:
+                  try: r = fn(a, F)
+                  except Exception as e: r = 'EROARE %r' % e
+                  print('  ', n, (r[:1] if isinstance(r, list) else r))
+              if 'W' in a.get('o',''):
+                  j = media.get('https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?' + urllib.parse.urlencode({'market':'US','languages':'en-US','query':a['n'],'productFamilyNames':'apps'}))
+                  print('   ms titluri:', [p.get('Title') for r in ((j or {}).get('Results') or []) for p in (r.get('Products') or [])][:6])
+              j = media.get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': 'software', 'limit': 6, 'country': 'us'}))
+              print('   ios:', [(r.get('trackName'), r.get('sellerUrl')) for r in (j or {}).get('results', [])][:6])
+          PY
