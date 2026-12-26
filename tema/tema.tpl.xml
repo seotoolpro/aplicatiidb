@@ -15,19 +15,19 @@ if(/\/p\/(aplicatie|exploreaza|ai|alternative)\.html$/.test(location.pathname))r
 <b:include data='blog' name='all-head-content'/>
 <b:if cond='data:view.isHomepage'>
 <title>AplicatiiDB · Programe pentru Windows, Mac, Linux și unelte AI, în română</title>
-<meta content='Catalog de aplicații pentru Windows, Mac și Linux și unelte AI, explicate în română: ce fac, cât costă, alternative gratuite și link spre site-ul oficial.' name='description'/>
+<b:if cond='data:blog.metaDescription == &quot;&quot;'><meta content='Catalog de aplicații pentru Windows, Mac și Linux și unelte AI, explicate în română: ce fac, cât costă, alternative gratuite și link spre site-ul oficial.' name='description'/></b:if>
 <b:elseif cond='data:view.isPage and data:view.title == &quot;aplicatie&quot;'/>
 <title>Aplicație: ce este, descărcare și alternative · AplicatiiDB</title>
-<meta content='Ce face aplicația, pe ce sisteme merge, cât costă, link oficial de descărcare și alternative gratuite.' name='description'/>
+<b:if cond='data:blog.metaDescription == &quot;&quot;'><meta content='Ce face aplicația, pe ce sisteme merge, cât costă, link oficial de descărcare și alternative gratuite.' name='description'/></b:if>
 <b:elseif cond='data:view.isPage and data:view.title == &quot;exploreaza&quot;'/>
 <title>Aplicații pentru Windows, Mac și Linux · AplicatiiDB</title>
-<meta content='Cele mai bune programe pentru Windows, Mac și Linux, pe categorii, cu filtre pentru aplicații gratuite și open-source.' name='description'/>
+<b:if cond='data:blog.metaDescription == &quot;&quot;'><meta content='Cele mai bune programe pentru Windows, Mac și Linux, pe categorii, cu filtre pentru aplicații gratuite și open-source.' name='description'/></b:if>
 <b:elseif cond='data:view.isPage and data:view.title == &quot;ai&quot;'/>
 <title>Unelte AI explicate în română · AplicatiiDB</title>
-<meta content='Cele mai bune unelte de inteligență artificială: chat, imagini, video, voce și cod. Ce fac, cât costă și dacă știu română.' name='description'/>
+<b:if cond='data:blog.metaDescription == &quot;&quot;'><meta content='Cele mai bune unelte de inteligență artificială: chat, imagini, video, voce și cod. Ce fac, cât costă și dacă știu română.' name='description'/></b:if>
 <b:elseif cond='data:view.isPage and data:view.title == &quot;alternative&quot;'/>
 <title>Alternative gratuite la programele populare · AplicatiiDB</title>
-<meta content='Alternative gratuite și open-source la Photoshop, Office, TeamViewer, WinRAR și alte programe populare.' name='description'/>
+<b:if cond='data:blog.metaDescription == &quot;&quot;'><meta content='Alternative gratuite și open-source la Photoshop, Office, TeamViewer, WinRAR și alte programe populare.' name='description'/></b:if>
 <b:else/>
 <title><data:view.title.escaped/> · AplicatiiDB</title>
 </b:if>
@@ -36,6 +36,9 @@ if(/\/p\/(aplicatie|exploreaza|ai|alternative)\.html$/.test(location.pathname))r
 <meta content='ro_RO' property='og:locale'/>
 <b:if cond='data:view.isPost'><meta content='article' property='og:type'/><b:else/><meta content='website' property='og:type'/></b:if>
 <meta content='summary_large_image' name='twitter:card'/>
+<b:if cond='data:view.featuredImage'><meta expr:content='data:view.featuredImage' name='twitter:image'/><b:else/><meta content='https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/og.jpg' property='og:image'/><meta content='1200' property='og:image:width'/><meta content='630' property='og:image:height'/><meta content='AplicatiiDB: aplicații și unelte AI explicate în română' property='og:image:alt'/><meta content='https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/og.jpg' name='twitter:image'/></b:if>
+<link href='https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/icon-192.png' rel='icon' sizes='192x192' type='image/png'/>
+<link href='https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/icon-180.png' rel='apple-touch-icon'/>
 <link href='https://fonts.googleapis.com' rel='preconnect'/>
 <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
 <link as='style' href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap' onload='this.onload=null;this.rel=&quot;stylesheet&quot;' rel='preload'/>
@@ -44,7 +47,9 @@ if(/\/p\/(aplicatie|exploreaza|ai|alternative)\.html$/.test(location.pathname))r
 <script>//<![CDATA[
 /*@@HEADCDN@@*/
 //]]></script>
-<b:skin><![CDATA[
+<b:skin><![CDATA[/*
+<Variable name="body.background.color" description="Fundal" type="color" default="#f5f6fa" value="#f5f6fa"/>
+*/
 /*@@CSS@@*/
 ]]></b:skin>
 <b:template-skin><![CDATA[
