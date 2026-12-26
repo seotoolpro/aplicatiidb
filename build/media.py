@@ -144,12 +144,17 @@ def src_appstore(a, F):
                 continue
             F.setdefault('appstore', {'dezvoltator': r.get('sellerName'), 'descriere': (r.get('description') or '')[:2000],
                                       'pret': r.get('formattedPrice'), 'gen': r.get('primaryGenreName')})
+            if ent == 'macSoftware' and r.get('kind') != 'mac-software':
+                continue
             out = []
             for u in (r.get('screenshotUrls') or []) + (r.get('ipadScreenshotUrls') or []):
                 m = re.search(r'/(\d+)x(\d+)\w*\.(?:png|jpg|jpeg|webp)$', u)
                 w, h = (int(m.group(1)), int(m.group(2))) if m else (0, 0)
                 if max(w, h) >= MINW:
                     out.append({'u': u, 'w': w, 'h': h})
+            land = [x for x in out if x['w'] > x['h']]
+            if 'm' in a['o'] and land:
+                out = land
             if out:
                 return out[:4]
     return None
@@ -258,18 +263,24 @@ def one(a, args, brew):
     return res, F
 
 
+def load_apps():
+    s = open(os.path.join(B, 'date.js'), encoding='utf-8').read()
+    D = json.loads(s[s.index('{'):s.rindex('}') + 1])
+    apps = sorted(D['apps'], key=lambda x: -x['pop'])
+    for x in D['ai']:
+        apps.append({'i': 'ai:' + x['i'], 'n': x['n'], 's': x['s'], 'o': 'w', 'p': x['p'], 'c': 'ai', 'd': x['d'], 'pop': 0})
+    return apps
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', default='probe')
     ap.add_argument('--winget')
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--only-cheap', action='store_true')
+    ap.add_argument('--max-new', type=int, default=0, help='câte aplicații noi/de refăcut într-o rulare')
     args = ap.parse_args()
-    s = open(os.path.join(B, 'date.js'), encoding='utf-8').read()
-    D = json.loads(s[s.index('{'):s.rindex('}') + 1])
-    apps = sorted(D['apps'], key=lambda x: -x['pop'])
-    for x in D['ai']:
-        apps.append({'i': 'ai:' + x['i'], 'n': x['n'], 's': x['s'], 'o': 'w', 'p': x['p'], 'c': 'ai', 'd': x['d'], 'pop': 0})
+    apps = load_apps()
     if args.limit:
         apps = apps[:args.limit]
     brew = {}
@@ -279,28 +290,41 @@ def main():
     except Exception as e:
         print('fără cask.json', e)
     os.makedirs(args.out, exist_ok=True)
-    R, FACTS, t0, done = [], {}, time.time(), [0]
-    lock = threading.Lock()
+    pc, pf = os.path.join(args.out, 'capturi.json'), os.path.join(args.out, 'fapte.json')
+    OLD = {r['i']: r for r in json.load(open(pc))} if os.path.exists(pc) else {}
+    FACTS = json.load(open(pf)) if os.path.exists(pf) else {}
+    byid = {a['i']: a for a in apps}
+    # de refăcut: aplicații noi și capturi App Store de iPhone la aplicații de Mac
+    todo = [a for a in apps if a['i'] not in OLD or a['i'] not in FACTS or (
+        OLD[a['i']]['src'] == 'appstore' and 'm' in a.get('o', '') and OLD[a['i']]['shots'] and
+        OLD[a['i']]['shots'][0]['w'] < OLD[a['i']]['shots'][0]['h'])]
+    if args.max_new:
+        todo = todo[:args.max_new]
+    print('de verificat: %d din %d' % (len(todo), len(apps)), flush=True)
+    t0, done, lock = time.time(), [0], threading.Lock()
 
     def job(a):
         r, f = one(a, args, brew)
         with lock:
-            R.append(r)
+            old = OLD.get(a['i'])
+            if old and old.get('local') and r['src'] == 'site':
+                r = old
+            OLD[a['i']] = r
             FACTS[a['i']] = f
             done[0] += 1
             if done[0] % 50 == 0:
-                print('%d/%d  %.0fs' % (done[0], len(apps), time.time() - t0), flush=True)
+                print('%d/%d  %.0fs' % (done[0], len(todo), time.time() - t0), flush=True)
 
     with ThreadPoolExecutor(8) as ex:
-        list(ex.map(job, apps))
-    R.sort(key=lambda r: [x['i'] for x in apps].index(r['i']))
-    json.dump(R, open(os.path.join(args.out, 'capturi.json'), 'w'), ensure_ascii=False, indent=0)
-    json.dump(FACTS, open(os.path.join(args.out, 'fapte.json'), 'w'), ensure_ascii=False)
+        list(ex.map(job, todo))
+    R = [OLD[a['i']] for a in apps if a['i'] in OLD]
+    json.dump(R, open(pc, 'w'), ensure_ascii=False, indent=0)
+    json.dump({k: v for k, v in FACTS.items() if k in byid}, open(pf, 'w'), ensure_ascii=False)
     cnt = {}
     for r in R:
         cnt[r['src']] = cnt.get(r['src'], 0) + 1
-    rep = ['Aplicații verificate: %d (în %.0f s)' % (len(R), time.time() - t0)]
-    for k in ['flathub', 'wikipedia', 'appstore', 'msstore', 'snap', 'site']:
+    rep = ['Aplicații: %d (verificate acum %d, în %.0f s)' % (len(R), len(todo), time.time() - t0)]
+    for k in ['flathub', 'wikipedia', 'appstore', 'msstore', 'snap', 'site', 'og']:
         rep.append('  %-10s %5d  (%.1f%%)' % (k, cnt.get(k, 0), 100.0 * cnt.get(k, 0) / max(1, len(R))))
     print('\n'.join(rep))
     open(os.path.join(args.out, 'raport.txt'), 'w').write('\n'.join(rep) + '\n')

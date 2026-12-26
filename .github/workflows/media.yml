@@ -1,0 +1,93 @@
+name: Capturi și texte (zilnic, automat)
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+    inputs:
+      seed_run:
+        description: 'Prima pornire: rularea de probă din care se refolosesc datele'
+        default: '51968899047'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: media
+  cancel-in-progress: false
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Unelte
+        run: pip install --quiet pyyaml pillow playwright && python -m playwright install --with-deps chromium > /dev/null
+
+      - name: Ramura „media” (capturi, texte, fișiere pe aplicație)
+        run: |
+          if git ls-remote --exit-code --heads origin media > /dev/null; then
+            git clone --quiet --depth 1 -b media "$REPO_URL" media
+          else
+            mkdir media && git -C media init -q -b media && git -C media remote add origin "$REPO_URL"
+          fi
+          mkdir -p media/data media/shots media/a
+
+      - name: Prima pornire – refolosește proba
+        if: hashFiles('media/data/capturi.json') == ''
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: proba
+          path: /tmp/seed
+          run-id: ${{ inputs.seed_run || '51968899047' }}
+          github-token: ${{ github.token }}
+
+      - name: Copiază datele probei
+        if: hashFiles('media/data/capturi.json') == ''
+        run: |
+          [ -f /tmp/seed/capturi.json ] && cp /tmp/seed/capturi.json /tmp/seed/fapte.json media/data/ || true
+          git fetch --quiet origin proba && git show origin/proba:texte.json > media/data/texte.json || true
+          ls -la media/data
+
+      - name: Lista winget
+        continue-on-error: true
+        run: git clone --quiet --depth 1 --filter=blob:none --no-checkout https://github.com/microsoft/winget-pkgs.git /tmp/winget
+
+      - name: Date de bază
+        run: python3 -I build/fetch.py
+
+      - name: Capturi din surse (doar aplicații noi)
+        run: python3 build/media.py --out media/data --winget /tmp/winget
+
+      - name: Capturi la site-urile oficiale
+        run: python3 build/site_shot.py --capturi media/data/capturi.json --fapte media/data/fapte.json --dir media/shots --max 800
+
+      - name: Texte în română (Gemini)
+        continue-on-error: true
+        env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+        run: python3 build/texte.py --fapte media/data/fapte.json --out media/data/texte.json --max 3000 --minutes 150
+
+      - name: Fișiere pe aplicație
+        if: always()
+        run: python3 build/pack.py media && cat media/data/raport.txt || true
+
+      - name: Publică pe ramura „media”
+        if: always()
+        run: |
+          cd media
+          git config user.name "seotoolpro"; git config user.email "seotoolpro@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nicio schimbare."; exit 0; fi
+          git commit -qm "Capturi și texte $(date -u +%Y-%m-%d)"
+          git push --quiet origin media

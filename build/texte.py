@@ -47,7 +47,7 @@ def gem_models(key):
           and re.search(r'gemini-[\d.]+-(pro|flash)', m['name']) and not re.search(r'lite|image|tts|live|audio|thinking|exp|preview|embedding', m['name'])]
     flash = sorted([n for n in ok if '-flash' in n], key=ver, reverse=True)
     pro = sorted([n for n in ok if '-pro' in n], key=ver, reverse=True)
-    _MODEL.extend((flash[:1] + pro[:1] + flash[1:2]) or ['models/gemini-2.5-flash'])
+    _MODEL.extend(flash[:2] or ['models/gemini-2.5-flash'])
     print('modele Gemini:', _MODEL, flush=True)
     return _MODEL
 
@@ -55,7 +55,7 @@ def gem_models(key):
 def ask(model, facts, key):
     body = {'systemInstruction': {'parts': [{'text': SYS}]},
             'contents': [{'role': 'user', 'parts': [{'text': 'FAPTE:\n' + json.dumps(facts, ensure_ascii=False) + '\n\n' + FORMAT}]}],
-            'generationConfig': {'temperature': 0.3, 'responseMimeType': 'application/json', 'maxOutputTokens': 4096}}
+            'generationConfig': {'temperature': 0.3, 'responseMimeType': 'application/json', 'maxOutputTokens': 8192}}
     rq = urllib.request.Request(GAPI + model + ':generateContent', data=json.dumps(body).encode('utf-8'), method='POST',
                                 headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
     with urllib.request.urlopen(rq, timeout=180) as r:
@@ -104,6 +104,7 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--ids', default='')
     ap.add_argument('--max', type=int, default=40)
+    ap.add_argument('--minutes', type=float, default=0)
     args = ap.parse_args()
     token = os.environ.get('GEMINI_KEY')
     if not token:
@@ -111,8 +112,22 @@ def main():
     MODELS = gem_models(token)
     F = json.load(open(args.fapte, encoding='utf-8'))
     out = json.load(open(args.out, encoding='utf-8')) if os.path.exists(args.out) else {}
-    ids = [i for i in (args.ids.split(',') if args.ids else F.keys()) if i in F and i not in out][:args.max]
+    if args.ids:
+        order = args.ids.split(',')
+    else:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import media
+        order = [a['i'] for a in media.load_apps()]
+    ids = [i for i in order if i in F and i not in out][:args.max]
+    print('texte de scris acum: %d (gata deja: %d)' % (len(ids), len(out)), flush=True)
+    t0, q429 = time.time(), 0
     for i in ids:
+        if args.minutes and time.time() - t0 > args.minutes * 60:
+            print('timpul alocat s-a terminat; continuă la următoarea rulare')
+            break
+        if q429 >= 6:
+            print('cota zilnică Gemini pare atinsă; continuă la următoarea rulare')
+            break
         facts = clean(F[i])
         for attempt in range(4):
             model = MODELS[0] if attempt < 2 else MODELS[min(attempt - 1, len(MODELS) - 1)]
@@ -122,6 +137,7 @@ def main():
                 msg = e.read().decode('utf-8', 'replace')[:300].replace(token, '***')
                 print(i, model, 'HTTP', e.code, msg, flush=True)
                 if e.code == 429:
+                    q429 += 1
                     time.sleep(65 if attempt < 3 else 0)
                 continue
             except Exception as e:
@@ -129,6 +145,7 @@ def main():
                 continue
             err = check(t, F[i]['nume'])
             if not err:
+                q429 = 0
                 out[i] = t
                 print('ok', i, len(t['despre'].split()), 'cuvinte', flush=True)
                 break
