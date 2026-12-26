@@ -24,6 +24,14 @@ ap.add_argument('--max', type=int, default=0)
 a = ap.parse_args()
 R = json.load(open(a.capturi))
 F = json.load(open(a.fapte))
+os.makedirs(a.dir, exist_ok=True)
+adopt = 0
+for r in R:  # capturi deja făcute într-o rulare întreruptă
+    fid = r['i'].replace(':', '-') + '.webp'
+    if r['src'] == 'site' and not r.get('local') and os.path.exists(os.path.join(a.dir, fid)):
+        r['shots'], r['local'], r['tried'] = [{'u': 'shots/' + fid, 'w': 1280, 'h': 800}], 1, 1
+        adopt += 1
+print('capturi de site refolosite:', adopt)
 todo = [r for r in R if r['src'] == 'site' and not r.get('local') and not r.get('tried') and F.get(r['i'], {}).get('site')]
 if a.max:
     todo = todo[:a.max]
@@ -46,7 +54,9 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     ctx = b.new_context(viewport={'width': 1366, 'height': 854}, locale='en-US',
                         user_agent='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36')
-    for r in todo:
+    for k, r in enumerate(todo):
+        if k and k % 25 == 0:
+            json.dump(R, open(a.capturi, 'w'), ensure_ascii=False, indent=0)
         r['tried'] = 1
         url = F[r['i']]['site']
         pg = ctx.new_page()

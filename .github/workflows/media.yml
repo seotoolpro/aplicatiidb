@@ -72,6 +72,17 @@ jobs:
       - name: Capturi la site-urile oficiale
         run: python3 build/site_shot.py --capturi media/data/capturi.json --fapte media/data/fapte.json --dir media/shots --max 800
 
+      - name: Fișiere pe aplicație (capturi)
+        run: python3 build/pack.py media
+      - name: Publică capturile (înainte de texte)
+        run: |
+          cd media
+          git config user.name "seotoolpro"; git config user.email "seotoolpro@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nicio schimbare."; exit 0; fi
+          git commit -qm "Capturi și texte $(date -u +%Y-%m-%d)"
+          git push --quiet origin media
+
       - name: Texte în română (Gemini)
         continue-on-error: true
         env:
