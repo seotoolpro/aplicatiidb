@@ -1,0 +1,57 @@
+# id|Nume|firma|cat|pret(g/f/p)|romana(1/0)|site|pentru(s=studenti,c=creatori,a=afaceri)|descriere
+chatgpt|ChatGPT|OpenAI|chat|f|1|https://chatgpt.com/|sca|Asistent AI pentru scris, explicații, traduceri, imagini și cod, cu aplicații pe orice dispozitiv.
+claude|Claude|Anthropic|chat|f|1|https://claude.ai/|sa|Asistent AI foarte bun la texte lungi, analiză de documente și programare.
+gemini|Gemini|Google|chat|f|1|https://gemini.google.com/|sca|AI-ul Google, legat de Gmail, Drive și YouTube, cu plan gratuit generos.
+copilot|Microsoft Copilot|Microsoft|chat|f|1|https://copilot.microsoft.com/|sa|Asistent AI gratuit, integrat în Windows, Edge și Microsoft 365.
+perplexity|Perplexity|Perplexity|chat|f|1|https://www.perplexity.ai/|sa|Motor de căutare cu răspunsuri AI și surse citate pentru fiecare informație.
+deepseek|DeepSeek|DeepSeek|chat|g|1|https://chat.deepseek.com/|s|Chatbot AI gratuit, puternic la matematică, logică și programare.
+grok|Grok|xAI|chat|f|1|https://grok.com/|c|Asistent AI cu acces la postările de pe X și generare de imagini.
+mistral|Le Chat|Mistral AI|chat|f|1|https://chat.mistral.ai/|sa|Asistent AI european, rapid, cu căutare web și analiză de documente.
+meta-ai|Meta AI|Meta|chat|g|1|https://www.meta.ai/|c|AI-ul din WhatsApp, Instagram și Messenger, pentru întrebări și imagini.
+poe|Poe|Quora|chat|f|1|https://poe.com/|s|Acces la mai multe modele AI (GPT, Claude, Gemini) dintr-un singur loc.
+midjourney|Midjourney|Midjourney|imagini|p|1|https://www.midjourney.com/|c|Creează imagini artistice spectaculoase dintr-o descriere în cuvinte.
+dalle|ChatGPT Imagini|OpenAI|imagini|f|1|https://chatgpt.com/images|sc|Generare și editare de imagini direct în conversația cu ChatGPT.
+ideogram|Ideogram|Ideogram|imagini|f|1|https://ideogram.ai/|ca|Imagini AI cu text scris corect, ideale pentru afișe și logo-uri.
+leonardo|Leonardo AI|Canva|imagini|f|0|https://leonardo.ai/|c|Imagini și video AI pentru jocuri, design de produs și marketing.
+firefly|Adobe Firefly|Adobe|imagini|f|1|https://firefly.adobe.com/|ca|Imagini AI sigure pentru uz comercial, integrate în Photoshop.
+flux|Flux|Black Forest Labs|imagini|f|1|https://bfl.ai/|c|Model de imagini foarte realist, folosit în multe aplicații.
+krea|Krea|Krea|imagini|f|0|https://www.krea.ai/|c|Generare de imagini în timp real și mărire de rezoluție cu AI.
+remove-bg|remove.bg|Canva|imagini|f|1|https://www.remove.bg/|ca|Scoate fundalul unei poze automat, în câteva secunde.
+canva-ai|Canva AI|Canva|imagini|f|1|https://www.canva.com/ai-image-generator/|sca|Design rapid: postări, prezentări și poze cu funcții AI incluse.
+photoroom|Photoroom|Photoroom|imagini|f|1|https://www.photoroom.com/|a|Poze de produs profesionale cu fundal schimbat, pentru magazine online.
+runway|Runway|Runway|video|f|0|https://runwayml.com/|c|Generează și editează video din text sau imagini.
+sora|Sora|OpenAI|video|p|1|https://sora.com/|c|Video realist generat din descrieri, de la OpenAI.
+veo|Google Veo|Google|video|p|1|https://gemini.google.com/|c|Clipuri video cu sunet generate din text, disponibile în Gemini.
+kling|Kling AI|Kuaishou|video|f|0|https://klingai.com/|c|Video AI de calitate, cu mișcări realiste și clipuri lungi.
+capcut-ai|CapCut|ByteDance|video|f|1|https://www.capcut.com/|c|Editare video cu subtitrări automate și efecte AI.
+heygen|HeyGen|HeyGen|video|f|1|https://www.heygen.com/|ca|Avatare video care vorbesc și traducere video cu sincronizare a buzelor.
+synthesia|Synthesia|Synthesia|video|p|1|https://www.synthesia.io/|a|Video de prezentare cu avatar AI, fără cameră, pentru firme.
+descript|Descript|Descript|video|f|0|https://www.descript.com/|c|Editezi video și podcasturi modificând textul transcrierii.
+opus-clip|OpusClip|OpusClip|video|f|0|https://www.opus.pro/|c|Transformă un video lung în clipuri scurte pentru TikTok și Reels.
+elevenlabs|ElevenLabs|ElevenLabs|voce|f|1|https://elevenlabs.io/|ca|Voci AI realiste, inclusiv în limba română, și clonare de voce.
+suno|Suno|Suno|voce|f|1|https://suno.com/|c|Compune melodii complete, cu voce, dintr-o simplă descriere.
+udio|Udio|Udio|voce|f|0|https://www.udio.com/|c|Muzică AI de calitate în orice stil, din text.
+otter|Otter.ai|Otter.ai|voce|f|0|https://otter.ai/|sa|Transcrie ședințe și cursuri în timp real, cu rezumate.
+turboscribe|TurboScribe|TurboScribe|voce|f|1|https://turboscribe.ai/|sca|Transcriere audio și video în text, cu suport pentru română.
+github-copilot|GitHub Copilot|GitHub|cod|f|1|https://github.com/features/copilot|s|Asistent de programare în editor, completează și explică codul.
+cursor-ai|Cursor|Anysphere|cod|f|1|https://cursor.com/|s|Editor de cod cu AI care scrie și repară programe întregi.
+claude-code|Claude Code|Anthropic|cod|p|1|https://claude.com/product/claude-code|s|Agent de programare care lucrează direct în proiectul tău.
+lovable|Lovable|Lovable|cod|f|1|https://lovable.dev/|a|Creează aplicații web complete doar descriind ce vrei.
+bolt|Bolt.new|StackBlitz|cod|f|1|https://bolt.new/|a|Construiește și publică site-uri și aplicații din conversație.
+v0|v0|Vercel|cod|f|1|https://v0.app/|a|Generează interfețe și site-uri React din descrieri.
+replit|Replit|Replit|cod|f|1|https://replit.com/|s|Programare în browser, cu agent AI care face aplicația pentru tine.
+notebooklm|NotebookLM|Google|studiu|g|1|https://notebooklm.google.com/|s|Încarci notițe și cărți, îți face rezumate, întrebări și podcast.
+quizlet|Quizlet|Quizlet|studiu|f|1|https://quizlet.com/|s|Carduri de învățare și teste generate automat din notițe.
+deepl|DeepL|DeepL|studiu|f|1|https://www.deepl.com/|sa|Traducător AI foarte natural, cu traducere de documente întregi.
+grammarly|Grammarly|Grammarly|studiu|f|0|https://www.grammarly.com/|sa|Corectează gramatica și stilul textelor în engleză.
+khanmigo|Khanmigo|Khan Academy|studiu|f|0|https://www.khanmigo.ai/|s|Profesor AI care te ghidează pas cu pas, fără să-ți dea răspunsul direct.
+photomath|Photomath|Google|studiu|f|1|https://photomath.com/|s|Fotografiezi o problemă de matematică și primești rezolvarea explicată.
+gamma|Gamma|Gamma|productivitate|f|1|https://gamma.app/|sa|Prezentări, documente și site-uri gata făcute dintr-o descriere.
+notion-ai|Notion AI|Notion|productivitate|p|1|https://www.notion.com/product/ai|sa|AI în notițe: rezumate, scriere și căutare în documentele tale.
+otter-meet|Fathom|Fathom|productivitate|f|0|https://fathom.video/|a|Înregistrează ședințele Zoom și Meet și scrie notițele automat.
+zapier|Zapier AI|Zapier|afaceri|f|0|https://zapier.com/|a|Automatizări între aplicații, create prin descriere în cuvinte.
+jasper|Jasper|Jasper|afaceri|p|1|https://www.jasper.ai/|a|Texte de marketing pe vocea brandului: reclame, e-mailuri, articole.
+copy-ai|Copy.ai|Copy.ai|afaceri|f|1|https://www.copy.ai/|a|Texte pentru vânzări și marketing generate rapid.
+tidio|Tidio|Tidio|afaceri|f|0|https://www.tidio.com/|a|Chatbot AI pentru site, care răspunde clienților non-stop.
+manus|Manus|Manus|productivitate|f|1|https://manus.im/|a|Agent AI care face cercetări și sarcini complexe de la cap la coadă.
+character-ai|Character.AI|Character.AI|chat|f|1|https://character.ai/|c|Conversații cu personaje AI create de comunitate.

@@ -1,0 +1,11 @@
+# id|Nume|pagina|descriere
+imgconvert|ImgConvert|imgconvert|Conversie în lot HEIC, WebP, JPG și PNG, redimensionare și mărime maximă în KB.
+screenpro|ScreenPro|screenpro|Capturi și înregistrări de ecran, cu editor video pentru YouTube, TikTok, Reels și Shorts.
+uninstallpro|UninstallPro|uninstallpro|Dezinstalare completă: aplicația, datele, cache-ul, setările și procesele de fundal.
+cleanmacos|CleanMacOS|cleanmacos|Găsește și curăță cache-uri, jurnale vechi și resturi de aplicații dezinstalate.
+seotoolaudit|SEOToolAudit|seotoolaudit|Audit SEO complet pentru orice pagină, cu explicație și soluție pentru fiecare problemă.
+codenote|CodeNote|codenote|Editor de cod cu evidențiere pentru 16 limbaje, file, fragmente și previzualizare HTML.
+renamerpro|RenamerPro|renamerpro|Redenumire în masă a fișierelor, cu reguli înlănțuite și previzualizare live.
+folderpro|FolderPro|folderpro|Structuri de foldere din șabloane și organizarea automată a pozelor, video și documentelor.
+macpulse|MacPulse|macpulse|Monitor pentru CPU, RAM, disc, rețea și temperaturi, cu vedere în bara de meniu.
+newfile|NewFile|newfile|Opțiunea „Fișier nou” în meniul contextual din Finder, în 11 formate.

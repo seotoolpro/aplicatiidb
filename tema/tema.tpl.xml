@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' expr:class='data:view.isHomepage ? "is-home-view" : (data:view.isPost ? "is-post" : "")' expr:data-home='data:blog.canonicalHomepageUrl' lang='ro' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='UTF-8'/>
+<meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
+<meta content='#090b12' name='theme-color'/>
+<meta content='noindex,nofollow' name='robots'/>
+<meta content='light dark' name='color-scheme'/>
+<script>//<![CDATA[
+(function(){var r=document.documentElement,t=null;try{t=localStorage.getItem('adb-theme')}catch(e){}
+r.setAttribute('data-theme',t==='light'||t==='dark'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+if(/\/p\/(aplicatie|exploreaza|ai|alternative)\.html$/.test(location.pathname))r.classList.add('app-page');})();
+//]]></script>
+<b:include data='blog' name='all-head-content'/>
+<b:if cond='data:view.isHomepage'>
+<title>AplicatiiDB · Programe pentru Windows, Mac, Linux și unelte AI, în română</title>
+<meta content='Catalog de aplicații pentru Windows, Mac și Linux și unelte AI, explicate în română: ce fac, cât costă, alternative gratuite și link spre site-ul oficial.' name='description'/>
+<b:elseif cond='data:view.isPage and data:view.title == &quot;aplicatie&quot;'/>
+<title>Aplicație: ce este, descărcare și alternative · AplicatiiDB</title>
+<meta content='Ce face aplicația, pe ce sisteme merge, cât costă, link oficial de descărcare și alternative gratuite.' name='description'/>
+<b:elseif cond='data:view.isPage and data:view.title == &quot;exploreaza&quot;'/>
+<title>Aplicații pentru Windows, Mac și Linux · AplicatiiDB</title>
+<meta content='Cele mai bune programe pentru Windows, Mac și Linux, pe categorii, cu filtre pentru aplicații gratuite și open-source.' name='description'/>
+<b:elseif cond='data:view.isPage and data:view.title == &quot;ai&quot;'/>
+<title>Unelte AI explicate în română · AplicatiiDB</title>
+<meta content='Cele mai bune unelte de inteligență artificială: chat, imagini, video, voce și cod. Ce fac, cât costă și dacă știu română.' name='description'/>
+<b:elseif cond='data:view.isPage and data:view.title == &quot;alternative&quot;'/>
+<title>Alternative gratuite la programele populare · AplicatiiDB</title>
+<meta content='Alternative gratuite și open-source la Photoshop, Office, TeamViewer, WinRAR și alte programe populare.' name='description'/>
+<b:else/>
+<title><data:view.title.escaped/> · AplicatiiDB</title>
+</b:if>
+<b:if cond='data:view.isSearch or data:view.isArchive or data:view.isError'><meta content='noindex,follow' name='robots'/></b:if>
+<meta content='AplicatiiDB' property='og:site_name'/>
+<meta content='ro_RO' property='og:locale'/>
+<b:if cond='data:view.isPost'><meta content='article' property='og:type'/><b:else/><meta content='website' property='og:type'/></b:if>
+<meta content='summary_large_image' name='twitter:card'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link as='style' href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap' onload='this.onload=null;this.rel=&quot;stylesheet&quot;' rel='preload'/>
+<noscript><link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap' rel='stylesheet'/></noscript>
+<link href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%2232%22 y2=%2232%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%230d9488%22/%3E%3Cstop offset=%221%22 stop-color=%22%236366f1%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2232%22 height=%2232%22 rx=%229%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2216%22 y=%2222.5%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2218%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EA%3C/text%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<b:skin><![CDATA[
+/*@@CSS@@*/
+]]></b:skin>
+<b:template-skin><![CDATA[
+body#layout{display:block;background:#f5f6fa;padding:20px}
+body#layout .top,body#layout .ft,body#layout #app,body#layout #app2,body#layout .drawer,body#layout .so{display:none}
+body#layout .section{margin:0 0 16px}
+body#layout .section h4{font-size:15px}
+]]></b:template-skin>
+</head>
+<body>
+<!--@@HEADER@@-->
+<header class='top'><div class='wrap'>
+<a aria-label='AplicatiiDB, prima pagină' class='logo' expr:href='data:blog.canonicalHomepageUrl'><i>A</i><em>Aplicatii<span>DB</span></em></a>
+<nav aria-label='Meniu principal' class='nav'><a data-nav='aplicatii' expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html"'>Aplicații</a><a data-nav='ai' expr:href='data:blog.canonicalHomepageUrl + "p/ai.html"'>Unelte AI</a><a data-nav='gratuite' expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?pret=gratuite"'>Gratuite</a><a data-nav='alternative' expr:href='data:blog.canonicalHomepageUrl + "p/alternative.html"'>Alternative</a><a data-nav='articole' expr:href='data:blog.canonicalHomepageUrl + "search?max-results=12"'>Articole</a></nav>
+<button class='srch js-search' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='m20 20-3.5-3.5'></path></svg><span>Caută aplicații&#8230;</span><kbd>/</kbd></button>
+<button aria-label='Caută' class='ibtn srch-m js-search' style='margin-left:auto' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='m20 20-3.5-3.5'></path></svg></button>
+<button aria-label='Schimbă tema' class='ibtn' id='tt' type='button'><svg aria-hidden='true' class='i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z'></path></svg><svg aria-hidden='true' class='i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<button aria-label='Meniu' class='ibtn burger js-menu' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2' viewBox='0 0 24 24'><path d='M4 7h16M4 12h16M4 17h16'></path></svg></button>
+</div></header>
+<div class='drawer' id='drawer'><div class='shade'></div><nav aria-label='Meniu mobil'><button aria-label='Închide meniul' class='ibtn x' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><path d='M6 6l12 12M18 6 6 18'></path></svg></button><a expr:href='data:blog.canonicalHomepageUrl'>Acasă</a><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html"'>Toate aplicațiile</a><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?os=windows"'>Pentru Windows</a><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?os=mac"'>Pentru Mac</a><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?os=linux"'>Pentru Linux</a><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?pret=gratuite"'>Aplicații gratuite</a><a expr:href='data:blog.canonicalHomepageUrl + "p/ai.html"'>Unelte AI</a><a expr:href='data:blog.canonicalHomepageUrl + "p/alternative.html"'>Alternative</a><a expr:href='data:blog.canonicalHomepageUrl + "search?max-results=12"'>Articole</a></nav></div>
+<div aria-label='Căutare' class='so' id='so' role='dialog'><div class='so-box'><div class='so-in'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='m20 20-3.5-3.5'></path></svg><label class='sr-only' for='so-q'>Caută aplicații</label><input autocomplete='off' id='so-q' placeholder='Caută aplicații sau unelte AI, de exemplu „pdf”' type='search'/><kbd class='js-so-x'>ESC</kbd></div><div class='so-res' id='so-res'></div></div></div>
+<!--@@/HEADER@@-->
+<div id='app'></div>
+<main>
+<b:section class='main-sec' id='main' maxwidgets='1' name='Conținut' showaddelement='no'>
+<b:widget id='Blog1' locked='true' title='Postări' type='Blog' version='2' visible='true'>
+<b:includable id='main'>
+<b:if cond='data:view.isSingleItem'>
+  <b:loop values='data:posts' var='post'>
+  <b:if cond='data:view.isPost'>
+  <article class='wrap'><div class='article'>
+    <nav class='crumbs'><a expr:href='data:blog.canonicalHomepageUrl'>Acasă</a><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><path d='m9 6 6 6-6 6'></path></svg><a expr:href='data:blog.canonicalHomepageUrl + "search?max-results=12"'>Articole</a></nav>
+    <h1><data:post.title/></h1>
+    <div class='art-meta'>
+      <b:loop values='data:post.labels' var='label'><a class='tag' expr:href='data:label.url + "?max-results=12"'><data:label.name/></a></b:loop>
+      <time expr:datetime='data:post.date.iso8601'><data:post.date/></time>
+    </div>
+    <div class='post-body'><data:post.body/></div>
+    <div class='share'><span>Distribuie</span><button class='btn s js-share' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='18' cy='5' r='3'></circle><circle cx='6' cy='12' r='3'></circle><circle cx='18' cy='19' r='3'></circle><path d='m8.6 13.5 6.8 4M15.4 6.5l-6.8 4'></path></svg>Distribuie</button></div>
+  </div></article>
+  <b:else/>
+  <article class='wrap'><div class='article page-art'>
+    <h1><data:post.title/></h1>
+    <div class='post-body'><data:post.body/></div>
+  </div></article>
+  </b:if>
+  </b:loop>
+<b:else/>
+  <section class='wrap home-news'>
+    <div class='list-h'>
+      <div>
+        <b:if cond='data:view.isLabelSearch'>
+          <h1><data:view.search.label/></h1><p>Articole din această categorie</p>
+        <b:elseif cond='data:view.search.query'/>
+          <h1>Articole despre „<data:view.search.query/>”</h1><p>Rezultatele căutării în articole</p>
+        <b:elseif cond='data:view.isHomepage'/>
+          <h2>Articole și ghiduri</h2><p>Tutoriale și recomandări de aplicații</p>
+        <b:else/>
+          <h1>Articole și ghiduri</h1><p>Toate articolele</p>
+        </b:if>
+      </div>
+      <b:if cond='data:view.isHomepage'><a class='btn s' expr:href='data:blog.canonicalHomepageUrl + "search?max-results=12"'>Toate articolele</a></b:if>
+    </div>
+    <div class='news'>
+    <b:loop values='data:posts' var='post'>
+      <a class='nc' expr:href='data:post.url'>
+        <div class='im'><b:if cond='data:post.featuredImage'><img expr:alt='data:post.title' expr:src='resizeImage(data:post.featuredImage, 640, "16:9")' loading='lazy'/></b:if></div>
+        <div class='b'><h3><data:post.title/></h3><p><data:post.snippets.short/></p><time expr:datetime='data:post.date.iso8601'><data:post.date/></time></div>
+      </a>
+    </b:loop>
+    </div>
+    <b:if cond='data:posts.empty'><div class='empty'><b>Încă nu avem articole aici</b>Revino curând.</div></b:if>
+    <div class='pager'>
+      <b:if cond='data:newerPageUrl'><a class='btn s' expr:href='data:newerPageUrl'>&#8592; Mai noi</a></b:if>
+      <b:if cond='data:olderPageUrl'><a class='btn s' expr:href='data:olderPageUrl'>Mai vechi &#8594;</a></b:if>
+    </div>
+  </section>
+</b:if>
+</b:includable>
+</b:widget>
+</b:section>
+</main>
+<div id='app2'></div>
+<b:section class='ads-src' id='reclame' name='Reclame' showaddelement='yes'>
+<b:widget id='HTML1' locked='false' title='Reclamă 1 · Acasă' type='HTML' version='2' visible='true'>
+<b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
+<b:includable id='main'><template class='ad-src' expr:data-w='data:widget.instanceId'><data:content/></template></b:includable>
+</b:widget>
+<b:widget id='HTML2' locked='false' title='Reclamă 2 · Aplicație, sub descriere' type='HTML' version='2' visible='true'>
+<b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
+<b:includable id='main'><template class='ad-src' expr:data-w='data:widget.instanceId'><data:content/></template></b:includable>
+</b:widget>
+<b:widget id='HTML3' locked='false' title='Reclamă 3 · Aplicație, lateral' type='HTML' version='2' visible='true'>
+<b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
+<b:includable id='main'><template class='ad-src' expr:data-w='data:widget.instanceId'><data:content/></template></b:includable>
+</b:widget>
+<b:widget id='HTML4' locked='false' title='Reclamă 4 · Liste' type='HTML' version='2' visible='true'>
+<b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
+<b:includable id='main'><template class='ad-src' expr:data-w='data:widget.instanceId'><data:content/></template></b:includable>
+</b:widget>
+<b:widget id='HTML5' locked='false' title='Reclamă 5 · Articol, mijloc' type='HTML' version='2' visible='true'>
+<b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
+<b:includable id='main'><template class='ad-src' expr:data-w='data:widget.instanceId'><data:content/></template></b:includable>
+</b:widget>
+<b:widget id='HTML6' locked='false' title='Reclamă 6 · Articol, final' type='HTML' version='2' visible='true'>
+<b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
+<b:includable id='main'><template class='ad-src' expr:data-w='data:widget.instanceId'><data:content/></template></b:includable>
+</b:widget>
+</b:section>
+<b:section class='contact-src' id='contact-src' maxwidgets='1' name='Formular contact' showaddelement='no'>
+<b:widget id='ContactForm1' locked='true' title='Contact' type='ContactForm' version='2' visible='true'>
+<b:includable id='main'>
+<div class='contact-form-widget' hidden='hidden'>
+<form class='ct-form' name='contact-form'>
+<div class='ct-row'>
+<div class='ct-f'><label for='ContactForm1_contact-form-name'>Nume</label><input autocomplete='name' class='contact-form-name' id='ContactForm1_contact-form-name' name='name' placeholder='Numele tău' type='text' value=''/></div>
+<div class='ct-f'><label for='ContactForm1_contact-form-email'>Email *</label><input autocomplete='email' class='contact-form-email' id='ContactForm1_contact-form-email' name='email' placeholder='nume@exemplu.ro' type='email' value=''/></div>
+</div>
+<div class='ct-f'><label for='ContactForm1_contact-form-email-message'>Mesaj *</label><textarea class='contact-form-email-message' id='ContactForm1_contact-form-email-message' name='email-message' placeholder='Scrie mesajul tău…' rows='6'></textarea></div>
+<div class='ct-foot'>
+<p class='ct-note'>Adresa ta de email e folosită doar ca să îți pot răspunde.</p>
+<input class='contact-form-button contact-form-button-submit ct-send' id='ContactForm1_contact-form-submit' type='button' value='Trimite mesajul'/>
+</div>
+<p class='contact-form-error-message ct-err' id='ContactForm1_contact-form-error-message'></p>
+<p class='contact-form-success-message ct-ok' id='ContactForm1_contact-form-success-message'></p>
+</form>
+</div>
+</b:includable>
+</b:widget>
+</b:section>
+<!--@@FOOTER@@-->
+<footer class='ft'><div class='wrap ft-in'>
+<div><a class='logo' expr:href='data:blog.canonicalHomepageUrl'><i>A</i><em>Aplicatii<span>DB</span></em></a><p>Programe pentru Windows, Mac și Linux și unelte AI, explicate în română. Nu găzduim fișiere: te trimitem mereu pe site-ul oficial.</p></div>
+<div><h2 class='h4'>Aplicații</h2><ul><li><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?os=windows"'>Pentru Windows</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?os=mac"'>Pentru Mac</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?os=linux"'>Pentru Linux</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?pret=gratuite"'>Gratuite</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/ai.html"'>Unelte AI</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/alternative.html"'>Alternative</a></li></ul></div>
+<div><h2 class='h4'>AplicatiiDB</h2><ul><li><a expr:href='data:blog.canonicalHomepageUrl + "search?max-results=12"'>Articole și ghiduri</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/despre-noi.html"'>Despre noi</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/contact.html"'>Contact</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/politica-de-confidentialitate.html"'>Confidențialitate</a></li><li><a expr:href='data:blog.canonicalHomepageUrl + "p/termeni-si-conditii.html"'>Termeni și condiții</a></li></ul></div>
+<div><h2 class='h4'>Din aceeași rețea</h2><ul><li><a href='https://www.seotoolpro.ro/' rel='noopener'>SEO Tool Pro · aplicații Mac</a></li><li><a href='https://www.mtdb.ro/' rel='noopener'>MTDb.ro · filme și seriale</a></li><li><a href='https://www.jocuridb.ro/' rel='noopener'>JocuriDB · jocuri</a></li><li><a href='https://www.calculeinteligente.ro/' rel='noopener'>Calcule Inteligente</a></li></ul></div>
+</div><div class='wrap ft-b'><span>&#169; <span id='y'>2026</span> AplicatiiDB</span><span>Mărcile aparțin proprietarilor lor. Date despre aplicații: <a href='https://formulae.brew.sh/' rel='noopener' target='_blank'>Homebrew</a>, <a href='https://flathub.org/' rel='noopener' target='_blank'>Flathub</a>, <a href='https://github.com/microsoft/winget-pkgs' rel='noopener' target='_blank'>winget</a>.</span></div></footer>
+<!--@@/FOOTER@@-->
+<script>//<![CDATA[
+document.getElementById('y').textContent=new Date().getFullYear();
+/*@@DATA@@*/
+/*@@JS@@*/
+//]]></script>
+</body>
+</html>

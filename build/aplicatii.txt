@@ -1,0 +1,194 @@
+# id|Nume|cat|grup|pret(g/f/p)|extra(a=Android,i=iOS,w=Web,m=Mac,W=Win,l=Linux)|brew|flathub|winget|site|descriere
+chrome|Google Chrome|browsere|browser|g|ai|google-chrome|com.google.Chrome|Google.Chrome|https://www.google.com/chrome/|Cel mai folosit browser, rapid, cu sincronizare prin contul Google și mii de extensii.
+firefox|Mozilla Firefox|browsere|browser|g|ai|firefox|org.mozilla.firefox|Mozilla.Firefox|https://www.mozilla.org/firefox/|Browser open-source, axat pe confidențialitate, cu protecție împotriva urmăririi.
+brave|Brave|browsere|browser|g|ai|brave-browser|com.brave.Browser|Brave.Brave|https://brave.com/|Browser bazat pe Chromium care blochează reclamele și trackerele din start.
+edge|Microsoft Edge|browsere|browser|g|ai|microsoft-edge|com.microsoft.Edge|Microsoft.Edge|https://www.microsoft.com/edge|Browserul Microsoft, cu Copilot integrat, mod de economisire a memoriei și citire cu voce.
+opera|Opera|browsere|browser|g|ai|opera|com.opera.Opera|Opera.Opera|https://www.opera.com/|Browser cu VPN gratuit, blocare de reclame și mesagerie în bara laterală.
+opera-gx|Opera GX|browsere|browser|g|ai|opera-gx||Opera.OperaGX|https://www.opera.com/gx|Browser pentru gameri, cu limitare de RAM, CPU și rețea și integrare Twitch și Discord.
+vivaldi|Vivaldi|browsere|browser|g|ai|vivaldi|com.vivaldi.Vivaldi|Vivaldi.Vivaldi|https://vivaldi.com/|Browser foarte personalizabil, cu e-mail, calendar și grupare de file integrate.
+arc|Arc|browsere|browser|g|i|arc||TheBrowserCompany.Arc|https://arc.net/|Browser modern cu file verticale, spații de lucru separate și design minimalist.
+tor|Tor Browser|browsere|browser|g|a|tor-browser|org.torproject.torbrowser-launcher|TorProject.TorBrowser|https://www.torproject.org/|Navigare anonimă prin rețeaua Tor, pentru confidențialitate maximă.
+librewolf|LibreWolf|browsere|browser|g||librewolf|io.gitlab.librewolf-community|LibreWolf.LibreWolf|https://librewolf.net/|Variantă de Firefox fără telemetrie, configurată pentru confidențialitate.
+zen|Zen Browser|browsere|browser|g||zen|app.zen_browser.zen|Zen-Team.Zen-Browser|https://zen-browser.app/|Browser bazat pe Firefox, cu file verticale și spații de lucru, elegant și rapid.
+whatsapp|WhatsApp|comunicare|mesagerie|g|aiwW|whatsapp||9NKSQGP7F2NH|https://www.whatsapp.com/download|Mesagerie, apeluri video și grupuri, sincronizate cu telefonul.
+telegram|Telegram|comunicare|mesagerie|g|aiw|telegram|org.telegram.desktop|Telegram.TelegramDesktop|https://desktop.telegram.org/|Mesagerie rapidă în cloud, cu canale, grupuri mari și fișiere de până la 2 GB.
+signal|Signal|comunicare|mesagerie|g|ai|signal|org.signal.Signal|OpenWhisperSystems.Signal|https://signal.org/|Mesagerie cu criptare end-to-end, recomandată pentru confidențialitate.
+discord|Discord|comunicare|chat-comunitati|g|aiw|discord|com.discordapp.Discord|Discord.Discord|https://discord.com/|Chat vocal, video și text pentru comunități, gameri și echipe.
+slack|Slack|comunicare|chat-echipe|f|aiw|slack|com.slack.Slack|SlackTechnologies.Slack|https://slack.com/|Comunicare pe canale pentru echipe, cu integrări pentru sute de aplicații.
+teams|Microsoft Teams|comunicare|chat-echipe|f|aiw|microsoft-teams||Microsoft.Teams|https://www.microsoft.com/microsoft-teams|Chat, ședințe video și colaborare pe documente, integrat cu Microsoft 365.
+zoom|Zoom|comunicare|video-call|f|aiw|zoom|us.zoom.Zoom|Zoom.Zoom|https://zoom.us/|Ședințe video și webinarii stabile, cu partajare de ecran și înregistrare.
+skype|Google Meet|comunicare|video-call|g|aiw||||https://meet.google.com/|Apeluri video direct din browser, gratuite, cu un cont Google.
+messenger|Messenger|comunicare|mesagerie|g|aiwW|||9WZDNCRF0083|https://www.messenger.com/|Chat și apeluri cu prietenii de pe Facebook, de pe calculator.
+thunderbird|Thunderbird|comunicare|email|g|a|thunderbird|org.mozilla.Thunderbird|Mozilla.Thunderbird|https://www.thunderbird.net/|Client de e-mail gratuit, cu mai multe conturi, calendar și filtre anti-spam.
+spark|Spark Mail|comunicare|email|f|ai|readdle-spark||Readdle.Spark|https://sparkmailapp.com/|Client de e-mail inteligent, cu inbox prioritar și funcții AI.
+outlook|Microsoft Outlook|comunicare|email|f|aiwWm|microsoft-outlook||9NRX63209R7B|https://www.microsoft.com/outlook|E-mail, calendar și contacte, parte din Microsoft 365.
+libreoffice|LibreOffice|birou|office|g||libreoffice|org.libreoffice.LibreOffice|TheDocumentFoundation.LibreOffice|https://www.libreoffice.org/|Suită office gratuită: text, tabele și prezentări, compatibilă cu Word și Excel.
+office|Microsoft 365|birou|office|p|aiw|microsoft-office||Microsoft.Office|https://www.microsoft.com/microsoft-365|Word, Excel, PowerPoint și Outlook, standardul pentru documente de birou.
+onlyoffice|ONLYOFFICE|birou|office|g|ai|onlyoffice|org.onlyoffice.desktopeditors|ONLYOFFICE.DesktopEditors|https://www.onlyoffice.com/|Suită office gratuită, cu interfață asemănătoare Microsoft Office și compatibilitate foarte bună.
+wps|WPS Office|birou|office|f|ai|wpsoffice|com.wps.Office|Kingsoft.WPSOffice|https://www.wps.com/|Suită office ușoară, cu documente, tabele, prezentări și PDF.
+google-docs|Google Docs|birou|office|g|aiw||||https://docs.google.com/|Documente, tabele și prezentări online, cu editare în timp real alături de alții.
+notion|Notion|birou|notite|f|aiw|notion||Notion.Notion|https://www.notion.com/|Notițe, documente, baze de date și planificare de proiecte, totul într-un loc.
+obsidian|Obsidian|birou|notite|g|ai|obsidian|md.obsidian.Obsidian|Obsidian.Obsidian|https://obsidian.md/|Notițe în Markdown, salvate local, cu legături între ele și grafic de idei.
+evernote|Evernote|birou|notite|f|aiw|evernote||evernote.evernote|https://evernote.com/|Notițe, liste și documente scanate, sincronizate pe toate dispozitivele.
+onenote|Microsoft OneNote|birou|notite|g|aiw|microsoft-onenote||Microsoft.Office.OneNote|https://www.onenote.com/|Caiet digital gratuit, cu secțiuni, desene de mână și sincronizare OneDrive.
+joplin|Joplin|birou|notite|g|ai|joplin|net.cozic.joplin_desktop|Joplin.Joplin|https://joplinapp.org/|Notițe open-source, criptate, cu sincronizare prin Dropbox, OneDrive sau Nextcloud.
+logseq|Logseq|birou|notite|g|ai|logseq|com.logseq.Logseq|Logseq.Logseq|https://logseq.com/|Notițe sub formă de listă și jurnal zilnic, salvate local, open-source.
+todoist|Todoist|birou|sarcini|f|aiw|todoist-app|com.todoist.Todoist|Doist.Todoist|https://todoist.com/|Liste de sarcini simple și puternice, cu termene, priorități și proiecte.
+ticktick|TickTick|birou|sarcini|f|aiw|ticktick||Appest.TickTick|https://ticktick.com/|Sarcini, calendar, obiceiuri și cronometru Pomodoro într-o singură aplicație.
+trello|Trello|birou|sarcini|f|aiwm|||9NBLGGH4XXVW|https://trello.com/|Organizare vizuală pe table și carduri, pentru proiecte personale sau de echipă.
+adobe-reader|Adobe Acrobat Reader|birou|pdf|g|ai|adobe-acrobat-reader||Adobe.Acrobat.Reader.64-bit|https://get.adobe.com/reader/|Cititorul PDF standard, cu semnare, comentarii și completare de formulare.
+sumatra|SumatraPDF|birou|pdf|g|W|||SumatraPDF.SumatraPDF|https://www.sumatrapdfreader.org/|Cititor PDF, ePub și CBZ minuscul și foarte rapid pentru Windows.
+okular|Okular|birou|pdf|g|||org.kde.okular|KDE.Okular|https://okular.kde.org/|Cititor de documente PDF, ePub și imagini, cu adnotări, de la KDE.
+pdfgear|PDFgear|birou|pdf|g|aim|||PDFgear.PDFgear|https://www.pdfgear.com/|Editor PDF gratuit, cu conversie, îmbinare, semnare și asistent AI.
+calibre|Calibre|birou|ebook|g||calibre|com.calibre_ebook.calibre|calibre.calibre|https://calibre-ebook.com/|Biblioteca de cărți electronice: organizare, conversie între formate și trimitere pe Kindle.
+xmind|XMind|birou|mindmap|f|ai|xmind|net.xmind.XMind|Xmind.Xmind|https://xmind.com/|Hărți mentale și diagrame de idei, pentru planificare și învățare.
+drawio|draw.io|birou|diagrame|g|w|drawio|com.jgraph.drawio.desktop|JGraph.Draw|https://www.drawio.com/|Diagrame, scheme logice și organigrame gratuite, online sau offline.
+anki|Anki|educatie|invatare|g|ai|anki|net.ankiweb.Anki|Anki.Anki|https://apps.ankiweb.net/|Carduri de memorare cu repetiție spațiată, ideale pentru examene și limbi străine.
+geogebra|GeoGebra|educatie|matematica|g|aiw|geogebra|org.geogebra.GeoGebra|GeoGebra.Classic|https://www.geogebra.org/|Matematică interactivă: grafice, geometrie, algebră și calcul, pentru elevi și profesori.
+duolingo|Duolingo|educatie|limbi|f|aiw||||https://www.duolingo.com/|Învățare de limbi străine prin lecții scurte, sub formă de joc.
+stellarium|Stellarium|educatie|astronomie|g|ai|stellarium|org.stellarium.Stellarium|Stellarium.Stellarium|https://stellarium.org/|Planetariu realist pe calculator: stele, planete și constelații în timp real.
+gimp|GIMP|foto|editor-foto|g||gimp|org.gimp.GIMP|GIMP.GIMP.3|https://www.gimp.org/|Editor foto gratuit și puternic, cu straturi, măști și filtre, alternativă la Photoshop.
+photoshop|Adobe Photoshop|foto|editor-foto|p|aiwWm|||XPFD4T9N395QN6|https://www.adobe.com/products/photoshop.html|Standardul profesional pentru editare foto, cu funcții AI generative.
+photopea|Photopea|foto|editor-foto|f|w||||https://www.photopea.com/|Editor foto online asemănător cu Photoshop, deschide fișiere PSD direct în browser.
+krita|Krita|foto|desen|g|a|krita|org.kde.krita|KDE.Krita|https://krita.org/|Program de pictură digitală gratuit, pentru ilustrații, benzi desenate și concept art.
+paint-net|Paint.NET|foto|editor-foto|g|W||||https://www.getpaint.net/|Editor foto simplu și rapid pentru Windows, cu straturi și efecte.
+affinity|Affinity|foto|editor-foto|g|i|affinity||Canva.Affinity|https://www.affinity.studio/|Editare foto, design vectorial și paginare într-o singură aplicație profesională.
+inkscape|Inkscape|foto|vectorial|g||inkscape|org.inkscape.Inkscape|Inkscape.Inkscape|https://inkscape.org/|Editor de grafică vectorială gratuit, alternativă la Illustrator, salvează în SVG.
+illustrator|Adobe Illustrator|foto|vectorial|p|iWm||||https://www.adobe.com/products/illustrator.html|Programul profesional pentru logo-uri, ilustrații și grafică vectorială.
+figma|Figma|foto|ui-design|f|w|figma||Figma.Figma|https://www.figma.com/|Design de interfețe și prototipuri, colaborativ, direct în browser.
+canva|Canva|foto|design-online|f|aiw|canva||Canva.Canva|https://www.canva.com/|Design simplu pentru postări, prezentări, CV-uri și afișe, cu mii de șabloane.
+darktable|darktable|foto|raw|g||darktable|org.darktable.Darktable|darktable.darktable|https://www.darktable.org/|Editor de fotografii RAW gratuit, alternativă la Lightroom.
+lightroom|Adobe Lightroom|foto|raw|p|aiw|adobe-creative-cloud||Adobe.CreativeCloud|https://www.adobe.com/products/photoshop-lightroom.html|Organizare și editare foto profesională, cu presetări și sincronizare în cloud.
+irfanview|IrfanView|foto|viewer-foto|g|W||||https://www.irfanview.com/|Vizualizator de imagini foarte rapid pentru Windows, cu conversie în lot.
+xnview|XnView MP|foto|viewer-foto|g||xnviewmp|com.xnview.XnViewMP|XnSoft.XnViewMP|https://www.xnview.com/|Vizualizator și convertor de imagini pentru peste 500 de formate.
+upscayl|Upscayl|foto|ai-foto|g||upscayl|org.upscayl.Upscayl|Upscayl.Upscayl|https://upscayl.org/|Mărește rezoluția pozelor cu AI, local, gratuit și open-source.
+blender|Blender|foto|3d|g||blender|org.blender.Blender|BlenderFoundation.Blender|https://www.blender.org/|Suită 3D completă și gratuită: modelare, animație, randare și editare video.
+sketchup|SketchUp|foto|3d|f|w|sketchup||Trimble.SketchUp.2025|https://www.sketchup.com/|Modelare 3D simplă pentru arhitectură, design interior și mobilier.
+freecad|FreeCAD|foto|cad|g||freecad|org.freecad.FreeCAD|FreeCAD.FreeCAD|https://www.freecad.org/|Proiectare CAD 3D parametrică, gratuită, pentru inginerie și printare 3D.
+vlc|VLC|multimedia|player-video|g|ai|vlc|org.videolan.VLC|VideoLAN.VLC|https://www.videolan.org/vlc/|Playerul care deschide orice format video și audio, gratuit și fără reclame.
+mpc-hc|MPC-HC|multimedia|player-video|g||||clsid2.mpc-hc|https://github.com/clsid2/mpc-hc|Player video clasic și ușor pentru Windows, cu suport pentru toate formatele.
+iina|IINA|multimedia|player-video|g||iina|||https://iina.io/|Player video modern pentru Mac, construit pe mpv, cu interfață nativă.
+mpv|mpv|multimedia|player-video|g||stolendata-mpv|io.mpv.Mpv|mpv.net|https://mpv.io/|Player video minimalist și performant, controlat din tastatură.
+potplayer|PotPlayer|multimedia|player-video|g||||Daum.PotPlayer|https://potplayer.daum.net/|Player video pentru Windows, cu multe opțiuni și accelerare hardware.
+kodi|Kodi|multimedia|media-center|g|a|kodi|tv.kodi.Kodi|XBMCFoundation.Kodi|https://kodi.tv/|Media center pentru filme, seriale și muzică, ideal pe televizor.
+plex|Plex|multimedia|media-center|f|aiw|plex||Plex.Plex|https://www.plex.tv/|Serverul tău personal de filme și muzică, disponibil oriunde.
+jellyfin|Jellyfin|multimedia|media-center|g|ai|jellyfin|com.github.iwalton3.jellyfin-media-player|Jellyfin.Server|https://jellyfin.org/|Server media gratuit și open-source, alternativă la Plex, fără abonament.
+stremio|Stremio|multimedia|media-center|g|ai|stremio|com.stremio.Stremio|Stremio.Stremio|https://www.stremio.com/|Centralizează filmele și serialele din mai multe surse, cu extensii.
+spotify|Spotify|multimedia|muzica|f|aiw|spotify|com.spotify.Client|Spotify.Spotify|https://www.spotify.com/|Milioane de melodii și podcasturi, cu playlisturi personalizate.
+apple-music|Apple Music|multimedia|muzica|p|aiwW|||9PFHDD62MXS1|https://www.apple.com/apple-music/|Peste 100 de milioane de melodii, cu sunet spațial și versuri sincronizate.
+audacious|Audacious|multimedia|player-audio|g|||org.atheme.audacious|Audacious.MediaPlayer|https://audacious-media-player.org/|Player audio ușor, cu aspect clasic și suport pentru toate formatele.
+musicbee|MusicBee|multimedia|player-audio|g|W||||https://getmusicbee.com/|Player și organizator de muzică pentru Windows, foarte complet.
+obs|OBS Studio|video|inregistrare|g||obs|com.obsproject.Studio|OBSProject.OBSStudio|https://obsproject.com/|Înregistrare ecran și transmisii live pe YouTube și Twitch, gratuit.
+sharex|ShareX|video|captura|g||||ShareX.ShareX|https://getsharex.com/|Capturi de ecran, GIF-uri și înregistrări pentru Windows, cu editare și încărcare rapidă.
+greenshot|Greenshot|video|captura|g||||Greenshot.Greenshot|https://getgreenshot.org/|Capturi de ecran rapide, cu săgeți, text și estompare.
+flameshot|Flameshot|video|captura|g||flameshot|org.flameshot.Flameshot|Flameshot.Flameshot|https://flameshot.org/|Capturi de ecran cu adnotări, simplu și rapid.
+cleanshot|CleanShot X|video|captura|p||cleanshot|||https://cleanshot.com/|Capturi și înregistrări de ecran profesionale pentru Mac.
+shotcut|Shotcut|video|editor-video|g||shotcut|org.shotcut.Shotcut|Meltytech.Shotcut|https://shotcut.org/|Editor video gratuit și open-source, pentru tăieri, tranziții și efecte.
+kdenlive|Kdenlive|video|editor-video|g||kdenlive|org.kde.kdenlive|KDE.Kdenlive|https://kdenlive.org/|Editor video cu mai multe piste, gratuit, pentru proiecte serioase.
+davinci|DaVinci Resolve|video|editor-video|f|mWl||||https://www.blackmagicdesign.com/products/davinciresolve|Editare video, corecție de culoare și efecte la nivel de Hollywood, cu variantă gratuită.
+capcut|CapCut|video|editor-video|f|aiw|capcut||ByteDance.CapCut|https://www.capcut.com/|Editor video cu subtitrări automate, efecte și șabloane pentru TikTok și Reels.
+premiere|Adobe Premiere Pro|video|editor-video|p|Wm||||https://www.adobe.com/products/premiere.html|Editorul video profesional folosit de creatori și studiouri.
+clipchamp|Clipchamp|video|editor-video|f|wW|||9P1J8S7CCWWT|https://clipchamp.com/|Editor video simplu de la Microsoft, inclus în Windows 11.
+openshot|OpenShot|video|editor-video|g||openshot-video-editor|org.openshot.OpenShot|OpenShot.OpenShot|https://www.openshot.org/|Editor video ușor de folosit, potrivit pentru începători.
+handbrake|HandBrake|video|convertor-video|g||handbrake-app|fr.handbrake.ghb|HandBrake.HandBrake|https://handbrake.fr/|Convertește și comprimă filme în MP4 sau MKV, cu presetări gata făcute.
+shutter-encoder|Shutter Encoder|video|convertor-video|g||shutter-encoder||PaulPacifico.ShutterEncoder|https://www.shutterencoder.com/|Convertor video, audio și imagini profesional, cu zeci de funcții.
+audacity|Audacity|video|editor-audio|g||audacity|org.audacityteam.Audacity|Audacity.Audacity|https://www.audacityteam.org/|Editor audio gratuit pentru înregistrări, podcasturi și curățare de zgomot.
+reaper|REAPER|video|daw|p||reaper||Cockos.REAPER|https://www.reaper.fm/|Studio de producție audio complet, ieftin și foarte eficient.
+fl-studio|FL Studio|video|daw|p|W|fl-studio|||https://www.image-line.com/|Producție muzicală pentru beatmakeri și DJ, cu instrumente virtuale.
+lmms|LMMS|video|daw|g||lmms|io.lmms.LMMS|LMMS.LMMS|https://lmms.io/|Program gratuit de compus muzică, alternativă la FL Studio.
+yt-dlp|Stacher|internet|descarcare-video|g|Wml||||https://stacher.io/|Descarcă videoclipuri și audio de pe YouTube și alte site-uri, cu interfață simplă.
+qbittorrent|qBittorrent|internet|torrent|g||qbittorrent|org.qbittorrent.qBittorrent|qBittorrent.qBittorrent|https://www.qbittorrent.org/|Client de torrente gratuit, fără reclame, cu motor de căutare integrat.
+transmission|Transmission|internet|torrent|g||transmission|com.transmissionbt.Transmission|Transmission.Transmission|https://transmissionbt.com/|Client de torrente ușor și simplu, foarte popular pe Mac și Linux.
+jdownloader|JDownloader|internet|descarcari|g||jdownloader|org.jdownloader.JDownloader|AppWork.JDownloader|https://jdownloader.org/|Manager de descărcări automate de pe site-uri de găzduire fișiere.
+free-download-manager|Free Download Manager|internet|descarcari|g|a|free-download-manager|org.freedownloadmanager.Manager|SoftDeluxe.FreeDownloadManager|https://www.freedownloadmanager.org/|Accelerează și organizează descărcările, cu pauză și reluare.
+filezilla|FileZilla|internet|ftp|g|mW||org.filezillaproject.Filezilla||https://filezilla-project.org/|Client FTP și SFTP gratuit, pentru încărcarea fișierelor pe server.
+cyberduck|Cyberduck|internet|ftp|g||cyberduck||Iterate.Cyberduck|https://cyberduck.io/|Client FTP, SFTP și stocare cloud (S3, Google Drive, Dropbox).
+winscp|WinSCP|internet|ftp|g||||WinSCP.WinSCP|https://winscp.net/|Client SFTP și FTP pentru Windows, cu sincronizare de foldere.
+anydesk|AnyDesk|internet|remote|f|ai|anydesk|com.anydesk.Anydesk|AnyDesk.AnyDesk|https://anydesk.com/|Control de la distanță rapid pentru calculatoare, pentru asistență tehnică.
+teamviewer|TeamViewer|internet|remote|f|ail|teamviewer||TeamViewer.TeamViewer|https://www.teamviewer.com/|Acces și asistență la distanță, gratuit pentru uz personal.
+rustdesk|RustDesk|internet|remote|g|aiW|rustdesk|com.rustdesk.RustDesk||https://rustdesk.com/|Control de la distanță open-source, alternativă gratuită la TeamViewer.
+parsec|Parsec|internet|remote|f|a|parsec|com.parsecgaming.parsec|Parsec.Parsec|https://parsec.app/|Desktop la distanță cu latență foarte mică, bun pentru jocuri.
+localsend|LocalSend|internet|transfer|g|ai|localsend|org.localsend.localsend_app|LocalSend.LocalSend|https://localsend.org/|Trimite fișiere între telefon și calculator prin Wi-Fi, ca AirDrop, pe orice sistem.
+tailscale|Tailscale|internet|vpn|f|ai|tailscale-app||tailscale.tailscale|https://tailscale.com/|Rețea privată între dispozitivele tale, configurată în câteva minute.
+proton-vpn|Proton VPN|internet|vpn|f|ai|protonvpn|com.protonvpn.www|Proton.ProtonVPN|https://protonvpn.com/|VPN elvețian cu plan gratuit nelimitat și fără jurnale de activitate.
+nordvpn|NordVPN|internet|vpn|p|ai|nordvpn||NordSecurity.NordVPN|https://nordvpn.com/|VPN rapid cu mii de servere, blocare de reclame și protecție anti-malware.
+mullvad|Mullvad VPN|internet|vpn|p|ai|mullvad-vpn||MullvadVPN.MullvadVPN|https://mullvad.net/|VPN axat pe anonimat, fără cont cu e-mail, preț fix lunar.
+cloudflare-warp|Cloudflare WARP|internet|vpn|f|ai|cloudflare-warp||Cloudflare.Warp|https://one.one.one.one/|DNS rapid 1.1.1.1 și conexiune criptată gratuită de la Cloudflare.
+google-drive|Google Drive|cloud|stocare|f|aiw|google-drive||Google.GoogleDrive|https://www.google.com/drive/|15 GB gratuit în cloud, sincronizați cu calculatorul.
+dropbox|Dropbox|cloud|stocare|f|aiw|dropbox|com.dropbox.Client|Dropbox.Dropbox|https://www.dropbox.com/|Sincronizare și partajare de fișiere, cu istoric de versiuni.
+onedrive|OneDrive|cloud|stocare|f|aiw|onedrive||Microsoft.OneDrive|https://www.microsoft.com/microsoft-365/onedrive|Stocarea cloud Microsoft, integrată în Windows și Office.
+mega|MEGA|cloud|stocare|f|aiwl|megasync||Mega.MEGASync|https://mega.io/|20 GB gratuit, cu criptare end-to-end a fișierelor.
+proton-drive|Proton Drive|cloud|stocare|f|aiw|proton-drive||Proton.ProtonDrive|https://proton.me/drive|Stocare cloud criptată, de la creatorii Proton Mail.
+syncthing|Syncthing|cloud|sincronizare|g|a|syncthing-app|com.github.zocker_160.SyncThingy|Syncthing.Syncthing|https://syncthing.net/|Sincronizează foldere direct între dispozitive, fără cloud.
+nextcloud|Nextcloud|cloud|stocare|g|ai|nextcloud|com.nextcloud.desktopclient.nextcloud|Nextcloud.NextcloudDesktop|https://nextcloud.com/|Cloud personal găzduit de tine: fișiere, calendar și contacte.
+bitwarden|Bitwarden|securitate|parole|f|aiw|bitwarden|com.bitwarden.desktop|Bitwarden.Bitwarden|https://bitwarden.com/|Manager de parole open-source, gratuit pe toate dispozitivele.
+1password|1Password|securitate|parole|p|aiw|1password||AgileBits.1Password|https://1password.com/|Manager de parole premium, cu partajare în familie și alerte de breșe.
+keepassxc|KeePassXC|securitate|parole|g||keepassxc|org.keepassxc.KeePassXC|KeePassXCTeam.KeePassXC|https://keepassxc.org/|Manager de parole offline, cu baza de date criptată pe calculatorul tău.
+proton-pass|Proton Pass|securitate|parole|f|aiw|proton-pass||Proton.ProtonPass|https://proton.me/pass|Manager de parole criptat, cu adrese de e-mail ascunse.
+malwarebytes|Malwarebytes|securitate|antivirus|f|ai|malwarebytes||Malwarebytes.Malwarebytes|https://www.malwarebytes.com/|Scanează și elimină programe malware, adware și spyware.
+avast|Avast Free Antivirus|securitate|antivirus|f|aiW|avast-security||XPDNZJFNCR1B07|https://www.avast.com/|Antivirus gratuit cu protecție în timp real și scanare de rețea Wi-Fi.
+bitdefender|Bitdefender|securitate|antivirus|f|aim|||Bitdefender.Bitdefender|https://www.bitdefender.ro/|Antivirus românesc premiat, cu protecție ușoară și eficientă.
+veracrypt|VeraCrypt|securitate|criptare|g||veracrypt||IDRIX.VeraCrypt|https://veracrypt.io/|Criptează discuri și creează containere securizate pentru fișiere.
+7zip|7-Zip|utilitare|arhivare|g|W|||7zip.7zip|https://www.7-zip.org/|Arhivator gratuit pentru ZIP, RAR, 7z și multe altele, cu compresie excelentă.
+winrar|WinRAR|utilitare|arhivare|p|aW|||RARLab.WinRAR|https://www.win-rar.com/|Arhivatorul clasic pentru RAR și ZIP, cu perioadă de încercare.
+peazip|PeaZip|utilitare|arhivare|g|||io.github.peazip.PeaZip|Giorgiotani.Peazip|https://peazip.github.io/|Arhivator gratuit cu peste 200 de formate și criptare.
+keka|Keka|utilitare|arhivare|g||keka|||https://www.keka.io/|Arhivator pentru Mac, cu 7z, ZIP și RAR, simplu de folosit.
+the-unarchiver|The Unarchiver|utilitare|arhivare|g||the-unarchiver|||https://theunarchiver.com/|Deschide orice arhivă pe Mac: RAR, 7z, ZIP și altele.
+everything|Everything|utilitare|cautare|g||||voidtools.Everything|https://www.voidtools.com/|Găsește instant orice fișier pe calculatorul cu Windows.
+powertoys|PowerToys|utilitare|productivitate|g||||Microsoft.PowerToys|https://learn.microsoft.com/windows/powertoys/|Unelte gratuite Microsoft pentru Windows: ferestre, redenumire, culori și lansator rapid.
+raycast|Raycast|utilitare|lansator|f|W|raycast|||https://www.raycast.com/|Lansator rapid pentru Mac și Windows, cu extensii, clipboard și AI.
+alfred|Alfred|utilitare|lansator|f||alfred|||https://www.alfredapp.com/|Lansator și automatizări pentru Mac, cu fluxuri de lucru.
+flow-launcher|Flow Launcher|utilitare|lansator|g||||Flow-Launcher.Flow-Launcher|https://www.flowlauncher.com/|Lansator rapid pentru Windows, cu pluginuri, asemănător Spotlight.
+rectangle|Rectangle|utilitare|ferestre|g||rectangle|||https://rectangleapp.com/|Aranjează ferestrele pe Mac cu scurtături de tastatură.
+alt-tab|AltTab|utilitare|ferestre|g||alt-tab|||https://alt-tab.app/|Comutare între ferestre ca pe Windows, cu previzualizări, pentru Mac.
+maccy|Maccy|utilitare|clipboard|g||maccy|||https://maccy.app/|Istoric de clipboard ușor și rapid pentru Mac.
+ditto|Ditto|utilitare|clipboard|g||||Ditto.Ditto|https://ditto-cp.sourceforge.io/|Istoric de clipboard pentru Windows, cu căutare.
+stats|Stats|utilitare|monitor|g||stats|||https://github.com/exelban/stats|Monitor de sistem în bara de meniu pe Mac: CPU, RAM, rețea și baterie.
+hwinfo|HWiNFO|utilitare|monitor|g||||REALiX.HWiNFO|https://www.hwinfo.com/|Informații detaliate despre componente și senzori de temperatură pe Windows.
+cpu-z|CPU-Z|utilitare|monitor|g|aW|||CPUID.CPU-Z|https://www.cpuid.com/softwares/cpu-z.html|Afișează detalii despre procesor, placa de bază și memorie.
+crystaldiskinfo|CrystalDiskInfo|utilitare|disc|g||||CrystalDewWorld.CrystalDiskInfo|https://crystalmark.info/|Verifică sănătatea SSD-ului și a hard diskului.
+windirstat|WinDirStat|utilitare|disc|g||||WinDirStat.WinDirStat|https://windirstat.net/|Arată vizual ce fișiere ocupă cel mai mult spațiu pe disc.
+bleachbit|BleachBit|utilitare|curatare|g|||org.bleachbit.BleachBit|BleachBit.BleachBit|https://www.bleachbit.org/|Curăță fișierele temporare și eliberează spațiu, gratuit și open-source.
+ccleaner|CCleaner|utilitare|curatare|f|a|ccleaner||Piriform.CCleaner|https://www.ccleaner.com/|Curățare de fișiere inutile și optimizare a pornirii calculatorului.
+revo|Revo Uninstaller|utilitare|dezinstalare|f||||RevoUninstaller.RevoUninstaller|https://www.revouninstaller.com/|Dezinstalează complet programe, inclusiv resturile din registru.
+appcleaner|AppCleaner|utilitare|dezinstalare|g||appcleaner|||https://freemacsoft.net/appcleaner/|Dezinstalează aplicații pe Mac împreună cu fișierele lor ascunse.
+rufus|Rufus|utilitare|usb-boot|g||||Rufus.Rufus|https://rufus.ie/|Creează stick-uri USB bootabile pentru instalarea Windows sau Linux.
+balena-etcher|balenaEtcher|utilitare|usb-boot|g||etcher||Balena.Etcher|https://etcher.balena.io/|Scrie imagini ISO pe stick-uri USB și carduri SD, simplu și sigur.
+ventoy|Ventoy|utilitare|usb-boot|g||||Ventoy.Ventoy|https://www.ventoy.net/|Un singur stick USB cu mai multe sisteme de operare, doar copiind fișierele ISO.
+virtualbox|VirtualBox|utilitare|virtualizare|g||virtualbox||Oracle.VirtualBox|https://www.virtualbox.org/|Rulează alte sisteme de operare în mașini virtuale, gratuit.
+vmware|VMware Workstation|utilitare|virtualizare|g|Wl||||https://www.vmware.com/|Mașini virtuale profesionale, acum gratuite pentru uz personal.
+parallels|Parallels Desktop|utilitare|virtualizare|p||parallels|||https://www.parallels.com/|Rulează Windows pe Mac cu Apple Silicon, rapid și integrat.
+utm|UTM|utilitare|virtualizare|g|i|utm|||https://mac.getutm.app/|Mașini virtuale gratuite pentru Mac, pe baza QEMU.
+crossover|CrossOver|utilitare|virtualizare|p|l|crossover|||https://www.codeweavers.com/crossover|Rulează programe și jocuri Windows pe Mac și Linux fără licență Windows.
+notepad-plus|Notepad++|dezvoltare|editor-text|g||||Notepad++.Notepad++|https://notepad-plus-plus.org/|Editor de text și cod rapid pentru Windows, cu evidențiere pentru zeci de limbaje.
+vscode|Visual Studio Code|dezvoltare|editor-cod|g|w|visual-studio-code|com.visualstudio.code|Microsoft.VisualStudioCode|https://code.visualstudio.com/|Cel mai popular editor de cod, gratuit, cu extensii pentru orice limbaj.
+cursor|Cursor|dezvoltare|editor-cod|f|mWl|||Anysphere.Cursor|https://cursor.com/|Editor de cod cu AI integrat, care scrie, explică și repară cod.
+zed|Zed|dezvoltare|editor-cod|g||zed|dev.zed.Zed|ZedIndustries.Zed|https://zed.dev/|Editor de cod foarte rapid, scris în Rust, cu colaborare și AI.
+sublime|Sublime Text|dezvoltare|editor-text|f||sublime-text|com.sublimetext.three|SublimeHQ.SublimeText.4|https://www.sublimetext.com/|Editor de text și cod rapid și elegant, cu selecții multiple.
+jetbrains|JetBrains Toolbox|dezvoltare|ide|f||jetbrains-toolbox||JetBrains.Toolbox|https://www.jetbrains.com/|IDE-uri profesionale: IntelliJ, PyCharm, WebStorm, PhpStorm și altele.
+android-studio|Android Studio|dezvoltare|ide|g||android-studio|com.google.AndroidStudio|Google.AndroidStudio|https://developer.android.com/studio|Mediul oficial pentru crearea aplicațiilor Android.
+github-desktop|GitHub Desktop|dezvoltare|git|g||github|io.github.shiftey.Desktop|GitHub.GitHubDesktop|https://desktop.github.com/|Lucrezi cu Git și GitHub fără linie de comandă.
+docker|Docker Desktop|dezvoltare|containere|f||docker-desktop||Docker.DockerDesktop|https://www.docker.com/products/docker-desktop|Rulează aplicații în containere pe calculatorul tău.
+postman|Postman|dezvoltare|api|f|w|postman|com.getpostman.Postman|Postman.Postman|https://www.postman.com/|Testează și documentează API-uri, cu colecții și automatizări.
+dbeaver|DBeaver|dezvoltare|baze-date|g||dbeaver-community|io.dbeaver.DBeaverCommunity|dbeaver.dbeaver|https://dbeaver.io/|Client universal pentru baze de date: MySQL, PostgreSQL, SQLite și altele.
+xampp|XAMPP|dezvoltare|server-local|g||xampp||ApacheFriends.Xampp.8.2|https://www.apachefriends.org/|Server local cu Apache, MySQL și PHP, pentru dezvoltare web.
+putty|PuTTY|dezvoltare|terminal|g||||PuTTY.PuTTY|https://www.putty.org/|Client SSH și Telnet clasic pentru conectarea la servere.
+windows-terminal|Windows Terminal|dezvoltare|terminal|g||||Microsoft.WindowsTerminal|https://github.com/microsoft/terminal|Terminal modern pentru Windows, cu file și teme.
+iterm2|iTerm2|dezvoltare|terminal|g||iterm2|||https://iterm2.com/|Terminal avansat pentru Mac, cu ecran împărțit și căutare.
+warp|Warp|dezvoltare|terminal|f|l|warp||Warp.Warp|https://www.warp.dev/|Terminal modern cu AI, blocuri de comenzi și completare inteligentă.
+ghostty|Ghostty|dezvoltare|terminal|g|l|ghostty|||https://ghostty.org/|Terminal rapid cu accelerare GPU și interfață nativă.
+ollama|Ollama|dezvoltare|ai-local|g||ollama-app||Ollama.Ollama|https://ollama.com/|Rulează modele AI precum Llama și Gemma direct pe calculatorul tău.
+lm-studio|LM Studio|dezvoltare|ai-local|g||lm-studio||ElementLabs.LMStudio|https://lmstudio.ai/|Descarcă și folosește modele AI locale, cu interfață de chat.
+steam|Steam|jocuri|magazin-jocuri|g|ai|steam|com.valvesoftware.Steam|Valve.Steam|https://store.steampowered.com/|Cel mai mare magazin de jocuri pe PC, cu reduceri frecvente.
+epic|Epic Games Launcher|jocuri|magazin-jocuri|g||epic-games||EpicGames.EpicGamesLauncher|https://store.epicgames.com/|Magazinul Epic, cu jocuri gratuite în fiecare săptămână.
+gog|GOG Galaxy|jocuri|magazin-jocuri|g||gog-galaxy||GOG.Galaxy|https://www.gog.com/galaxy|Jocuri fără DRM și o bibliotecă unică pentru toate platformele.
+heroic|Heroic Games Launcher|jocuri|magazin-jocuri|g||heroic|com.heroicgameslauncher.hgl|HeroicGamesLauncher.HeroicGamesLauncher|https://heroicgameslauncher.com/|Lansator open-source pentru jocurile Epic, GOG și Amazon.
+lutris|Lutris|jocuri|magazin-jocuri|g|||net.lutris.Lutris||https://lutris.net/|Rulează jocuri de Windows și emulatoare pe Linux.
+ea-app|EA app|jocuri|magazin-jocuri|g|Wm||||https://www.ea.com/ea-app|Lansatorul EA pentru FC, Battlefield, The Sims și EA Play.
+battle-net|Battle.net|jocuri|magazin-jocuri|g||battle-net||Blizzard.BattleNet|https://www.blizzard.com/apps/battle.net/desktop|Lansatorul Blizzard pentru World of Warcraft, Diablo și Call of Duty.
+xbox-app|Xbox|jocuri|magazin-jocuri|g|aiW|||9MV0B5HZVK9Z|https://www.xbox.com/apps/xbox-app-for-pc|Game Pass pe PC, magazin și chat cu prietenii de pe Xbox.
+retroarch|RetroArch|jocuri|emulatoare|g|ai|retroarch|org.libretro.RetroArch|Libretro.RetroArch|https://www.retroarch.com/|Emulator universal pentru console retro, cu interfață unificată.
+minecraft|Minecraft Launcher|jocuri|jocuri-pc|p|ai|minecraft|com.mojang.Minecraft|Mojang.MinecraftLauncher|https://www.minecraft.net/|Lansatorul oficial pentru Minecraft Java și Bedrock.
+prism-launcher|Prism Launcher|jocuri|jocuri-pc|g||prismlauncher|org.prismlauncher.PrismLauncher|PrismLauncher.PrismLauncher|https://prismlauncher.org/|Lansator Minecraft cu mai multe instanțe și moduri ușor de instalat.
+msi-afterburner|MSI Afterburner|jocuri|gaming-tools|g||||Guru3D.Afterburner|https://www.msi.com/Landing/afterburner|Monitorizare FPS și overclocking pentru plăci video.
+nvidia-app|NVIDIA App|jocuri|gaming-tools|g|W||||https://www.nvidia.com/software/nvidia-app/|Drivere, setări optime pentru jocuri și înregistrare pentru plăci NVIDIA.
