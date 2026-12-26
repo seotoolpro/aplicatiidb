@@ -1,0 +1,163 @@
+iMovie|video|editor-video|g|mi|https://www.apple.com/imovie/|Editor video gratuit de la Apple, simplu și elegant.
+Final Cut Pro|video|editor-video|p|mi|https://www.apple.com/final-cut-pro/|Editor video profesional pentru Mac, foarte rapid pe Apple Silicon.
+Adobe Premiere Elements|video|editor-video|p|Wm|https://www.adobe.com/products/premiere-elements.html|Editare video ușoară pentru amatori, cu asistenți automați.
+Adobe After Effects|video|efecte-video|p|Wm|https://www.adobe.com/products/aftereffects.html|Efecte vizuale și animații grafice pentru video.
+Adobe Premiere Rush|video|editor-video|p|Wmai|https://www.adobe.com/products/premiere-rush.html|Editare video rapidă pentru rețele sociale.
+Vegas Pro|video|editor-video|p|W|https://www.vegascreativesoftware.com/|Editor video profesional pentru Windows.
+Filmora|video|editor-video|p|Wmai|https://filmora.wondershare.com/|Editor video ușor, cu efecte, tranziții și AI.
+PowerDirector|video|editor-video|f|Wmai|https://www.cyberlink.com/products/powerdirector-video-editing-software/|Editor video rapid cu multe efecte și șabloane.
+Camtasia|video|editor-video|p|Wm|https://www.techsmith.com/camtasia/|Înregistrare de ecran și editare pentru tutoriale și cursuri.
+Movavi Video Editor|video|editor-video|p|Wm|https://www.movavi.com/videoeditor/|Editor video simplu pentru începători, cu filtre și titluri.
+Lightworks|video|editor-video|f|Wml|https://lwks.com/|Editor video profesional folosit la filme, cu variantă gratuită.
+Olive|video|editor-video|g|Wml|https://www.olivevideoeditor.org/|Editor video open-source nelinear, în dezvoltare activă.
+Flowblade|video|editor-video|g|l|https://jliljebl.github.io/flowblade/|Editor video rapid și stabil pentru Linux.
+Pitivi|video|editor-video|g|l|https://www.pitivi.org/|Editor video simplu pentru Linux, de la GNOME.
+Avidemux|video|taiere-video|g|Wml|https://avidemux.sourceforge.net/|Taie, filtrează și codează video rapid.
+LosslessCut|video|taiere-video|g|Wml|https://github.com/mifi/lossless-cut|Taie clipuri video fără recodare, instant și fără pierderi.
+Video Trimmer|video|taiere-video|g|l|https://gitlab.gnome.org/YaLTeR/video-trimmer|Taie rapid o bucată dintr-un video, pe Linux.
+VidCutter|video|taiere-video|g|Wml|https://github.com/ozmartian/vidcutter|Taie și unește clipuri video simplu.
+Natron|video|efecte-video|g|Wml|https://natrongithub.github.io/|Compoziție vizuală pe noduri, alternativă la Nuke.
+Fusion|video|efecte-video|f|Wml|https://www.blackmagicdesign.com/products/fusion|Efecte vizuale și grafică animată, cu variantă gratuită.
+Cavalry|video|efecte-video|f|Wm|https://cavalry.scenegroup.co/|Animație procedurală 2D pentru motion design.
+Friction|video|efecte-video|g|Wl|https://friction.graphics/|Animație vectorială pentru motion graphics, open-source.
+Glaxnimate|video|efecte-video|g|Wml|https://glaxnimate.org/|Animații vectoriale și Lottie, simplu de folosit.
+Bandicam|video|inregistrare|f|W|https://www.bandicam.com/|Înregistrare de ecran și jocuri pe Windows, în calitate mare.
+Snagit|video|captura|p|Wm|https://www.techsmith.com/snagit/|Capturi și înregistrări de ecran cu editare și adnotări.
+Lightshot|video|captura|g|Wm|https://app.prntscr.com/|Captură rapidă a unei zone din ecran, cu partajare prin link.
+Shottr|video|captura|f|m|https://shottr.cc/|Capturi de ecran rapide pentru Mac, cu OCR și măsurători.
+Monosnap|video|captura|f|Wm|https://monosnap.com/|Capturi și înregistrări de ecran cu încărcare în cloud.
+ksnip|video|captura|g|Wml|https://github.com/ksnip/ksnip|Capturi de ecran cu adnotări, pentru toate sistemele.
+Spectacle|video|captura|g|l|https://apps.kde.org/spectacle/|Capturi și înregistrări de ecran de la KDE.
+Kooha|video|inregistrare|g|l|https://github.com/SeaDve/Kooha|Înregistrare de ecran simplă pentru Linux.
+SimpleScreenRecorder|video|inregistrare|g|l|https://www.maartenbaert.be/simplescreenrecorder/|Înregistrare de ecran stabilă pentru Linux.
+GPU Screen Recorder|video|inregistrare|g|l|https://git.dec05eba.com/gpu-screen-recorder/about/|Înregistrare de ecran pe Linux cu impact minim asupra jocurilor.
+vokoscreenNG|video|inregistrare|g|Wl|https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html|Înregistrare de ecran ușoară, cu cameră și sunet.
+ScreenToGif|video|gif|g|W|https://www.screentogif.com/|Înregistrează ecranul ca GIF și editează cadrele.
+Gifski|video|gif|g|Wml|https://gif.ski/|Transformă clipurile video în GIF-uri de calitate.
+Peek|video|gif|g|l|https://github.com/phw/peek|Înregistrează rapid ecranul ca GIF animat, pe Linux.
+Kap|video|gif|g|m|https://getkap.co/|Înregistrare de ecran open-source pentru Mac, cu export GIF.
+Screen Studio|video|inregistrare|p|m|https://www.screen.studio/|Înregistrări de ecran frumoase, cu zoom automat, pentru Mac.
+Wondershare UniConverter|video|convertor-video|p|Wm|https://uniconverter.wondershare.com/|Convertește, comprimă și editează video în peste 1.000 de formate.
+Format Factory|video|convertor-video|g|W|http://www.pcfreetime.com/formatfactory/|Convertor gratuit pentru video, audio, imagini și documente.
+FFmpeg|video|convertor-video|g|Wml|https://ffmpeg.org/|Unealta de bază pentru conversia video și audio, din linia de comandă.
+MKVToolNix|video|convertor-video|g|Wml|https://mkvtoolnix.download/|Creează și editează fișiere MKV: piste, subtitrări și capitole.
+MakeMKV|video|convertor-video|f|Wml|https://www.makemkv.com/|Copiază DVD-uri și Blu-ray în fișiere MKV.
+Any Video Converter|video|convertor-video|f|Wm|https://www.any-video-converter.com/|Convertor video simplu, cu descărcare și editare de bază.
+XMedia Recode|video|convertor-video|g|W|https://www.xmedia-recode.de/|Convertor video și audio gratuit pentru Windows.
+Permute|video|convertor-video|p|m|https://software.charliemonroe.net/permute/|Convertor media simplu cu tragere și plasare, pentru Mac.
+Subtitle Edit|video|subtitrari|g|Wl|https://www.nikse.dk/subtitleedit|Creează, sincronizează și traduce subtitrări.
+Aegisub|video|subtitrari|g|Wml|https://aegisub.org/|Editor avansat de subtitrări, cu stiluri și karaoke.
+Jubler|video|subtitrari|g|Wml|https://www.jubler.org/|Editor de subtitrări cu previzualizare video.
+Subtitle Composer|video|subtitrari|g|l|https://subtitlecomposer.kde.org/|Editor de subtitrări de la KDE.
+Topaz Video AI|video|ai-video|p|Wm|https://www.topazlabs.com/topaz-video-ai|Mărește rezoluția și îmbunătățește clipurile vechi cu AI.
+Descript|video|ai-video|f|Wm|https://www.descript.com/|Editezi video și podcasturi modificând textul transcrierii.
+Adobe Audition|video|editor-audio|p|Wm|https://www.adobe.com/products/audition.html|Editare audio profesională, restaurare și mixaj.
+Ocenaudio|video|editor-audio|g|Wml|https://www.ocenaudio.com/|Editor audio simplu și rapid, cu efecte în timp real.
+Tenacity|video|editor-audio|g|Wml|https://tenacityaudio.org/|Editor audio derivat din Audacity, fără telemetrie.
+WavePad|video|editor-audio|f|Wmai|https://www.nch.com.au/wavepad/|Editor audio pentru tăiere, efecte și restaurare.
+Kwave|video|editor-audio|g|l|https://apps.kde.org/kwave/|Editor de sunet de la KDE.
+GarageBand|video|daw|g|mi|https://www.apple.com/mac/garageband/|Studio muzical gratuit de la Apple, cu instrumente virtuale.
+Ableton Live|video|daw|p|Wm|https://www.ableton.com/live/|Producție muzicală și interpretare live, foarte populară.
+Logic Pro|video|daw|p|mi|https://www.apple.com/logic-pro/|Studio muzical profesional pentru Mac.
+Cubase|video|daw|p|Wm|https://www.steinberg.net/cubase/|Studio de înregistrare și producție muzicală profesional.
+Pro Tools|video|daw|f|Wm|https://www.avid.com/pro-tools|Standardul studiourilor profesionale de înregistrare.
+Studio One|video|daw|p|Wm|https://www.presonus.com/studioone|Producție muzicală modernă, ușor de învățat.
+Bitwig Studio|video|daw|p|Wml|https://www.bitwig.com/|Producție muzicală modulară, disponibilă și pe Linux.
+Ardour|video|daw|f|Wml|https://ardour.org/|Studio audio digital profesional și open-source.
+Cakewalk|video|daw|g|W|https://www.cakewalk.com/|Studio muzical complet și gratuit pentru Windows.
+Waveform Free|video|daw|g|Wml|https://www.tracktion.com/products/waveform-free|Studio muzical gratuit fără limite de piste.
+Mixxx|video|dj|g|Wml|https://mixxx.org/|Program de DJ gratuit, cu controlere și înregistrare a mixurilor.
+VirtualDJ|video|dj|f|Wm|https://www.virtualdj.com/|Program de DJ foarte popular, gratuit pentru uz personal.
+Serato DJ|video|dj|f|Wm|https://serato.com/dj|Program de DJ profesional, folosit în cluburi.
+rekordbox|video|dj|f|Wm|https://rekordbox.com/|Pregătirea muzicii și mixare pentru echipamentele Pioneer DJ.
+MuseScore|video|partituri|g|Wml|https://musescore.org/|Scrie și redă partituri muzicale, gratuit.
+TuxGuitar|video|partituri|g|Wml|https://www.tuxguitar.app/|Editor de tabulaturi pentru chitară, alternativă la Guitar Pro.
+Guitar Pro|video|partituri|p|Wm|https://www.guitar-pro.com/|Tabulaturi și partituri pentru chitară, cu redare realistă.
+Voicemeeter|video|mixer-audio|f|W|https://vb-audio.com/Voicemeeter/|Mixer audio virtual pentru streaming și apeluri.
+Equalizer APO|video|mixer-audio|g|W|https://sourceforge.net/projects/equalizerapo/|Egalizator audio pentru tot sistemul Windows.
+Easy Effects|video|mixer-audio|g|l|https://github.com/wwmm/easyeffects|Egalizator și efecte audio pentru tot sistemul Linux.
+SoundSource|video|mixer-audio|p|m|https://rogueamoeba.com/soundsource/|Controlează volumul fiecărei aplicații pe Mac.
+BlackHole|video|mixer-audio|g|m|https://existential.audio/blackhole/|Placă audio virtuală pentru Mac: înregistrezi sunetul sistemului.
+Loopback|video|mixer-audio|p|m|https://rogueamoeba.com/loopback/|Rutează sunetul între aplicații pe Mac.
+Audio Hijack|video|mixer-audio|p|m|https://rogueamoeba.com/audiohijack/|Înregistrează sunetul din orice aplicație pe Mac.
+fre:ac|video|convertor-audio|g|Wml|https://www.freac.org/|Convertor audio și extractor de CD-uri gratuit.
+Exact Audio Copy|video|convertor-audio|g|W|https://www.exactaudiocopy.de/|Copiază CD-uri audio cu precizie maximă.
+dBpoweramp|video|convertor-audio|p|Wm|https://www.dbpoweramp.com/|Convertor audio și extractor de CD-uri profesional.
+MusicBrainz Picard|video|etichete-audio|g|Wml|https://picard.musicbrainz.org/|Completează automat etichetele melodiilor din colecție.
+Mp3tag|video|etichete-audio|g|Wm|https://www.mp3tag.de/|Editează etichetele și copertele fișierelor audio în lot.
+Kid3|video|etichete-audio|g|Wml|https://kid3.kde.org/|Editor de etichete audio pentru MP3, FLAC și altele.
+Buzz|video|transcriere|g|Wml|https://buzz.chidiwilliams.com/|Transcrie înregistrări audio în text, local, cu Whisper.
+MacWhisper|video|transcriere|f|m|https://goodsnooze.gumroad.com/l/macwhisper|Transcriere audio locală pe Mac, cu Whisper.
+Infuse|multimedia|player-video|f|mi|https://firecore.com/infuse|Player video elegant pentru Mac și iPhone, cu coperte automate.
+SMPlayer|multimedia|player-video|g|Wl|https://www.smplayer.info/|Player video care ține minte unde ai rămas în fiecare film.
+KMPlayer|multimedia|player-video|g|Wmai|https://www.kmplayer.com/|Player video cu suport pentru 4K și formate rare.
+GOM Player|multimedia|player-video|f|Wm|https://www.gomlab.com/|Player video cu căutare automată de subtitrări.
+Media Player Classic BE|multimedia|player-video|g|W|https://sourceforge.net/projects/mpcbe/|Player video ușor pentru Windows, derivat din MPC-HC.
+Celluloid|multimedia|player-video|g|l|https://celluloid-player.github.io/|Player video simplu pentru Linux, bazat pe mpv.
+Haruna|multimedia|player-video|g|Wl|https://haruna.kde.org/|Player video de la KDE, bazat pe mpv.
+Elmedia Player|multimedia|player-video|f|m|https://www.elmedia-video-player.com/|Player video pentru Mac, cu redare pe televizor.
+Movist Pro|multimedia|player-video|p|m|https://movistprime.com/|Player video avansat pentru Mac.
+Windows Media Player|multimedia|player-video|g|W|https://apps.microsoft.com/detail/9wzdncrfj3pt|Playerul media inclus în Windows 11.
+QuickTime Player|multimedia|player-video|g|m|https://support.apple.com/quicktime|Playerul video inclus în macOS, cu înregistrare de ecran.
+Clapper|multimedia|player-video|g|l|https://rafostar.github.io/clapper/|Player video modern pentru Linux, cu GStreamer.
+Emby|multimedia|media-center|f|Wmlai|https://emby.media/|Server media personal pentru filme, seriale și muzică.
+Infuse Server|multimedia|media-center|g|m|https://firecore.com/|Partajează biblioteca video pe rețea pentru Infuse.
+Universal Media Server|multimedia|media-center|g|Wml|https://www.universalmediaserver.com/|Trimite filme și muzică spre televizor prin DLNA.
+Serviio|multimedia|media-center|f|Wml|https://serviio.org/|Server DLNA pentru redarea fișierelor pe televizor.
+Netflix|multimedia|streaming|p|Waiw|https://www.netflix.com/|Filme și seriale la abonament, cu aplicație și pe Windows.
+HBO Max|multimedia|streaming|p|aiw|https://www.hbomax.com/|Seriale HBO, filme Warner și conținut original.
+Disney+|multimedia|streaming|p|Waiw|https://www.disneyplus.com/|Filme Disney, Pixar, Marvel și Star Wars.
+Prime Video|multimedia|streaming|p|Wmaiw|https://www.primevideo.com/|Filme și seriale Amazon, inclusiv producții originale.
+Apple TV|multimedia|streaming|p|Wmaiw|https://tv.apple.com/|Seriale originale Apple și filme de închiriat.
+YouTube|multimedia|streaming|g|aiw|https://www.youtube.com/|Cea mai mare platformă video din lume.
+Twitch|multimedia|streaming|g|aiw|https://www.twitch.tv/|Transmisii live de jocuri, muzică și discuții.
+Voyo|multimedia|streaming|p|aiw|https://voyo.ro/|Filme, seriale și emisiuni românești de la PRO TV.
+Antena Play|multimedia|streaming|f|aiw|https://antenaplay.ro/|Emisiuni și seriale de la Antena, live și la cerere.
+SkyShowtime|multimedia|streaming|p|aiw|https://www.skyshowtime.com/|Filme și seriale Paramount, Universal și Sky.
+Pluto TV|multimedia|streaming|g|aiw|https://pluto.tv/|Televiziune gratuită pe internet, cu sute de canale.
+Grayjay|multimedia|streaming|g|Wmla|https://grayjay.app/|O singură aplicație pentru YouTube, Twitch, Rumble și altele.
+Apple Music Classical|multimedia|muzica|p|ai|https://www.apple.com/apple-music-classical/|Muzică clasică organizată pe compozitori și interpreți.
+YouTube Music|multimedia|muzica|f|aiw|https://music.youtube.com/|Muzică și videoclipuri, cu recomandări după gusturile tale.
+Deezer|multimedia|muzica|f|Wmaiw|https://www.deezer.com/|Streaming muzical cu Flow, recomandări personalizate.
+TIDAL|multimedia|muzica|p|Wmaiw|https://tidal.com/|Streaming muzical de înaltă fidelitate, fără pierderi.
+Amazon Music|multimedia|muzica|f|Wmaiw|https://music.amazon.com/|Muzică și podcasturi, incluse parțial în Prime.
+SoundCloud|multimedia|muzica|f|aiw|https://soundcloud.com/|Muzică de la artiști independenți și remixuri.
+Qobuz|multimedia|muzica|p|Wmaiw|https://www.qobuz.com/|Muzică hi-res pentru audiofili, cu magazin de albume.
+Spotube|multimedia|muzica|g|Wmla|https://spotube.krtirtho.dev/|Client muzical open-source care folosește catalogul Spotify.
+Cider|multimedia|muzica|p|Wml|https://cider.sh/|Client Apple Music elegant pentru Windows și Linux.
+Nuclear|multimedia|muzica|g|Wml|https://nuclearplayer.com/|Player muzical gratuit care caută melodii din surse publice.
+Foobar2000|multimedia|player-audio|g|Wmai|https://www.foobar2000.org/|Player audio ușor și foarte personalizabil.
+AIMP|multimedia|player-audio|g|Wa|https://www.aimp.ru/|Player audio gratuit cu sunet excelent și teme.
+Winamp|multimedia|player-audio|g|W|https://www.winamp.com/|Playerul audio clasic care „bate fundul lamei”.
+Strawberry|multimedia|player-audio|g|Wml|https://www.strawberrymusicplayer.org/|Player și organizator muzical pentru colecții mari.
+Clementine|multimedia|player-audio|g|Wml|https://www.clementine-player.org/|Player muzical cu biblioteci, radio și servicii online.
+Elisa|multimedia|player-audio|g|Wl|https://apps.kde.org/elisa/|Player muzical simplu și frumos de la KDE.
+Rhythmbox|multimedia|player-audio|g|l|https://wiki.gnome.org/Apps/Rhythmbox|Playerul muzical clasic din GNOME.
+Amberol|multimedia|player-audio|g|l|https://apps.gnome.org/Amberol/|Player muzical minimalist pentru Linux.
+Lollypop|multimedia|player-audio|g|l|https://wiki.gnome.org/Apps/Lollypop|Player muzical modern pentru Linux, cu coperte.
+Tauon|multimedia|player-audio|g|Wl|https://tauonmusicbox.rocks/|Player muzical rapid pentru colecții locale.
+Quod Libet|multimedia|player-audio|g|Wml|https://quodlibet.readthedocs.io/|Player și organizator muzical pentru colecții foarte mari.
+Vox|multimedia|player-audio|f|mi|https://vox.rocks/|Player audio de înaltă calitate pentru Mac.
+Swinsian|multimedia|player-audio|p|m|https://swinsian.com/|Player muzical rapid pentru Mac, alternativă la iTunes.
+Doppler|multimedia|player-audio|p|mi|https://brushedtype.co/doppler/|Player muzical pentru fișierele tale, pe Mac și iPhone.
+Plexamp|multimedia|player-audio|f|Wmlai|https://www.plex.tv/plexamp/|Player muzical pentru biblioteca de pe serverul Plex.
+Feishin|multimedia|player-audio|g|Wml|https://github.com/jeffvli/feishin|Player muzical pentru serverele Navidrome și Jellyfin.
+Navidrome|multimedia|media-center|g|Wmlw|https://www.navidrome.org/|Server muzical personal, ca un Spotify propriu.
+Shortwave|multimedia|radio|g|l|https://apps.gnome.org/Shortwave/|Ascultă mii de posturi de radio online.
+TuneIn Radio|multimedia|radio|f|Wmaiw|https://tunein.com/|Radio din toată lumea, știri, sport și podcasturi.
+Radio Garden|multimedia|radio|g|aiw|https://radio.garden/|Rotește globul și ascultă radiouri locale de oriunde.
+myTuner Radio|multimedia|radio|g|Wmaiw|https://mytuner-radio.com/|Peste 50.000 de posturi de radio, inclusiv toate cele românești.
+Spotify Podcasts|multimedia|podcast|g|Wmaiw|https://podcasters.spotify.com/|Podcasturi în aplicația Spotify, gratuite.
+Apple Podcasts|multimedia|podcast|g|Wmiw|https://www.apple.com/apple-podcasts/|Aplicația de podcasturi Apple.
+Overcast|multimedia|podcast|f|iw|https://overcast.fm/|Podcasturi cu eliminarea pauzelor și amplificarea vocii.
+gPodder|multimedia|podcast|g|Wml|https://gpodder.github.io/|Descarcă și organizează podcasturi, open-source.
+Kasts|multimedia|podcast|g|Wla|https://apps.kde.org/kasts/|Aplicație de podcasturi de la KDE.
+Audible|multimedia|audiobook|p|Waiw|https://www.audible.com/|Cea mai mare colecție de cărți audio.
+Storytel|multimedia|audiobook|p|aiw|https://www.storytel.com/|Cărți audio și ebook-uri la abonament.
+Cozy|multimedia|audiobook|g|l|https://cozy.sh/|Player de cărți audio pentru Linux.
+Shazam|multimedia|recunoastere|g|maiw|https://www.shazam.com/|Recunoaște orice melodie care se aude în jur.
+SongRec|multimedia|recunoastere|g|l|https://github.com/marin-m/SongRec|Recunoaștere de melodii pe Linux, ca Shazam.
+Musixmatch|multimedia|versuri|f|Wmai|https://www.musixmatch.com/|Versuri sincronizate pentru melodiile pe care le asculți.
+Spek|multimedia|analiza-audio|g|Wml|https://www.spek.cc/|Analizor de spectru audio: verifici calitatea reală a fișierelor.
+MediaInfo|multimedia|analiza-audio|g|Wml|https://mediaarea.net/MediaInfo|Arată detaliile tehnice ale fișierelor video și audio.
+K-Lite Codec Pack|multimedia|codecuri|g|W|https://codecguide.com/|Codecuri pentru redarea oricărui format video pe Windows.

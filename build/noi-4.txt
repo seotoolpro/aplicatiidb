@@ -1,0 +1,164 @@
+Microsoft Defender|securitate|antivirus|g|Wmai|https://www.microsoft.com/microsoft-365/microsoft-defender-for-individuals|Antivirusul inclus în Windows, gratuit și activ automat.
+Kaspersky|securitate|antivirus|f|Wmai|https://www.kaspersky.com/|Antivirus cunoscut, cu variantă gratuită și protecție completă cu plată.
+ESET NOD32|securitate|antivirus|p|Wmlai|https://www.eset.com/|Antivirus ușor și rapid, care nu încetinește calculatorul.
+Norton 360|securitate|antivirus|p|Wmai|https://www.norton.com/|Antivirus cu VPN, manager de parole și backup în cloud.
+Avira Free Security|securitate|antivirus|f|Wmai|https://www.avira.com/|Antivirus gratuit german, cu VPN și curățare de sistem.
+AVG AntiVirus Free|securitate|antivirus|f|Wmai|https://www.avg.com/|Antivirus gratuit cu protecție în timp real și scanare web.
+McAfee Total Protection|securitate|antivirus|p|Wmai|https://www.mcafee.com/|Protecție antivirus, identitate și VPN pentru toată familia.
+Sophos Home|securitate|antivirus|f|Wm|https://home.sophos.com/|Antivirus de nivel profesional pentru acasă, gestionat din browser.
+Trend Micro Maximum Security|securitate|antivirus|p|Wmai|https://www.trendmicro.com/|Protecție împotriva virușilor, ransomware și fraudelor online.
+Panda Dome|securitate|antivirus|f|Wmai|https://www.pandasecurity.com/|Antivirus în cloud, ușor, cu variantă gratuită.
+G DATA Total Security|securitate|antivirus|p|Wmai|https://www.gdata.de/|Antivirus german cu două motoare de scanare.
+F-Secure Total|securitate|antivirus|p|Wmai|https://www.f-secure.com/|Antivirus finlandez cu VPN și protecție bancară.
+Emsisoft Anti-Malware|securitate|antivirus|p|W|https://www.emsisoft.com/|Antivirus și anti-malware cu dublu motor de scanare.
+Comodo Internet Security|securitate|antivirus|f|W|https://www.comodo.com/|Antivirus și firewall gratuite, cu izolare de aplicații.
+ClamAV|securitate|antivirus|g|Wml|https://www.clamav.net/|Antivirus open-source, folosit mai ales pe servere și Linux.
+ClamUI|securitate|antivirus|g|l|https://github.com/linx-systems/clamui|Interfață grafică simplă pentru antivirusul ClamAV pe Linux.
+Intego Mac Internet Security|securitate|antivirus|p|m|https://www.intego.com/|Antivirus și firewall dedicat pentru Mac.
+Kaspersky Virus Removal Tool|securitate|scanare-malware|g|W|https://www.kaspersky.com/downloads/free-virus-removal-tool|Scanează și curăță calculatorul de viruși, fără instalare.
+ESET Online Scanner|securitate|scanare-malware|g|W|https://www.eset.com/home/online-scanner/|Scanare antivirus gratuită o singură dată, fără instalare permanentă.
+AdwCleaner|securitate|scanare-malware|g|W|https://www.malwarebytes.com/adwcleaner|Elimină adware, bare de instrumente și programe nedorite.
+HitmanPro|securitate|scanare-malware|p|W|https://www.hitmanpro.com/|Scanner anti-malware rapid, folosit ca a doua opinie.
+Emsisoft Emergency Kit|securitate|scanare-malware|g|W|https://www.emsisoft.com/en/home/emergency-kit/|Scanner portabil pentru curățarea calculatoarelor infectate.
+Microsoft Safety Scanner|securitate|scanare-malware|g|W|https://learn.microsoft.com/defender-endpoint/safety-scanner-download|Scanner gratuit Microsoft pentru eliminarea programelor periculoase.
+VirusTotal|securitate|scanare-malware|g|Ww|https://www.virustotal.com/|Verifică un fișier sau un link cu peste 70 de antivirusuri deodată.
+KnockKnock|securitate|scanare-malware|g|m|https://objective-see.org/products/knockknock.html|Arată ce programe pornesc automat pe Mac, ca să găsești malware.
+Dashlane|securitate|parole|f|Wmaiw|https://www.dashlane.com/|Manager de parole cu VPN și monitorizare a datelor scurse.
+NordPass|securitate|parole|f|Wmlaiw|https://nordpass.com/|Manager de parole de la creatorii NordVPN.
+RoboForm|securitate|parole|f|Wmaiw|https://www.roboform.com/|Manager de parole și completare automată a formularelor.
+Enpass|securitate|parole|f|Wmlai|https://www.enpass.io/|Manager de parole care păstrează datele local sau în cloud-ul tău.
+Keeper|securitate|parole|p|Wmlaiw|https://www.keepersecurity.com/|Manager de parole pentru familii și firme, cu seif criptat.
+LastPass|securitate|parole|f|Wmaiw|https://www.lastpass.com/|Manager de parole foarte cunoscut, cu plan gratuit pe un dispozitiv.
+KeePass|securitate|parole|g|W|https://keepass.info/|Manager de parole clasic, gratuit și offline.
+Apple Passwords|securitate|parole|g|mi|https://support.apple.com/guide/passwords/|Aplicația de parole Apple, sincronizată prin iCloud.
+Google Password Manager|securitate|parole|g|aiw|https://passwords.google.com/|Parolele salvate în Chrome și Android, gratuit.
+Vaultwarden|securitate|parole|g|Wml|https://github.com/dani-garcia/vaultwarden|Server Bitwarden ușor, găzduit de tine.
+Psono|securitate|parole|f|Wmlaiw|https://psono.com/|Manager de parole pentru echipe, găzduit de tine.
+Buttercup|securitate|parole|g|Wmla|https://buttercup.pw/|Manager de parole gratuit și open-source, simplu.
+Ente Auth|securitate|2fa|g|Wmlaiw|https://ente.io/auth/|Coduri de autentificare în doi pași, criptate și sincronizate.
+2FAS|securitate|2fa|g|ai|https://2fas.com/|Aplicație de autentificare în doi pași gratuită și open-source.
+Authy|securitate|2fa|g|ai|https://authy.com/|Coduri de verificare în doi pași cu backup în cloud.
+Google Authenticator|securitate|2fa|g|ai|https://support.google.com/accounts/answer/1066447|Coduri de autentificare în doi pași de la Google.
+Microsoft Authenticator|securitate|2fa|g|ai|https://www.microsoft.com/security/mobile-authenticator-app|Autentificare în doi pași și conectare fără parolă la conturile Microsoft.
+Aegis Authenticator|securitate|2fa|g|a|https://getaegis.app/|Autentificator în doi pași open-source pentru Android.
+Yubico Authenticator|securitate|2fa|g|Wmlai|https://www.yubico.com/products/yubico-authenticator/|Coduri de autentificare stocate pe cheia de securitate YubiKey.
+Proton Authenticator|securitate|2fa|g|Wmlai|https://proton.me/authenticator|Autentificator în doi pași criptat, de la Proton.
+GlassWire|securitate|firewall|f|W|https://www.glasswire.com/|Arată ce aplicații folosesc internetul și blochează-le.
+Simplewall|securitate|firewall|g|W|https://github.com/henrypp/simplewall|Firewall simplu pentru Windows, care blochează aplicațiile nedorite.
+TinyWall|securitate|firewall|g|W|https://tinywall.pados.hu/|Întărește firewall-ul Windows fără ferestre deranjante.
+Windows Firewall Control|securitate|firewall|f|W|https://www.binisoft.org/wfc|Controlează ușor firewall-ul inclus în Windows.
+Little Snitch|securitate|firewall|p|m|https://www.obdev.at/products/littlesnitch/|Firewall pentru Mac care îți arată fiecare conexiune.
+LuLu|securitate|firewall|g|m|https://objective-see.org/products/lulu.html|Firewall gratuit pentru Mac, care blochează conexiunile necunoscute.
+OpenSnitch|securitate|firewall|g|l|https://github.com/evilsocket/opensnitch|Firewall de aplicații pentru Linux, ca Little Snitch.
+Gufw|securitate|firewall|g|l|https://gufw.org/|Interfață simplă pentru firewall-ul de pe Ubuntu.
+Portmaster|securitate|firewall|f|Wl|https://safing.io/|Firewall de aplicații gratuit, cu blocare de trackere.
+O&O ShutUp10++|securitate|confidentialitate|g|W|https://www.oo-software.com/shutup10|Oprește telemetria și setările de urmărire din Windows 10 și 11.
+W10Privacy|securitate|confidentialitate|g|W|https://www.w10privacy.de/|Controlează setările de confidențialitate din Windows.
+Privacy Badger|securitate|confidentialitate|g|Wmlaw|https://privacybadger.org/|Extensie care blochează automat trackerele invizibile.
+uBlock Origin|securitate|confidentialitate|g|Wmlaw|https://ublockorigin.com/|Blocare de reclame și trackere eficientă și ușoară.
+AdGuard|securitate|confidentialitate|f|Wmai|https://adguard.com/|Blochează reclamele și trackerele în tot sistemul.
+Pi-hole|securitate|confidentialitate|g|lw|https://pi-hole.net/|Blochează reclamele în toată rețeaua de acasă, prin DNS.
+NextDNS|securitate|confidentialitate|f|Wmlaiw|https://nextdns.io/|DNS privat care blochează reclame, trackere și site-uri periculoase.
+Eraser|securitate|stergere-sigura|g|W|https://eraser.heidi.ie/|Șterge fișiere și spațiul liber de pe disc în siguranță.
+File Shredder|securitate|stergere-sigura|g|l|https://github.com/ADBeveridge/raider|Șterge definitiv fișiere pe Linux.
+Metadata Cleaner|securitate|confidentialitate|g|l|https://metadatacleaner.romainvigier.fr/|Elimină datele ascunse din poze și documente înainte de a le trimite.
+ExifCleaner|securitate|confidentialitate|g|Wml|https://exifcleaner.com/|Șterge datele EXIF (locație, telefon) din poze.
+BitLocker|securitate|criptare|g|W|https://support.microsoft.com/windows/bitlocker|Criptarea discului inclusă în Windows Pro.
+Cryptomator|securitate|criptare|f|Wmlai|https://cryptomator.org/|Criptează fișierele înainte să ajungă în Dropbox sau Google Drive.
+AxCrypt|securitate|criptare|f|Wmai|https://axcrypt.net/|Criptare simplă a fișierelor cu un clic.
+Picocrypt|securitate|criptare|g|Wml|https://github.com/Picocrypt/Picocrypt|Criptare de fișiere minusculă, sigură și ușor de folosit.
+Kleopatra|securitate|criptare|g|Wl|https://apps.kde.org/kleopatra/|Gestionează chei și criptare PGP pentru e-mail și fișiere.
+Gpg4win|securitate|criptare|g|W|https://www.gpg4win.org/|Criptare PGP pentru e-mail și fișiere pe Windows.
+GPG Suite|securitate|criptare|f|m|https://gpgtools.org/|Criptare PGP pentru Mail și fișiere pe Mac.
+Cryptsetup|securitate|criptare|g|l|https://gitlab.com/cryptsetup/cryptsetup|Criptarea partițiilor pe Linux, cu LUKS.
+Have I Been Pwned|securitate|monitorizare|g|w|https://haveibeenpwned.com/|Verifică dacă adresa ta de e-mail a apărut în scurgeri de date.
+Firefox Monitor|securitate|monitorizare|f|w|https://monitor.mozilla.org/|Alertă când datele tale apar într-o scurgere de date.
+Bitdefender Mobile Security|securitate|antivirus|f|ai|https://www.bitdefender.ro/solutions/mobile-security-android.html|Protecție antivirus și anti-furt pentru telefon.
+Avast One|securitate|antivirus|f|Wmai|https://www.avast.com/avast-one|Antivirus, VPN și curățare într-o singură aplicație.
+Process Explorer|securitate|analiza-sistem|g|W|https://learn.microsoft.com/sysinternals/downloads/process-explorer|Arată în detaliu ce procese rulează și ce fișiere folosesc.
+Autoruns|securitate|analiza-sistem|g|W|https://learn.microsoft.com/sysinternals/downloads/autoruns|Vezi și oprește tot ce pornește automat cu Windows.
+BlockBlock|securitate|analiza-sistem|g|m|https://objective-see.org/products/blockblock.html|Te anunță când un program încearcă să se instaleze permanent pe Mac.
+OverSight|securitate|analiza-sistem|g|m|https://objective-see.org/products/oversight.html|Te alertează când o aplicație pornește camera sau microfonul.
+Sandboxie Plus|securitate|izolare|g|W|https://sandboxie-plus.com/|Rulează programe suspecte izolat, fără să afecteze sistemul.
+Firejail|securitate|izolare|g|l|https://firejail.wordpress.com/|Izolează aplicațiile pe Linux pentru mai multă siguranță.
+Flatseal|securitate|izolare|g|l|https://github.com/tchx84/Flatseal|Controlează permisiunile aplicațiilor Flatpak pe Linux.
+Tor Browser Launcher|securitate|anonimat|g|l|https://github.com/torproject/torbrowser-launcher|Instalează și actualizează automat Tor Browser pe Linux.
+I2P|securitate|anonimat|g|Wmla|https://geti2p.net/|Rețea anonimă alternativă la Tor.
+Tails|securitate|anonimat|g|w|https://tails.net/|Sistem de operare portabil pentru anonimat, pornit de pe stick.
+Kali Linux|securitate|pentest|g|w|https://www.kali.org/|Distribuție Linux cu unelte pentru testarea securității.
+Burp Suite Community|securitate|pentest|f|Wml|https://portswigger.net/burp|Testarea securității aplicațiilor web.
+OWASP ZAP|securitate|pentest|g|Wml|https://www.zaproxy.org/|Scanner gratuit de vulnerabilități pentru site-uri.
+John the Ripper|securitate|pentest|g|Wml|https://www.openwall.com/john/|Testează puterea parolelor prin spargere controlată.
+Hashcat|securitate|pentest|g|Wml|https://hashcat.net/hashcat/|Recuperare de parole cu placa video, pentru audit.
+Ghidra|securitate|pentest|g|Wml|https://ghidra-sre.org/|Analiză și decompilare de programe, de la NSA.
+Google Drive for desktop|cloud|stocare|f|Wm|https://www.google.com/drive/download/|Sincronizează Google Drive cu calculatorul, ca un disc local.
+iCloud|cloud|stocare|f|Wmiw|https://www.icloud.com/|Cloud-ul Apple pentru poze, fișiere și backup, și pe Windows.
+Box|cloud|stocare|f|Wmaiw|https://www.box.com/|Stocare și colaborare pe fișiere pentru firme.
+pCloud|cloud|stocare|f|Wmlaiw|https://www.pcloud.com/|Stocare cloud elvețiană cu planuri pe viață.
+Sync.com|cloud|stocare|f|Wmaiw|https://www.sync.com/|Stocare cloud criptată end-to-end din Canada.
+Icedrive|cloud|stocare|f|Wmlaiw|https://icedrive.net/|Stocare cloud criptată, rapidă, cu plan gratuit.
+Koofr|cloud|stocare|f|Wmlaiw|https://koofr.eu/|Stocare cloud europeană care leagă și alte conturi cloud.
+Filen|cloud|stocare|f|Wmlaiw|https://filen.io/|Stocare cloud criptată din Germania, cu plan gratuit.
+Tresorit|cloud|stocare|p|Wmlaiw|https://tresorit.com/|Stocare cloud criptată pentru firme și date sensibile.
+Internxt|cloud|stocare|f|Wmlaiw|https://internxt.com/|Stocare cloud criptată open-source.
+TeraBox|cloud|stocare|f|Wmaiw|https://www.terabox.com/|1 TB spațiu gratuit în cloud, cu reclame.
+Yandex Disk|cloud|stocare|f|Wmlaiw|https://disk.yandex.com/|Stocare cloud cu încărcare automată a pozelor.
+Amazon Photos|cloud|stocare|f|Wmaiw|https://www.amazon.com/photos|Spațiu nelimitat pentru poze, inclus în Prime.
+Seafile|cloud|stocare|g|Wmlaiw|https://www.seafile.com/|Cloud de fișiere găzduit de tine, rapid și fiabil.
+ownCloud|cloud|stocare|f|Wmlaiw|https://owncloud.com/|Cloud de fișiere privat, pentru acasă sau firmă.
+Synology Drive|cloud|nas|g|Wmlai|https://www.synology.com/dsm/feature/drive|Sincronizează fișierele cu NAS-ul Synology de acasă.
+QNAP Qsync|cloud|nas|g|Wmai|https://www.qnap.com/|Sincronizare de fișiere cu NAS-ul QNAP.
+TrueNAS|cloud|nas|g|w|https://www.truenas.com/|Sistem de operare gratuit pentru NAS, cu ZFS.
+Unraid|cloud|nas|p|w|https://unraid.net/|Sistem pentru NAS și server de acasă, cu discuri amestecate.
+OpenMediaVault|cloud|nas|g|w|https://www.openmediavault.org/|Transformă un calculator vechi într-un NAS.
+Rclone|cloud|sincronizare|g|Wml|https://rclone.org/|Sincronizează fișiere cu peste 70 de servicii cloud.
+Rclone UI|cloud|sincronizare|g|Wml|https://rcloneui.com/|Interfață grafică pentru Rclone.
+FreeFileSync|cloud|sincronizare|g|Wml|https://freefilesync.org/|Sincronizează și compară foldere, gratuit.
+GoodSync|cloud|sincronizare|f|Wmai|https://www.goodsync.com/|Sincronizare și backup automat între dispozitive și cloud.
+Resilio Sync|cloud|sincronizare|f|Wmlai|https://www.resilio.com/sync/|Sincronizare peer-to-peer rapidă, fără cloud.
+Syncthing Tray|cloud|sincronizare|g|Wl|https://github.com/Martchus/syncthingtray|Controlează Syncthing din bara de sistem.
+Insync|cloud|sincronizare|p|Wml|https://www.insynchq.com/|Google Drive și OneDrive pe Linux, Windows și Mac.
+odrive|cloud|sincronizare|f|Wm|https://www.odrive.com/|Toate conturile cloud într-un singur folder.
+CloudMounter|cloud|sincronizare|f|Wm|https://cloudmounter.net/|Montează conturile cloud ca discuri locale.
+Mountain Duck|cloud|sincronizare|p|Wm|https://mountainduck.io/|Montează servere și cloud-uri ca discuri în Finder și Explorer.
+Duplicati|cloud|backup|g|Wml|https://duplicati.com/|Backup criptat gratuit în cloud, cu programare.
+Veeam Agent|cloud|backup|g|Wl|https://www.veeam.com/windows-endpoint-server-backup-free.html|Backup complet al calculatorului, gratuit.
+Macrium Reflect|cloud|backup|p|W|https://www.macrium.com/reflectfree|Imagini de disc și clonare pentru Windows.
+Acronis True Image|cloud|backup|p|Wmai|https://www.acronis.com/products/true-image/|Backup complet, clonare de disc și protecție anti-ransomware.
+EaseUS Todo Backup|cloud|backup|f|Wm|https://www.easeus.com/backup-software/|Backup și clonare de disc, cu variantă gratuită.
+AOMEI Backupper|cloud|backup|f|W|https://www.aomeitech.com/ab/|Backup, sincronizare și clonare gratuită pentru Windows.
+Time Machine|cloud|backup|g|m|https://support.apple.com/104984|Backup automat inclus în macOS.
+Carbon Copy Cloner|cloud|backup|p|m|https://bombich.com/|Clone bootabile și backup avansat pentru Mac.
+SuperDuper!|cloud|backup|f|m|https://www.shirt-pocket.com/SuperDuper/|Clone complete ale discului Mac, simplu de folosit.
+Backblaze|cloud|backup|p|Wmai|https://www.backblaze.com/|Backup nelimitat în cloud, la preț fix.
+IDrive|cloud|backup|f|Wmlai|https://www.idrive.com/|Backup în cloud pentru mai multe dispozitive.
+Arq Backup|cloud|backup|p|Wm|https://www.arqbackup.com/|Backup criptat în cloud-ul tău preferat.
+Déjà Dup|cloud|backup|g|l|https://apps.gnome.org/DejaDup/|Backup simplu pentru Linux, cu programare.
+Pika Backup|cloud|backup|g|l|https://apps.gnome.org/PikaBackup/|Backup pentru Linux bazat pe BorgBackup.
+Timeshift|cloud|backup|g|l|https://github.com/linuxmint/timeshift|Puncte de restaurare a sistemului pe Linux.
+Vorta|cloud|backup|g|ml|https://vorta.borgbase.com/|Interfață grafică pentru backup cu BorgBackup.
+Kopia|cloud|backup|g|Wml|https://kopia.io/|Backup rapid și criptat în cloud sau local.
+Restic|cloud|backup|g|Wml|https://restic.net/|Backup rapid, sigur și eficient din linia de comandă.
+Cobian Reflector|cloud|backup|g|W|https://www.cobiansoft.com/|Backup gratuit de fișiere pentru Windows.
+File History|cloud|backup|g|W|https://support.microsoft.com/windows/file-history|Backup automat al fișierelor inclus în Windows.
+Clonezilla|cloud|backup|g|w|https://clonezilla.org/|Clonare și imagini de disc gratuite, de pe stick.
+Rescuezilla|cloud|backup|g|w|https://rescuezilla.com/|Clonare și backup de disc cu interfață grafică, de pe stick.
+Recuva|cloud|recuperare|f|W|https://www.ccleaner.com/recuva|Recuperează fișierele șterse din greșeală.
+PhotoRec|cloud|recuperare|g|Wml|https://www.cgsecurity.org/wiki/PhotoRec|Recuperează poze și fișiere de pe carduri și discuri.
+TestDisk|cloud|recuperare|g|Wml|https://www.cgsecurity.org/wiki/TestDisk|Recuperează partiții pierdute și repară discuri.
+Disk Drill|cloud|recuperare|f|Wm|https://www.cleverfiles.com/|Recuperare de date pentru Windows și Mac.
+EaseUS Data Recovery|cloud|recuperare|f|Wm|https://www.easeus.com/datarecoverywizard/|Recuperare de fișiere șterse, cu 2 GB gratuit.
+Wise Data Recovery|cloud|recuperare|f|W|https://www.wisecleaner.com/wise-data-recovery.html|Recuperare de date gratuită și rapidă.
+Windows File Recovery|cloud|recuperare|g|W|https://apps.microsoft.com/detail/9n26s50ln705|Unealta Microsoft pentru recuperarea fișierelor șterse.
+R-Studio|cloud|recuperare|p|Wml|https://www.r-studio.com/|Recuperare profesională de date.
+Ente Photos|cloud|foto-cloud|f|Wmlaiw|https://ente.io/|Cloud de poze criptat, alternativă la Google Photos.
+Proton Drive Photos|cloud|foto-cloud|f|ai|https://proton.me/drive|Backup criptat al pozelor de pe telefon.
+Smash|cloud|transfer-fisiere|f|aiw|https://fromsmash.com/|Trimite fișiere mari fără limită, printr-un link.
+Swisstransfer|cloud|transfer-fisiere|g|aiw|https://www.swisstransfer.com/|Trimite gratuit fișiere de până la 50 GB.
+Wormhole|cloud|transfer-fisiere|g|w|https://wormhole.app/|Trimite fișiere criptate de până la 10 GB printr-un link.
+Dropbox Transfer|cloud|transfer-fisiere|f|w|https://www.dropbox.com/transfer|Trimite fișiere mari printr-un link, din Dropbox.
+Google Takeout|cloud|export-date|g|w|https://takeout.google.com/|Descarcă o copie cu toate datele tale din conturile Google.
+MultCloud|cloud|sincronizare|f|w|https://www.multcloud.com/|Mută fișiere între conturi cloud diferite, online.
+Air Explorer|cloud|sincronizare|f|Wm|https://www.airexplorer.net/|Toate conturile cloud într-un explorator de fișiere.
+SpiderOak One|cloud|backup|p|Wml|https://spideroak.com/|Backup criptat end-to-end, fără cunoaștere a datelor.
+Nextcloud Talk|cloud|colaborare|g|Wmlai|https://nextcloud.com/talk/|Chat și apeluri video pe serverul tău Nextcloud.

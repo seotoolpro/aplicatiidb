@@ -1,0 +1,228 @@
+Ubisoft Connect|jocuri|magazin-jocuri|g|W|https://www.ubisoft.com/ubisoft-connect|Lansatorul jocurilor Ubisoft: Assassin's Creed, Far Cry și altele.
+Rockstar Games Launcher|jocuri|magazin-jocuri|g|W|https://www.rockstargames.com/downloads|Lansatorul pentru GTA V, Red Dead Redemption 2 și alte jocuri Rockstar.
+Amazon Games|jocuri|magazin-jocuri|g|W|https://gaming.amazon.com/|Jocuri gratuite lunar cu Prime Gaming.
+itch.io|jocuri|magazin-jocuri|g|Wml|https://itch.io/app|Magazin de jocuri independente, multe gratuite.
+Playnite|jocuri|magazin-jocuri|g|W|https://playnite.link/|Toate jocurile din toate magazinele într-o singură bibliotecă.
+Legendary|jocuri|magazin-jocuri|g|Wml|https://github.com/derrod/legendary|Client open-source pentru Epic Games, din linia de comandă.
+Minigalaxy|jocuri|magazin-jocuri|g|l|https://sharkwouter.github.io/minigalaxy/|Client GOG simplu pentru Linux.
+Faugus Launcher|jocuri|magazin-jocuri|g|l|https://github.com/Faugus/faugus-launcher|Lansator simplu pentru jocuri Windows pe Linux.
+Steam Link|jocuri|streaming-jocuri|g|Wmlai|https://store.steampowered.com/remoteplay|Joacă jocurile de pe PC pe televizor sau telefon.
+Moonlight|jocuri|streaming-jocuri|g|Wmlai|https://moonlight-stream.org/|Streaming de jocuri de pe PC pe orice dispozitiv, cu latență mică.
+Sunshine|jocuri|streaming-jocuri|g|Wml|https://app.lizardbyte.dev/Sunshine/|Server de streaming pentru jocuri, compatibil cu Moonlight.
+Parsec|jocuri|streaming-jocuri|f|Wmai|https://parsec.app/|Joacă împreună pe același PC prin internet.
+GeForce NOW|jocuri|cloud-gaming|f|Wmaiw|https://www.nvidia.com/geforce-now/|Joacă jocuri PC în cloud, fără placă video puternică.
+Xbox Cloud Gaming|jocuri|cloud-gaming|p|Waiw|https://www.xbox.com/play|Jocuri Game Pass direct în browser sau pe telefon.
+Boosteroid|jocuri|cloud-gaming|p|Wmlaiw|https://boosteroid.com/|Cloud gaming din Europa, cu jocurile tale de pe Steam și Epic.
+PlayStation App|jocuri|companion|g|ai|https://www.playstation.com/playstation-app/|Prieteni, chat și magazin PlayStation pe telefon.
+PlayStation Remote Play|jocuri|streaming-jocuri|g|Wmai|https://remoteplay.dl.playstation.net/|Joacă jocurile de pe PS5 pe calculator sau telefon.
+Nintendo Switch Online|jocuri|companion|g|ai|https://www.nintendo.com/switch/online/|Chat vocal și funcții online pentru Nintendo Switch.
+Dolphin Emulator|jocuri|emulatoare|g|Wmla|https://dolphin-emu.org/|Emulator GameCube și Wii, cu grafică îmbunătățită.
+PCSX2|jocuri|emulatoare|g|Wml|https://pcsx2.net/|Emulator PlayStation 2 pentru calculator.
+DuckStation|jocuri|emulatoare|g|Wml|https://www.duckstation.org/|Emulator PlayStation 1 rapid și precis.
+RPCS3|jocuri|emulatoare|g|Wml|https://rpcs3.net/|Emulator PlayStation 3 open-source.
+PPSSPP|jocuri|emulatoare|g|Wmlai|https://www.ppsspp.org/|Emulator PSP pe calculator și telefon.
+Ryujinx|jocuri|emulatoare|g|Wml|https://ryujinx.app/|Emulator Nintendo Switch pentru calculator.
+Cemu|jocuri|emulatoare|g|Wml|https://cemu.info/|Emulator Wii U, cu jocuri Zelda și Mario în 4K.
+mGBA|jocuri|emulatoare|g|Wml|https://mgba.io/|Emulator Game Boy Advance precis și rapid.
+melonDS|jocuri|emulatoare|g|Wml|https://melonds.kuribo64.net/|Emulator Nintendo DS cu joc online.
+Azahar|jocuri|emulatoare|g|Wmla|https://azahar-emu.org/|Emulator Nintendo 3DS, continuatorul lui Citra.
+xemu|jocuri|emulatoare|g|Wml|https://xemu.app/|Emulator pentru prima consolă Xbox.
+Xenia|jocuri|emulatoare|g|Wl|https://xenia.jp/|Emulator Xbox 360 pentru Windows.
+ScummVM|jocuri|emulatoare|g|Wmlai|https://www.scummvm.org/|Rulează jocurile clasice de aventură point-and-click.
+DOSBox Staging|jocuri|emulatoare|g|Wml|https://www.dosbox-staging.org/|Rulează jocurile DOS vechi pe calculatoarele moderne.
+MAME|jocuri|emulatoare|g|Wml|https://www.mamedev.org/|Emulează mii de jocuri arcade clasice.
+Flycast|jocuri|emulatoare|g|Wmla|https://github.com/flyinghead/flycast|Emulator Sega Dreamcast și Naomi.
+Snes9x|jocuri|emulatoare|g|Wmla|https://www.snes9x.com/|Emulator Super Nintendo clasic.
+Mesen|jocuri|emulatoare|g|Wml|https://www.mesen.ca/|Emulator NES, SNES și Game Boy foarte precis.
+EmulationStation DE|jocuri|emulatoare|g|Wmla|https://es-de.org/|Interfață frumoasă pentru toate emulatoarele, ca o consolă.
+Pegasus Frontend|jocuri|emulatoare|g|Wmla|https://pegasus-frontend.org/|Meniu personalizabil pentru jocuri și emulatoare.
+LaunchBox|jocuri|emulatoare|f|Wa|https://www.launchbox-app.com/|Organizează jocurile retro și emulatoarele cu coperte.
+Steam ROM Manager|jocuri|emulatoare|g|Wl|https://steamgriddb.github.io/steam-rom-manager/|Adaugă jocurile emulate în biblioteca Steam.
+EmuDeck|jocuri|emulatoare|g|Wl|https://www.emudeck.com/|Configurează automat emulatoarele pe Steam Deck și PC.
+Minetest|jocuri|jocuri-pc|g|Wmla|https://www.luanti.org/|Joc de construit cu blocuri, gratuit și open-source (Luanti).
+SuperTuxKart|jocuri|jocuri-pc|g|Wmla|https://supertuxkart.net/|Joc de curse cu karturi, gratuit, cu mod online.
+0 A.D.|jocuri|jocuri-pc|g|Wml|https://play0ad.com/|Joc de strategie în timp real gratuit, cu civilizații antice.
+OpenTTD|jocuri|jocuri-pc|g|Wml|https://www.openttd.org/|Simulator de transport și economie, gratuit.
+Mindustry|jocuri|jocuri-pc|f|Wmlai|https://mindustrygame.github.io/|Strategie și automatizare cu linii de producție.
+Xonotic|jocuri|jocuri-pc|g|Wml|https://xonotic.org/|Shooter arena rapid, gratuit și open-source.
+The Battle for Wesnoth|jocuri|jocuri-pc|g|Wml|https://www.wesnoth.org/|Strategie pe ture cu tematică fantasy, gratuită.
+Veloren|jocuri|jocuri-pc|g|Wml|https://veloren.net/|Joc RPG multiplayer cu voxeli, open-source.
+Pixel Wheels|jocuri|jocuri-pc|g|Wmla|https://agateau.com/projects/pixelwheels/|Curse retro văzute de sus, gratuite.
+Lichess|jocuri|jocuri-pc|g|aiw|https://lichess.org/|Șah online gratuit, fără reclame.
+Chess.com|jocuri|jocuri-pc|f|aiw|https://www.chess.com/|Cea mai mare comunitate de șah, cu lecții și puzzle-uri.
+Hearthstone|jocuri|jocuri-pc|g|Wmai|https://hearthstone.blizzard.com/|Joc de cărți strategic gratuit de la Blizzard.
+Fortnite|jocuri|jocuri-pc|g|Wa|https://www.fortnite.com/|Battle royale gratuit, unul dintre cele mai jucate jocuri.
+Roblox|jocuri|jocuri-pc|g|Wmai|https://www.roblox.com/|Platformă cu milioane de jocuri create de utilizatori.
+League of Legends|jocuri|jocuri-pc|g|W|https://www.leagueoflegends.com/|Joc MOBA gratuit, foarte popular în competiții.
+Valorant|jocuri|jocuri-pc|g|W|https://playvalorant.com/|Shooter tactic gratuit 5 contra 5, de la Riot.
+Counter-Strike 2|jocuri|jocuri-pc|g|Wl|https://www.counter-strike.net/|Shooter-ul tactic clasic, gratuit pe Steam.
+Dota 2|jocuri|jocuri-pc|g|Wml|https://www.dota2.com/|Joc MOBA gratuit de la Valve.
+Genshin Impact|jocuri|jocuri-pc|g|Wai|https://genshin.hoyoverse.com/|RPG cu lume deschisă, gratuit, în stil anime.
+World of Tanks|jocuri|jocuri-pc|g|Wm|https://worldoftanks.eu/|Lupte online cu tancuri, gratuit.
+Warframe|jocuri|jocuri-pc|g|W|https://www.warframe.com/|Shooter cooperativ SF, gratuit.
+Path of Exile|jocuri|jocuri-pc|g|Wm|https://www.pathofexile.com/|RPG de acțiune gratuit, alternativă la Diablo.
+Riot Client|jocuri|magazin-jocuri|g|W|https://www.riotgames.com/|Lansatorul pentru League of Legends și Valorant.
+CurseForge|jocuri|moduri|g|Wm|https://www.curseforge.com/|Instalează moduri pentru Minecraft, WoW și alte jocuri.
+Modrinth App|jocuri|moduri|g|Wml|https://modrinth.com/app|Moduri și pachete pentru Minecraft, open-source.
+Vortex|jocuri|moduri|g|W|https://www.nexusmods.com/about/vortex/|Manager de moduri Nexus pentru Skyrim, Fallout și altele.
+Mod Organizer 2|jocuri|moduri|g|W|https://github.com/ModOrganizer2/modorganizer|Manager de moduri avansat, fără să modifici jocul.
+r2modman|jocuri|moduri|g|Wl|https://github.com/ebkr/r2modmanPlus|Manager de moduri pentru Valheim, Lethal Company și altele.
+SteamGridDB|jocuri|gaming-tools|g|w|https://www.steamgriddb.com/|Coperte și iconițe personalizate pentru biblioteca de jocuri.
+ProtonUp-Qt|jocuri|gaming-tools|g|l|https://davidotek.github.io/protonup-qt/|Instalează versiuni noi de Proton și Wine pentru jocuri.
+ProtonPlus|jocuri|gaming-tools|g|l|https://github.com/Vysp3r/ProtonPlus|Gestionează versiunile Proton pentru Steam și Lutris.
+MangoHud|jocuri|gaming-tools|g|l|https://github.com/flightlessmango/MangoHud|Afișează FPS, temperaturi și încărcarea în jocuri pe Linux.
+GameMode|jocuri|gaming-tools|g|l|https://github.com/FeralInteractive/gamemode|Optimizează automat Linux când pornești un joc.
+Gamescope|jocuri|gaming-tools|g|l|https://github.com/ValveSoftware/gamescope|Compositor de la Valve pentru jocuri pe Linux.
+AMD Software Adrenalin|jocuri|gaming-tools|g|W|https://www.amd.com/en/products/software/adrenalin.html|Drivere și setări de jocuri pentru plăcile video AMD.
+Intel Graphics Software|jocuri|gaming-tools|g|W|https://www.intel.com/content/www/us/en/download/785597/|Drivere și setări pentru plăcile video Intel Arc.
+RivaTuner Statistics Server|jocuri|gaming-tools|g|W|https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/|Afișează FPS și limitează cadrele în jocuri.
+Lossless Scaling|jocuri|gaming-tools|p|W|https://store.steampowered.com/app/993090/Lossless_Scaling/|Dublează FPS-ul în orice joc prin generare de cadre.
+Special K|jocuri|gaming-tools|g|W|https://special-k.info/|Îmbunătățește HDR, latența și performanța jocurilor PC.
+DS4Windows|jocuri|controlere|g|W|https://ds4-windows.com/|Folosește controlerul PlayStation pe Windows ca pe unul Xbox.
+DSX|jocuri|controlere|p|W|https://store.steampowered.com/app/1812620/DSX/|Funcții complete pentru DualSense pe PC.
+AntiMicroX|jocuri|controlere|g|Wl|https://antimicrox.github.io/|Mapează butoanele controlerului pe tastatură și mouse.
+JoyToKey|jocuri|controlere|f|W|https://joytokey.net/|Controlează orice program cu gamepad-ul.
+Controlly|jocuri|controlere|p|m|https://controlly.app/|Controlează Mac-ul cu un gamepad.
+Medal|jocuri|clipuri-jocuri|f|W|https://medal.tv/|Înregistrează automat momentele bune din jocuri.
+Outplayed|jocuri|clipuri-jocuri|g|W|https://outplayed.tv/|Clipuri automate din jocuri, cu evidențiere a momentelor cheie.
+Overwolf|jocuri|gaming-tools|g|W|https://www.overwolf.com/|Platformă de aplicații în joc: statistici, hărți și clipuri.
+Blitz|jocuri|gaming-tools|g|W|https://blitz.gg/|Statistici și sfaturi în timp real pentru League of Legends și Valorant.
+HowLongToBeat|jocuri|gaming-tools|g|w|https://howlongtobeat.com/|Află cât durează să termini un joc.
+ProtonDB|jocuri|gaming-tools|g|w|https://www.protondb.com/|Verifică dacă un joc Windows merge pe Linux și Steam Deck.
+Decky Loader|jocuri|gaming-tools|g|l|https://decky.xyz/|Pluginuri pentru Steam Deck.
+Khan Academy|educatie|platforme-invatare|g|aiw|https://www.khanacademy.org/|Lecții gratuite de matematică, științe și economie, și în română.
+Coursera|educatie|platforme-invatare|f|aiw|https://www.coursera.org/|Cursuri de la universități de top, multe cu acces gratuit.
+edX|educatie|platforme-invatare|f|aiw|https://www.edx.org/|Cursuri online de la Harvard, MIT și alte universități.
+Udemy|educatie|platforme-invatare|p|aiw|https://www.udemy.com/|Peste 200.000 de cursuri video pe orice subiect.
+Skillshare|educatie|platforme-invatare|p|aiw|https://www.skillshare.com/|Cursuri creative: design, ilustrație, fotografie și video.
+LinkedIn Learning|educatie|platforme-invatare|p|aiw|https://www.linkedin.com/learning/|Cursuri profesionale pentru carieră și afaceri.
+Brilliant|educatie|platforme-invatare|f|aiw|https://brilliant.org/|Matematică, știință și programare învățate interactiv.
+TED|educatie|platforme-invatare|g|aiw|https://www.ted.com/|Prelegeri inspiraționale despre idei, știință și viață.
+MasterClass|educatie|platforme-invatare|p|aiw|https://www.masterclass.com/|Cursuri predate de celebrități în domeniul lor.
+Google Classroom|educatie|scoala|g|aiw|https://classroom.google.com/|Clasa online: teme, materiale și note.
+Microsoft Teams for Education|educatie|scoala|g|Wmaiw|https://www.microsoft.com/education/products/teams|Ore online și teme pentru școli.
+Moodle|educatie|scoala|g|aiw|https://moodle.org/|Platformă de cursuri folosită de multe universități.
+Kahoot!|educatie|scoala|f|aiw|https://kahoot.com/|Teste și concursuri interactive la clasă.
+Quizlet|educatie|invatare|f|aiw|https://quizlet.com/|Fișe de învățat, teste și jocuri pentru memorare.
+Wordwall|educatie|scoala|f|w|https://wordwall.net/|Creează rapid jocuri și activități educative pentru elevi.
+Padlet|educatie|scoala|f|aiw|https://padlet.com/|Panou online pentru proiecte și idei la clasă.
+ClassDojo|educatie|scoala|g|aiw|https://www.classdojo.com/|Comunicare între profesori, părinți și elevi.
+Mnemosyne|educatie|invatare|g|Wml|https://mnemosyne-proj.org/|Fișe cu repetiție spațiată pentru memorare eficientă.
+RemNote|educatie|invatare|f|Wmaiw|https://www.remnote.com/|Notițe care se transformă automat în fișe de învățat.
+Memrise|educatie|limbi|f|aiw|https://www.memrise.com/|Învață limbi străine cu videoclipuri cu vorbitori nativi.
+Babbel|educatie|limbi|p|aiw|https://www.babbel.com/|Cursuri de limbi străine scurte, pentru conversație.
+Busuu|educatie|limbi|f|aiw|https://www.busuu.com/|Învață limbi cu corectări de la vorbitori nativi.
+Rosetta Stone|educatie|limbi|p|Wmaiw|https://www.rosettastone.com/|Învățare de limbi prin imersiune, fără traducere.
+Lingvist|educatie|limbi|f|aiw|https://lingvist.com/|Vocabular învățat rapid cu inteligență artificială.
+HelloTalk|educatie|limbi|f|ai|https://www.hellotalk.com/|Schimb de limbă cu vorbitori nativi din toată lumea.
+Tandem|educatie|limbi|f|ai|https://www.tandem.net/|Găsește parteneri de conversație pentru limba pe care o înveți.
+LingQ|educatie|limbi|f|aiw|https://www.lingq.com/|Învață limbi citind și ascultând conținut real.
+Clozemaster|educatie|limbi|f|aiw|https://www.clozemaster.com/|Vocabular în context, cu propoziții de completat.
+Mondly|educatie|limbi|f|aiw|https://www.mondly.com/|Lecții de limbi străine, creat de o firmă din România.
+Photomath|educatie|matematica|f|ai|https://photomath.com/|Fotografiezi o problemă de mate și vezi rezolvarea pas cu pas.
+Microsoft Math Solver|educatie|matematica|g|aiw|https://math.microsoft.com/|Rezolvă probleme de matematică cu explicații.
+Desmos|educatie|matematica|g|aiw|https://www.desmos.com/calculator|Calculator grafic online, gratuit și ușor de folosit.
+WolframAlpha|educatie|matematica|f|aiw|https://www.wolframalpha.com/|Motor de calcul pentru matematică, știință și date.
+Symbolab|educatie|matematica|f|aiw|https://www.symbolab.com/|Rezolvitor de ecuații și derivate, cu pași.
+Maxima|educatie|matematica|g|Wml|https://maxima.sourceforge.io/|Sistem de calcul simbolic gratuit pentru matematică.
+GNU Octave|educatie|matematica|g|Wml|https://octave.org/|Calcul numeric gratuit, compatibil cu MATLAB.
+MATLAB|educatie|matematica|p|Wml|https://www.mathworks.com/products/matlab.html|Calcul numeric și simulări pentru ingineri.
+SageMath|educatie|matematica|g|Wml|https://www.sagemath.org/|Matematică avansată open-source, alternativă la Mathematica.
+Mathematica|educatie|matematica|p|Wml|https://www.wolfram.com/mathematica/|Calcul simbolic și numeric profesional.
+KAlgebra|educatie|matematica|g|Wl|https://apps.kde.org/kalgebra/|Calculator grafic 2D și 3D de la KDE.
+Celestia|educatie|astronomie|g|Wml|https://celestiaproject.space/|Călătorește în spațiu și explorează sistemul solar în 3D.
+SkySafari|educatie|astronomie|p|mai|https://skysafariastronomy.com/|Planetariu pe telefon: îndreaptă-l spre cer și vezi stelele.
+Sky Guide|educatie|astronomie|p|i|https://www.fifthstarlabs.com/|Ghid al cerului elegant pentru iPhone.
+Star Walk 2|educatie|astronomie|f|ai|https://starwalk.space/|Identifică stele, planete și constelații pe cer.
+KStars|educatie|astronomie|g|Wml|https://kstars.kde.org/|Planetariu desktop cu control de telescop.
+Marble|educatie|geografie|g|Wl|https://marble.kde.org/|Atlas și glob virtual de la KDE.
+GCompris|educatie|copii|g|Wmla|https://gcompris.net/|Peste 180 de activități educative pentru copii de 2–10 ani.
+Tux Paint|educatie|copii|g|Wmla|https://tuxpaint.org/|Program de desen pentru copii, distractiv și sigur.
+TuxMath|educatie|copii|g|Wml|https://github.com/tux4kids/tuxmath|Joc de matematică pentru copii cu pinguinul Tux.
+Kiwix|educatie|referinte|g|Wmlai|https://kiwix.org/|Wikipedia și alte enciclopedii offline, fără internet.
+Wikipedia|educatie|referinte|g|aiw|https://www.wikipedia.org/|Enciclopedia liberă, și în limba română.
+DEX Online|educatie|referinte|g|aw|https://dexonline.ro/|Dicționarul explicativ al limbii române, online și gratuit.
+GoldenDict|educatie|referinte|g|Wml|https://github.com/xiaoyifang/goldendict-ng|Dicționar offline cu sute de dicționare instalabile.
+Artha|educatie|referinte|g|Wl|https://sourceforge.net/projects/artha/|Dicționar de sinonime offline pentru engleză.
+Klavaro|educatie|dactilografie|g|Wl|https://klavaro.sourceforge.io/|Învață să scrii rapid la tastatură, cu zece degete.
+Monkeytype|educatie|dactilografie|g|w|https://monkeytype.com/|Testează și îmbunătățește viteza de tastare.
+TypingClub|educatie|dactilografie|g|w|https://www.typingclub.com/|Lecții gratuite de dactilografie pentru toate vârstele.
+Tipp10|educatie|dactilografie|g|Wml|https://www.tipp10.com/|Curs de dactilografie care se adaptează greșelilor tale.
+Codecademy|educatie|programare|f|aiw|https://www.codecademy.com/|Învață programare interactiv, direct în browser.
+freeCodeCamp|educatie|programare|g|w|https://www.freecodecamp.org/|Cursuri gratuite de programare web, cu certificate.
+Sololearn|educatie|programare|f|aiw|https://www.sololearn.com/|Lecții scurte de programare pe telefon.
+Mimo|educatie|programare|f|aiw|https://getmimo.com/|Învață programare câte puțin în fiecare zi.
+Exercism|educatie|programare|g|w|https://exercism.org/|Exerciții de programare în peste 70 de limbaje, cu mentori.
+Code.org|educatie|programare|g|w|https://code.org/|Programare pentru copii, cu jocuri și Ora de Cod.
+Grasshopper|educatie|programare|g|aiw|https://grasshopper.app/|Învață JavaScript prin jocuri, de la Google.
+PhET Simulations|educatie|stiinte|g|Wmaiw|https://phet.colorado.edu/|Simulări interactive gratuite de fizică, chimie și biologie.
+Avogadro|educatie|stiinte|g|Wml|https://two.avogadro.cc/|Modelare și vizualizare de molecule în 3D.
+Step|educatie|stiinte|g|Wl|https://apps.kde.org/step/|Simulator de fizică interactiv de la KDE.
+Kalzium|educatie|stiinte|g|Wl|https://apps.kde.org/kalzium/|Tabelul periodic interactiv cu informații despre elemente.
+Complete Anatomy|educatie|stiinte|p|Wmai|https://3d4medical.com/|Atlas de anatomie umană în 3D.
+iNaturalist|educatie|stiinte|g|aiw|https://www.inaturalist.org/|Identifică plante și animale din poze, cu ajutorul comunității.
+PictureThis|educatie|stiinte|f|ai|https://www.picturethisai.com/|Identifică plante și află cum să le îngrijești.
+Merlin Bird ID|educatie|stiinte|g|ai|https://merlin.allaboutbirds.org/|Recunoaște păsările după sunet sau poză.
+QGIS|educatie|geografie|g|Wml|https://qgis.org/|Program GIS gratuit pentru hărți și date geografice.
+Seterra|educatie|geografie|f|aiw|https://www.seterra.com/|Jocuri de geografie: țări, capitale și steaguri.
+GeoGuessr|educatie|geografie|f|aiw|https://www.geoguessr.com/|Ghicește locul din lume după imagini Street View.
+Lumosity|educatie|antrenament-minte|f|aiw|https://www.lumosity.com/|Jocuri pentru memorie, atenție și logică.
+Elevate|educatie|antrenament-minte|f|ai|https://elevateapp.com/|Antrenament zilnic pentru vocabular, mate și concentrare.
+Blinkist|educatie|carti|p|aiw|https://www.blinkist.com/|Ideile principale din cărți de non-ficțiune, în 15 minute.
+Goodreads|educatie|carti|g|aiw|https://www.goodreads.com/|Ține evidența cărților citite și găsește recomandări.
+Libby|educatie|carti|g|aiw|https://libbyapp.com/|Împrumută cărți electronice și audio de la biblioteci.
+Project Gutenberg|educatie|carti|g|w|https://www.gutenberg.org/|Peste 70.000 de cărți clasice gratuite.
+Open Library|educatie|carti|g|w|https://openlibrary.org/|Bibliotecă digitală gratuită cu milioane de cărți.
+Forest|educatie|organizare-studiu|f|ai|https://www.forestapp.cc/|Te ajută să te concentrezi: crește un copac cât nu folosești telefonul.
+myHomework|educatie|organizare-studiu|f|aiw|https://myhomeworkapp.com/|Agendă de teme și orar pentru elevi.
+Studysmarter|educatie|organizare-studiu|f|aiw|https://www.studysmarter.co.uk/|Fișe, notițe și plan de învățat pentru examene.
+Socratic|educatie|organizare-studiu|g|ai|https://socratic.org/|Ajutor la teme de la Google, cu explicații vizuale.
+NotebookLM|educatie|organizare-studiu|f|aiw|https://notebooklm.google.com/|Încarci materialele și primești rezumate, întrebări și podcast.
+Simply Piano|educatie|muzica|f|ai|https://www.joytunes.com/|Învață pianul cu exerciții care ascultă cum cânți.
+Yousician|educatie|muzica|f|Wmai|https://yousician.com/|Învață chitară, pian sau ukulele cu lecții interactive.
+Fender Play|educatie|muzica|p|aiw|https://www.fender.com/play|Lecții video de chitară și bas.
+Synthesia|educatie|muzica|p|Wmai|https://synthesiagame.com/|Învață pian cu notele care cad ca într-un joc.
+EarMaster|educatie|muzica|p|Wmi|https://www.earmaster.com/|Antrenament pentru auz muzical și teorie.
+Pocket Casts|multimedia|podcast|f|Wmaiw|https://pocketcasts.com/|Aplicație de podcasturi elegantă, acum gratuită pe toate platformele.
+Castro|multimedia|podcast|f|i|https://castro.fm/|Podcasturi organizate cu o coadă inteligentă, pe iPhone.
+Podcast Addict|multimedia|podcast|f|a|https://podcastaddict.com/|Aplicația de podcasturi preferată pe Android.
+AntennaPod|multimedia|podcast|g|a|https://antennapod.org/|Podcasturi open-source pe Android, fără reclame.
+Radio Browser|multimedia|radio|g|w|https://www.radio-browser.info/|Bază de date gratuită cu peste 40.000 de posturi radio.
+Hypnotix|multimedia|iptv|g|l|https://github.com/linuxmint/hypnotix|Aplicație IPTV pentru canale TV și filme, de la Linux Mint.
+TiviMate|multimedia|iptv|f|a|https://tivimate.com/|Player IPTV pentru Android TV, cu ghid de programe.
+IPTVnator|multimedia|iptv|g|Wml|https://github.com/4gray/iptvnator|Player IPTV open-source pentru playlisturi M3U.
+Plex Media Server|multimedia|media-center|f|Wml|https://www.plex.tv/media-server-downloads/|Serverul Plex care îți organizează filmele și serialele.
+Sonarr|multimedia|media-center|g|Wml|https://sonarr.tv/|Gestionează automat colecția de seriale.
+Radarr|multimedia|media-center|g|Wml|https://radarr.video/|Gestionează automat colecția de filme.
+Trakt|multimedia|evidenta-filme|f|aiw|https://trakt.tv/|Ține evidența filmelor și serialelor văzute, cu recomandări.
+Letterboxd|multimedia|evidenta-filme|f|aiw|https://letterboxd.com/|Jurnal de filme și recenzii, rețea socială pentru cinefili.
+TV Time|multimedia|evidenta-filme|g|aiw|https://www.tvtime.com/|Urmărește episoadele văzute și primește alerte pentru episoade noi.
+JustWatch|multimedia|evidenta-filme|g|aiw|https://www.justwatch.com/ro|Află pe ce platformă de streaming e disponibil un film în România.
+MTDb|multimedia|evidenta-filme|g|w|https://www.mtdb.ro/|Baza de date de filme și seriale în limba română.
+iCloud Photos|cloud|foto-cloud|f|Wmiw|https://www.icloud.com/photos/|Pozele de pe iPhone sincronizate pe toate dispozitivele.
+OneDrive Personal Vault|cloud|stocare|f|Wmaiw|https://www.microsoft.com/microsoft-365/onedrive/personal-vault|Seif securizat în OneDrive pentru documente importante.
+Jottacloud|cloud|stocare|f|Wmlai|https://www.jottacloud.com/|Stocare cloud norvegiană cu backup nelimitat.
+Degoo|cloud|stocare|f|aiw|https://degoo.com/|Stocare cloud gratuită de 20 GB pentru poze.
+Hetzner Storage Box|cloud|stocare|p|w|https://www.hetzner.com/storage/storage-box|Spațiu de stocare online ieftin din Germania.
+Backblaze B2|cloud|stocare|p|w|https://www.backblaze.com/cloud-storage|Stocare de obiecte ieftină, compatibilă S3.
+Cloudflare R2|cloud|stocare|f|w|https://www.cloudflare.com/developer-platform/r2/|Stocare de fișiere fără taxe de trafic, cu plan gratuit.
+Wasabi|cloud|stocare|p|w|https://wasabi.com/|Stocare cloud compatibilă S3, cu preț fix.
+Cyberduck|cloud|sincronizare|g|Wm|https://cyberduck.io/|Client pentru S3, Google Drive, Dropbox, FTP și altele.
+S3 Browser|cloud|sincronizare|f|W|https://s3browser.com/|Gestionează fișierele din Amazon S3 pe Windows.
+Duplicacy|cloud|backup|f|Wml|https://duplicacy.com/|Backup cu deduplicare între calculatoare.
+UrBackup|cloud|backup|g|Wl|https://www.urbackup.org/|Server de backup pentru toate calculatoarele din casă.
+BackupPC|cloud|backup|g|l|https://backuppc.github.io/backuppc/|Backup centralizat pentru rețele mici.
+Areca Backup|cloud|backup|g|Wl|https://www.areca-backup.org/|Backup de fișiere personal, cu versiuni.
+Paragon Backup & Recovery|cloud|backup|g|W|https://www.paragon-software.com/free/br-free/|Backup și restaurare gratuite pentru Windows.
+Google One|cloud|stocare|p|aiw|https://one.google.com/|Abonament Google cu spațiu extra pentru Drive, Gmail și Foto.
+Microsoft 365 Basic|cloud|stocare|p|Wmaiw|https://www.microsoft.com/microsoft-365/basic|100 GB în OneDrive și Outlook fără reclame.
+Nextcloud Desktop|cloud|sincronizare|g|Wml|https://nextcloud.com/install/#desktop-files|Sincronizează fișierele cu serverul tău Nextcloud.
+Seafile Drive|cloud|sincronizare|g|Wm|https://www.seafile.com/en/download/|Accesează biblioteca Seafile ca disc virtual.
+Synology Photos|cloud|foto-cloud|g|Wai|https://www.synology.com/dsm/feature/photos|Pozele tale pe NAS-ul Synology, ca Google Photos.
+PhotoPrism|cloud|foto-cloud|f|w|https://www.photoprism.app/|Galerie foto găzduită de tine, cu recunoaștere AI.
+Piwigo|cloud|foto-cloud|g|aiw|https://piwigo.org/|Galerie foto online găzduită de tine.
+PairDrop|cloud|transfer-fisiere|g|w|https://pairdrop.net/|Trimite fișiere între dispozitive din browser, ca AirDrop.
+Send Anywhere|cloud|transfer-fisiere|f|Wmaiw|https://send-anywhere.com/|Trimite fișiere cu un cod din 6 cifre.
+Edpuzzle|educatie|scoala|f|aiw|https://edpuzzle.com/|Lecții video cu întrebări inserate, pentru profesori.
+Canva for Education|educatie|scoala|g|Wmaiw|https://www.canva.com/education/|Canva Premium gratuit pentru profesori și elevi.
+Mentimeter|educatie|scoala|f|w|https://www.mentimeter.com/|Sondaje și întrebări live în timpul prezentărilor și orelor.

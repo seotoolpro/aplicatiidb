@@ -1,0 +1,242 @@
+WinZip|utilitare|arhivare|p|Wmai|https://www.winzip.com/|Arhivator clasic cu criptare și integrare în cloud.
+Bandizip|utilitare|arhivare|f|Wm|https://www.bandisoft.com/bandizip/|Arhivator rapid și ușor, cu suport pentru multe formate.
+NanaZip|utilitare|arhivare|g|W|https://github.com/M2Team/NanaZip|7-Zip modernizat pentru Windows 11, cu meniul contextual nou.
+Ark|utilitare|arhivare|g|Wl|https://apps.kde.org/ark/|Arhivator de la KDE pentru ZIP, RAR, 7z și tar.
+File Roller|utilitare|arhivare|g|l|https://wiki.gnome.org/Apps/FileRoller|Gestionarul de arhive din GNOME.
+BetterZip|utilitare|arhivare|p|m|https://macitbetter.com/|Arhivator pentru Mac care îți arată conținutul fără dezarhivare.
+Directory Opus|utilitare|fisiere|p|W|https://www.gpsoft.com.au/|Manager de fișiere foarte puternic pentru Windows.
+Total Commander|utilitare|fisiere|p|Wa|https://www.ghisler.com/|Managerul de fișiere clasic cu două panouri.
+Double Commander|utilitare|fisiere|g|Wml|https://doublecmd.sourceforge.io/|Manager de fișiere cu două panouri, gratuit, inspirat de Total Commander.
+Files|utilitare|fisiere|g|W|https://files.community/|Manager de fișiere modern pentru Windows, cu file și previzualizare.
+OneCommander|utilitare|fisiere|f|W|https://onecommander.com/|Manager de fișiere modern cu coloane, pentru Windows.
+XYplorer|utilitare|fisiere|p|W|https://www.xyplorer.com/|Manager de fișiere portabil cu file și scripturi.
+Path Finder|utilitare|fisiere|p|m|https://cocoatech.io/|Înlocuitor puternic pentru Finder pe Mac.
+ForkLift|utilitare|fisiere|p|m|https://binarynights.com/|Manager de fișiere cu două panouri și client FTP pentru Mac.
+Commander One|utilitare|fisiere|f|m|https://mac.eltima.com/file-manager.html|Manager de fișiere cu două panouri pentru Mac.
+Dolphin|utilitare|fisiere|g|l|https://apps.kde.org/dolphin/|Managerul de fișiere de la KDE, rapid și flexibil.
+QTTabBar|utilitare|fisiere|g|W|https://qttabbar.wikidot.com/|Adaugă file și funcții noi în Explorer-ul din Windows.
+Listary|utilitare|cautare|f|W|https://www.listary.com/|Căutare instant de fișiere și aplicații, în orice fereastră.
+FSearch|utilitare|cautare|g|l|https://github.com/cboxdoerfer/fsearch|Căutare instant de fișiere pe Linux, ca Everything.
+Agent Ransack|utilitare|cautare|f|W|https://www.mythicsoft.com/agentransack/|Caută text în interiorul fișierelor, rapid.
+HoudahSpot|utilitare|cautare|p|m|https://www.houdah.com/houdahSpot/|Căutare avansată de fișiere pe Mac.
+Bulk Rename Utility|utilitare|redenumire|g|W|https://www.bulkrenameutility.co.uk/|Redenumește mii de fișiere deodată, cu reguli.
+Advanced Renamer|utilitare|redenumire|g|W|https://www.advancedrenamer.com/|Redenumire în lot cu reguli, metadate și previzualizare.
+Krename|utilitare|redenumire|g|l|https://apps.kde.org/krename/|Redenumire în lot pentru Linux.
+Name Mangler|utilitare|redenumire|p|m|https://manytricks.com/namemangler/|Redenumire în masă pe Mac.
+dupeGuru|utilitare|duplicate|g|Wml|https://dupeguru.voltaicideas.net/|Găsește fișiere duplicate, inclusiv poze asemănătoare.
+Czkawka|utilitare|duplicate|g|Wml|https://github.com/qarmin/czkawka|Găsește duplicate, fișiere goale și poze similare.
+AllDup|utilitare|duplicate|g|W|https://www.alldup.de/|Găsește și șterge fișierele duplicate de pe Windows.
+Gemini 2|utilitare|duplicate|p|m|https://macpaw.com/gemini|Găsește duplicate și poze asemănătoare pe Mac.
+CleanMyMac|utilitare|curatare|p|m|https://macpaw.com/cleanmymac|Curățare, optimizare și protecție pentru Mac.
+Glary Utilities|utilitare|curatare|f|W|https://www.glarysoft.com/|Zeci de unelte de curățare și optimizare pentru Windows.
+Wise Disk Cleaner|utilitare|curatare|g|W|https://www.wisecleaner.com/wise-disk-cleaner.html|Curăță fișierele inutile și defragmentează discul.
+Stacer|utilitare|curatare|g|l|https://github.com/oguzhaninan/Stacer|Optimizare și monitorizare a sistemului pe Linux.
+OnyX|utilitare|curatare|g|m|https://www.titanium-software.fr/en/onyx.html|Întreținere, curățare și setări ascunse pentru Mac.
+Bulk Crap Uninstaller|utilitare|dezinstalare|g|W|https://www.bcuninstaller.com/|Dezinstalează multe programe deodată, cu resturi cu tot.
+IObit Uninstaller|utilitare|dezinstalare|f|W|https://www.iobit.com/advanceduninstaller.php|Dezinstalare completă de programe și extensii.
+Geek Uninstaller|utilitare|dezinstalare|f|W|https://geekuninstaller.com/|Dezinstalator portabil care elimină și resturile.
+TreeSize Free|utilitare|disc|g|W|https://www.jam-software.com/treesize_free|Arată ce foldere ocupă cel mai mult spațiu.
+WizTree|utilitare|disc|g|W|https://diskanalyzer.com/|Analiză de disc foarte rapidă pentru Windows.
+DaisyDisk|utilitare|disc|p|m|https://daisydiskapp.com/|Vizualizare frumoasă a spațiului ocupat pe Mac.
+GrandPerspective|utilitare|disc|g|m|https://grandperspectiv.sourceforge.net/|Arată grafic ce ocupă spațiu pe Mac.
+Filelight|utilitare|disc|g|Wl|https://apps.kde.org/filelight/|Grafic circular cu spațiul ocupat pe disc, de la KDE.
+Disk Usage Analyzer|utilitare|disc|g|l|https://apps.gnome.org/Baobab/|Analizorul de spațiu pe disc din GNOME.
+GParted|utilitare|partitii|g|lw|https://gparted.org/|Editor de partiții gratuit, pornit de pe stick.
+MiniTool Partition Wizard|utilitare|partitii|f|W|https://www.partitionwizard.com/|Gestionează partițiile și clonează discuri pe Windows.
+AOMEI Partition Assistant|utilitare|partitii|f|W|https://www.diskpart.com/|Redimensionează și mută partiții fără pierdere de date.
+CrystalDiskMark|utilitare|disc|g|W|https://crystalmark.info/en/software/crystaldiskmark/|Măsoară viteza SSD-ului și a hard diskului.
+Macs Fan Control|utilitare|monitor|f|Wm|https://crystalidea.com/macs-fan-control|Controlează ventilatoarele și vezi temperaturile pe Mac.
+Fan Control|utilitare|monitor|g|W|https://getfancontrol.com/|Control avansat al ventilatoarelor pe Windows.
+Open Hardware Monitor|utilitare|monitor|g|W|https://openhardwaremonitor.org/|Temperaturi, viteze și tensiuni ale componentelor.
+LibreHardwareMonitor|utilitare|monitor|g|W|https://github.com/LibreHardwareMonitor/LibreHardwareMonitor|Monitorizare open-source a temperaturilor și senzorilor.
+GPU-Z|utilitare|monitor|g|W|https://www.techpowerup.com/gpuz/|Detalii și senzori pentru placa video.
+Speccy|utilitare|monitor|f|W|https://www.ccleaner.com/speccy|Rezumat clar al componentelor calculatorului.
+Mission Center|utilitare|monitor|g|l|https://missioncenter.io/|Monitor de sistem modern pentru Linux, ca Task Manager.
+Resources|utilitare|monitor|g|l|https://apps.gnome.org/Resources/|Monitorizează procesorul, memoria și placa video pe Linux.
+iStat Menus|utilitare|monitor|p|m|https://bjango.com/mac/istatmenus/|Monitor de sistem complet în bara de meniu pe Mac.
+Process Hacker|utilitare|monitor|g|W|https://systeminformer.sourceforge.io/|Task Manager avansat pentru Windows, acum System Informer.
+Rainmeter|utilitare|personalizare|g|W|https://www.rainmeter.net/|Widget-uri personalizabile pe desktop: ceas, vreme, sistem.
+Wallpaper Engine|utilitare|personalizare|p|W|https://www.wallpaperengine.io/|Fundaluri animate pe desktop, cu mii de teme.
+Lively Wallpaper|utilitare|personalizare|g|W|https://www.rocksdanister.com/lively/|Fundaluri animate gratuite pentru Windows.
+TranslucentTB|utilitare|personalizare|g|W|https://github.com/TranslucentTB/TranslucentTB|Bara de activități transparentă în Windows.
+Start11|utilitare|personalizare|p|W|https://www.stardock.com/products/start11/|Meniul Start clasic în Windows 11.
+Open-Shell|utilitare|personalizare|g|W|https://open-shell.github.io/Open-Shell-Menu/|Meniu Start clasic gratuit pentru Windows.
+ExplorerPatcher|utilitare|personalizare|g|W|https://github.com/valinet/ExplorerPatcher|Readuce bara de activități și meniul din Windows 10 în Windows 11.
+Bartender|utilitare|personalizare|p|m|https://www.macbartender.com/|Organizează iconițele din bara de meniu pe Mac.
+Ice|utilitare|personalizare|g|m|https://icemenubar.app/|Ascunde iconițele din bara de meniu pe Mac, gratuit.
+Hidden Bar|utilitare|personalizare|g|m|https://github.com/dwarvesf/hidden|Ascunde iconițele inutile din bara de meniu pe Mac.
+Magnet|utilitare|ferestre|p|m|https://magnet.crowdcafe.com/|Aranjează ferestrele pe Mac trăgându-le spre margini.
+Moom|utilitare|ferestre|p|m|https://manytricks.com/moom/|Mută și redimensionează ferestrele pe Mac.
+FancyZones|utilitare|ferestre|g|W|https://learn.microsoft.com/windows/powertoys/fancyzones|Zone personalizate pentru aranjarea ferestrelor, din PowerToys.
+DisplayFusion|utilitare|ferestre|f|W|https://www.displayfusion.com/|Gestionează mai multe monitoare și fundaluri.
+BetterDisplay|utilitare|ecran|f|m|https://betterdisplay.pro/|Rezoluții și scalare avansate pentru monitoarele externe pe Mac.
+f.lux|utilitare|ecran|g|Wml|https://justgetflux.com/|Adaptează culoarea ecranului seara, pentru ochi mai odihniți.
+Twinkle Tray|utilitare|ecran|g|W|https://twinkletray.com/|Reglează luminozitatea monitoarelor externe din bara de activități.
+MonitorControl|utilitare|ecran|g|m|https://github.com/MonitorControl/MonitorControl|Luminozitatea și volumul monitoarelor externe pe Mac.
+AutoHotkey|utilitare|automatizare|g|W|https://www.autohotkey.com/|Scurtături și automatizări cu scripturi pentru Windows.
+Keyboard Maestro|utilitare|automatizare|p|m|https://www.keyboardmaestro.com/|Automatizări puternice pentru Mac, fără programare.
+Karabiner-Elements|utilitare|tastatura|g|m|https://karabiner-elements.pqrs.org/|Remapează tastele și creează scurtături pe Mac.
+Hammerspoon|utilitare|automatizare|g|m|https://www.hammerspoon.org/|Automatizare pe Mac prin scripturi Lua.
+BetterTouchTool|utilitare|automatizare|p|m|https://folivora.ai/|Gesturi, scurtături și automatizări pentru Mac.
+Power Automate|utilitare|automatizare|f|W|https://www.microsoft.com/power-platform/products/power-automate|Automatizează sarcinile repetitive pe Windows.
+SharpKeys|utilitare|tastatura|g|W|https://github.com/randyrants/sharpkeys|Remapează tastele pe Windows.
+Logi Options+|utilitare|periferice|g|Wm|https://www.logitech.com/software/logi-options-plus.html|Setări pentru mouse-urile și tastaturile Logitech.
+Razer Synapse|utilitare|periferice|g|W|https://www.razer.com/synapse-4|Setări și iluminare pentru perifericele Razer.
+OpenRGB|utilitare|periferice|g|Wml|https://openrgb.org/|Controlează iluminarea RGB a tuturor componentelor dintr-un loc.
+Mos|utilitare|periferice|g|m|https://mos.caldis.me/|Derulare lină a rotiței de mouse pe Mac.
+LinearMouse|utilitare|periferice|g|m|https://linearmouse.app/|Personalizează mouse-ul și trackpad-ul pe Mac.
+Amphetamine|utilitare|sistem|g|m|https://apps.apple.com/app/amphetamine/id937984704|Ține Mac-ul treaz fără să intre în repaus.
+Caffeine|utilitare|sistem|g|W|https://www.zhornsoftware.co.uk/caffeine/|Împiedică intrarea calculatorului în repaus.
+Ninite|utilitare|instalare|g|Ww|https://ninite.com/|Instalează mai multe programe gratuite deodată, fără reclame.
+Chocolatey|utilitare|instalare|f|W|https://chocolatey.org/|Instalează și actualizează programe din linia de comandă pe Windows.
+UniGetUI|utilitare|instalare|g|W|https://github.com/marticliment/UniGetUI|Interfață grafică pentru winget, Scoop și Chocolatey.
+Patch My PC|utilitare|instalare|g|W|https://patchmypc.com/home-updater|Actualizează automat programele instalate pe Windows.
+Homebrew|utilitare|instalare|g|ml|https://brew.sh/|Instalează programe pe Mac din linia de comandă.
+Bazaar|utilitare|instalare|g|l|https://github.com/kolunmi/bazaar|Magazin de aplicații Flatpak modern pentru Linux.
+Warehouse|utilitare|instalare|g|l|https://github.com/flattool/warehouse|Gestionează aplicațiile Flatpak instalate.
+Bottles|utilitare|wine|g|l|https://usebottles.com/|Rulează programe Windows pe Linux, simplu.
+Wine|utilitare|wine|g|ml|https://www.winehq.org/|Rulează aplicații Windows pe Linux și Mac.
+Whisky|utilitare|wine|g|m|https://getwhisky.app/|Rulează jocuri și programe Windows pe Mac.
+Ventoy2Disk|utilitare|usb-boot|g|W|https://www.ventoy.net/|Unealta de instalare a Ventoy pe stick.
+Raspberry Pi Imager|utilitare|usb-boot|g|Wml|https://www.raspberrypi.com/software/|Scrie sistemul de operare pe cardul pentru Raspberry Pi.
+Fedora Media Writer|utilitare|usb-boot|g|Wml|https://github.com/FedoraQt/MediaWriter|Creează stick-uri bootabile cu Fedora și alte sisteme.
+Media Creation Tool|utilitare|usb-boot|g|W|https://www.microsoft.com/software-download/windows11|Unealta oficială pentru stick de instalare Windows.
+WinToUSB|utilitare|usb-boot|f|W|https://www.easyuefi.com/wintousb/|Rulează Windows de pe un stick USB.
+Hyper-V|utilitare|virtualizare|g|W|https://learn.microsoft.com/virtualization/hyper-v-on-windows/|Mașini virtuale incluse în Windows Pro.
+GNOME Boxes|utilitare|virtualizare|g|l|https://apps.gnome.org/Boxes/|Mașini virtuale simple pentru Linux.
+Virt-Manager|utilitare|virtualizare|g|l|https://virt-manager.org/|Gestionarea mașinilor virtuale KVM pe Linux.
+VMware Fusion|utilitare|virtualizare|g|m|https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion|Mașini virtuale pe Mac, gratuite pentru uz personal.
+Windows Subsystem for Linux|utilitare|virtualizare|g|W|https://learn.microsoft.com/windows/wsl/|Rulează Linux direct în Windows.
+Daemon Tools Lite|utilitare|iso|f|W|https://www.daemon-tools.cc/|Montează imagini ISO ca discuri virtuale.
+WinCDEmu|utilitare|iso|g|W|https://wincdemu.sysprogs.org/|Montează imagini ISO cu un clic, gratuit.
+PowerISO|utilitare|iso|f|Wml|https://www.poweriso.com/|Creează, editează și montează imagini ISO.
+ImgBurn|utilitare|iso|g|W|https://www.imgburn.com/|Arde CD-uri, DVD-uri și Blu-ray din imagini ISO.
+CDBurnerXP|utilitare|iso|g|W|https://cdburnerxp.se/|Arde CD-uri și DVD-uri gratuit.
+Brasero|utilitare|iso|g|l|https://wiki.gnome.org/Apps/Brasero|Arde CD-uri și DVD-uri pe Linux.
+Qalculate!|utilitare|calculator|g|Wml|https://qalculate.github.io/|Calculator avansat cu unități de măsură și conversii.
+SpeedCrunch|utilitare|calculator|g|Wml|https://heldercorreia.bitbucket.io/speedcrunch/|Calculator științific rapid, cu istoric.
+Soulver|utilitare|calculator|p|mi|https://soulver.app/|Calculator în limbaj natural, pentru calcule rapide în text.
+Numi|utilitare|calculator|f|m|https://numi.app/|Calculator textual pentru Mac.
+CopyQ|utilitare|clipboard|g|Wml|https://hluk.github.io/CopyQ/|Istoric avansat de clipboard, cu căutare și editare.
+Paste|utilitare|clipboard|p|mi|https://pasteapp.io/|Istoric de clipboard elegant pentru Mac și iPhone.
+Clipy|utilitare|clipboard|g|m|https://clipy-app.com/|Istoric de clipboard gratuit pentru Mac.
+Unclutter|utilitare|productivitate|p|m|https://unclutterapp.com/|Clipboard, notițe și fișiere într-un panou ascuns pe Mac.
+PDFsam Basic|birou|pdf|g|Wml|https://pdfsam.org/|Împarte, îmbină și rotește fișiere PDF, gratuit.
+QuickLook|utilitare|previzualizare|g|W|https://github.com/QL-Win/QuickLook|Previzualizare instant cu spațiu, ca pe Mac, pentru Windows.
+Seer|utilitare|previzualizare|f|W|https://www.1218.io/|Previzualizare de fișiere cu bara de spațiu în Windows.
+Wox|utilitare|lansator|g|W|https://github.com/Wox-launcher/Wox|Lansator rapid open-source pentru Windows.
+Ulauncher|utilitare|lansator|g|l|https://ulauncher.io/|Lansator rapid de aplicații pentru Linux.
+Albert|utilitare|lansator|g|l|https://albertlauncher.github.io/|Lansator de tastatură pentru Linux, cu extensii.
+Kando|utilitare|lansator|g|Wml|https://kando.menu/|Meniu circular pentru lansarea rapidă a acțiunilor.
+LaunchBar|utilitare|lansator|p|m|https://www.obdev.at/products/launchbar/|Lansator puternic pentru Mac, controlat din tastatură.
+Visual Studio|dezvoltare|ide|f|W|https://visualstudio.microsoft.com/|IDE-ul complet Microsoft pentru C#, C++ și .NET.
+Xcode|dezvoltare|ide|g|m|https://developer.apple.com/xcode/|Mediul oficial pentru crearea aplicațiilor Apple.
+IntelliJ IDEA|dezvoltare|ide|f|Wml|https://www.jetbrains.com/idea/|IDE de top pentru Java și Kotlin.
+PyCharm|dezvoltare|ide|f|Wml|https://www.jetbrains.com/pycharm/|IDE pentru Python, cu variantă gratuită.
+WebStorm|dezvoltare|ide|f|Wml|https://www.jetbrains.com/webstorm/|IDE pentru JavaScript și TypeScript, gratuit pentru uz necomercial.
+PhpStorm|dezvoltare|ide|p|Wml|https://www.jetbrains.com/phpstorm/|IDE pentru PHP, cu suport pentru Laravel și WordPress.
+Rider|dezvoltare|ide|f|Wml|https://www.jetbrains.com/rider/|IDE pentru .NET și Unity.
+CLion|dezvoltare|ide|f|Wml|https://www.jetbrains.com/clion/|IDE pentru C și C++.
+GoLand|dezvoltare|ide|p|Wml|https://www.jetbrains.com/go/|IDE pentru limbajul Go.
+Eclipse IDE|dezvoltare|ide|g|Wml|https://eclipseide.org/|IDE clasic open-source pentru Java și multe alte limbaje.
+Apache NetBeans|dezvoltare|ide|g|Wml|https://netbeans.apache.org/|IDE gratuit pentru Java, PHP și web.
+Code::Blocks|dezvoltare|ide|g|Wml|https://www.codeblocks.org/|IDE gratuit pentru C și C++, folosit în școli.
+Qt Creator|dezvoltare|ide|f|Wml|https://www.qt.io/product/development-tools|IDE pentru aplicații Qt și C++.
+Spyder|dezvoltare|ide|g|Wml|https://www.spyder-ide.org/|IDE științific pentru Python, pentru analiză de date.
+Thonny|dezvoltare|ide|g|Wml|https://thonny.org/|IDE Python pentru începători, folosit la școală.
+Arduino IDE|dezvoltare|electronica|g|Wml|https://www.arduino.cc/en/software|Programează plăcile Arduino, simplu.
+Jupyter|dezvoltare|data-science|g|Wmlw|https://jupyter.org/|Notebook-uri interactive pentru Python și analiză de date.
+Anaconda|dezvoltare|data-science|f|Wml|https://www.anaconda.com/|Distribuție Python pentru știința datelor, cu sute de pachete.
+RStudio|dezvoltare|data-science|g|Wml|https://posit.co/products/open-source/rstudio/|IDE pentru limbajul R și statistică.
+VSCodium|dezvoltare|editor-cod|g|Wml|https://vscodium.com/|VS Code fără telemetrie Microsoft.
+Windsurf|dezvoltare|editor-cod|f|Wml|https://windsurf.com/|Editor de cod cu agent AI integrat.
+Kiro|dezvoltare|editor-cod|f|Wml|https://kiro.dev/|Editor de cod cu AI de la Amazon, bazat pe specificații.
+Neovim|dezvoltare|editor-cod|g|Wml|https://neovim.io/|Editor Vim modernizat, rapid, controlat din tastatură.
+Vim|dezvoltare|editor-text|g|Wml|https://www.vim.org/|Editorul clasic din terminal, pentru programatori.
+GNU Emacs|dezvoltare|editor-text|g|Wml|https://www.gnu.org/software/emacs/|Editor extensibil la infinit, folosit de zeci de ani.
+Kate|dezvoltare|editor-text|g|Wml|https://kate-editor.org/|Editor de text avansat de la KDE, cu sesiuni și pluginuri.
+Geany|dezvoltare|editor-cod|g|Wml|https://www.geany.org/|IDE ușor și rapid pentru multe limbaje.
+BBEdit|dezvoltare|editor-text|f|m|https://www.barebones.com/products/bbedit/|Editor de text profesional pentru Mac.
+CotEditor|dezvoltare|editor-text|g|m|https://coteditor.com/|Editor de text simplu și rapid pentru Mac.
+Nova|dezvoltare|editor-cod|p|m|https://nova.app/|Editor de cod nativ pentru Mac, de la Panic.
+CudaText|dezvoltare|editor-cod|g|Wml|https://cudatext.github.io/|Editor de cod rapid, cu pluginuri.
+Notepad3|dezvoltare|editor-text|g|W|https://www.rizonesoft.com/downloads/notepad3/|Înlocuitor rapid pentru Notepad, cu evidențiere de sintaxă.
+EditPlus|dezvoltare|editor-text|p|W|https://www.editplus.com/|Editor de text și cod pentru Windows.
+Pulsar|dezvoltare|editor-cod|g|Wml|https://pulsar-edit.dev/|Continuatorul editorului Atom, întreținut de comunitate.
+Lapce|dezvoltare|editor-cod|g|Wml|https://lap.dev/lapce/|Editor de cod foarte rapid, scris în Rust.
+Git|dezvoltare|git|g|Wml|https://git-scm.com/|Sistemul de control al versiunilor folosit peste tot.
+GitKraken|dezvoltare|git|f|Wml|https://www.gitkraken.com/|Client Git vizual, ușor de folosit.
+Sourcetree|dezvoltare|git|g|Wm|https://www.sourcetreeapp.com/|Client Git gratuit de la Atlassian.
+Fork|dezvoltare|git|p|Wm|https://git-fork.com/|Client Git rapid și elegant.
+Tower|dezvoltare|git|p|Wm|https://www.git-tower.com/|Client Git profesional pentru Mac și Windows.
+SmartGit|dezvoltare|git|f|Wml|https://www.syntevo.com/smartgit/|Client Git complet, gratuit pentru proiecte open-source.
+Sublime Merge|dezvoltare|git|f|Wml|https://www.sublimemerge.com/|Client Git rapid de la creatorii Sublime Text.
+TortoiseGit|dezvoltare|git|g|W|https://tortoisegit.org/|Git integrat în meniul contextual din Windows.
+Meld|dezvoltare|comparare|g|Wml|https://meldmerge.org/|Compară vizual fișiere și foldere.
+WinMerge|dezvoltare|comparare|g|W|https://winmerge.org/|Compară și unește fișiere și foldere pe Windows.
+Beyond Compare|dezvoltare|comparare|p|Wml|https://www.scootersoftware.com/|Comparare profesională de fișiere și foldere.
+KDiff3|dezvoltare|comparare|g|Wml|https://apps.kde.org/kdiff3/|Comparare și unire a până la trei fișiere.
+Podman Desktop|dezvoltare|containere|g|Wml|https://podman-desktop.io/|Gestionează containere și Kubernetes, alternativă la Docker Desktop.
+OrbStack|dezvoltare|containere|f|m|https://orbstack.dev/|Containere și mașini Linux rapide pe Mac.
+Rancher Desktop|dezvoltare|containere|g|Wml|https://rancherdesktop.io/|Containere și Kubernetes pe calculator, gratuit.
+Lens|dezvoltare|containere|f|Wml|https://k8slens.dev/|Interfață grafică pentru clusterele Kubernetes.
+Insomnia|dezvoltare|api|f|Wml|https://insomnia.rest/|Client pentru testarea API-urilor REST și GraphQL.
+Bruno|dezvoltare|api|g|Wml|https://www.usebruno.com/|Client API open-source care salvează colecțiile local.
+Hoppscotch|dezvoltare|api|g|Wmlw|https://hoppscotch.io/|Testare de API-uri rapidă, direct în browser.
+HTTPie|dezvoltare|api|f|Wmlw|https://httpie.io/|Client HTTP prietenos, în terminal și în aplicație.
+Charles Proxy|dezvoltare|api|p|Wml|https://www.charlesproxy.com/|Interceptează și analizează traficul HTTP și HTTPS.
+Fiddler|dezvoltare|api|f|Wml|https://www.telerik.com/fiddler|Depanare a traficului web pentru dezvoltatori.
+HeidiSQL|dezvoltare|baze-date|g|W|https://www.heidisql.com/|Client gratuit pentru MySQL, MariaDB și PostgreSQL.
+TablePlus|dezvoltare|baze-date|f|Wml|https://tableplus.com/|Client modern pentru baze de date relaționale și NoSQL.
+DataGrip|dezvoltare|baze-date|f|Wml|https://www.jetbrains.com/datagrip/|IDE pentru baze de date de la JetBrains.
+MySQL Workbench|dezvoltare|baze-date|g|Wml|https://www.mysql.com/products/workbench/|Unealta oficială pentru proiectarea și administrarea MySQL.
+pgAdmin|dezvoltare|baze-date|g|Wml|https://www.pgadmin.org/|Administrarea bazelor de date PostgreSQL.
+DB Browser for SQLite|dezvoltare|baze-date|g|Wml|https://sqlitebrowser.org/|Creează și editează baze de date SQLite vizual.
+Beekeeper Studio|dezvoltare|baze-date|f|Wml|https://www.beekeeperstudio.io/|Client SQL modern și ușor de folosit.
+MongoDB Compass|dezvoltare|baze-date|g|Wml|https://www.mongodb.com/products/tools/compass|Interfața grafică oficială pentru MongoDB.
+Redis Insight|dezvoltare|baze-date|g|Wml|https://redis.io/insight/|Vizualizează și gestionează bazele de date Redis.
+Sequel Ace|dezvoltare|baze-date|g|m|https://sequel-ace.com/|Client MySQL și MariaDB gratuit pentru Mac.
+Laragon|dezvoltare|server-local|f|W|https://laragon.org/|Mediu local rapid pentru PHP, Node.js și baze de date.
+MAMP|dezvoltare|server-local|f|Wm|https://www.mamp.info/|Server local Apache, MySQL și PHP pentru Mac și Windows.
+Local|dezvoltare|server-local|g|Wml|https://localwp.com/|Creează site-uri WordPress locale în câteva clicuri.
+Herd|dezvoltare|server-local|f|Wm|https://herd.laravel.com/|Mediu de dezvoltare PHP și Laravel rapid.
+Node.js|dezvoltare|limbaje|g|Wml|https://nodejs.org/|Rulează JavaScript pe server și în linia de comandă.
+Python|dezvoltare|limbaje|g|Wml|https://www.python.org/|Limbajul de programare cel mai popular pentru începători și AI.
+Java JDK|dezvoltare|limbaje|g|Wml|https://adoptium.net/|Kitul de dezvoltare Java, gratuit, de la Adoptium.
+Go|dezvoltare|limbaje|g|Wml|https://go.dev/|Limbaj de programare rapid și simplu, de la Google.
+Rust|dezvoltare|limbaje|g|Wml|https://www.rust-lang.org/|Limbaj de programare rapid și sigur pentru memorie.
+PHP|dezvoltare|limbaje|g|Wml|https://www.php.net/|Limbajul care rulează majoritatea site-urilor, inclusiv WordPress.
+.NET SDK|dezvoltare|limbaje|g|Wml|https://dotnet.microsoft.com/|Platforma Microsoft pentru aplicații C# pe orice sistem.
+Flutter|dezvoltare|mobile|g|Wml|https://flutter.dev/|Creează aplicații mobile și desktop dintr-un singur cod.
+Unity|dezvoltare|game-dev|f|Wml|https://unity.com/|Motor de jocuri folosit pentru jocuri mobile și PC.
+Unreal Engine|dezvoltare|game-dev|f|Wml|https://www.unrealengine.com/|Motor de jocuri cu grafică de top, gratuit până la un prag de venituri.
+Godot Engine|dezvoltare|game-dev|g|Wml|https://godotengine.org/|Motor de jocuri 2D și 3D gratuit și open-source.
+GDevelop|dezvoltare|game-dev|f|Wmlw|https://gdevelop.io/|Creează jocuri fără să scrii cod.
+GameMaker|dezvoltare|game-dev|f|Wm|https://gamemaker.io/|Motor pentru jocuri 2D, gratuit pentru uz necomercial.
+RPG Maker MZ|dezvoltare|game-dev|p|Wm|https://www.rpgmakerweb.com/|Creează jocuri RPG fără programare.
+Ghostty|dezvoltare|terminal|g|ml|https://ghostty.org/|Terminal rapid cu accelerare GPU.
+Alacritty|dezvoltare|terminal|g|Wml|https://alacritty.org/|Terminal foarte rapid, accelerat de placa video.
+WezTerm|dezvoltare|terminal|g|Wml|https://wezfurlong.org/wezterm/|Terminal modern și configurabil, cu multiplexare.
+Kitty|dezvoltare|terminal|g|ml|https://sw.kovidgoyal.net/kitty/|Terminal rapid cu imagini și file.
+Tabby|dezvoltare|terminal|g|Wml|https://tabby.sh/|Terminal modern cu SSH și seriale integrate.
+Hyper|dezvoltare|terminal|g|Wml|https://hyper.is/|Terminal construit cu tehnologii web, cu pluginuri.
+Konsole|dezvoltare|terminal|g|l|https://konsole.kde.org/|Terminalul de la KDE.
+Cmder|dezvoltare|terminal|g|W|https://cmder.app/|Consolă portabilă îmbunătățită pentru Windows.
+Dash|dezvoltare|documentatie|f|m|https://kapeli.com/dash|Documentație offline pentru sute de limbaje, pe Mac.
+Zeal|dezvoltare|documentatie|g|Wl|https://zealdocs.org/|Documentație offline pentru programatori.
+DevToys|dezvoltare|unelte-dev|g|Wml|https://devtoys.app/|Zeci de unelte mici pentru programatori: JSON, Base64, hash.
+Dev Toolbox|dezvoltare|unelte-dev|g|l|https://github.com/aleiepure/devtoolbox|Unelte pentru programatori pe Linux: codări, formatări, generatoare.
+ImHex|dezvoltare|unelte-dev|g|Wml|https://imhex.werwolv.net/|Editor hexazecimal pentru inginerie inversă.
+HxD|dezvoltare|unelte-dev|g|W|https://mh-nexus.de/en/hxd/|Editor hexazecimal rapid pentru Windows.
+x64dbg|dezvoltare|unelte-dev|g|W|https://x64dbg.com/|Depanator open-source pentru programe Windows.
+Scratch|dezvoltare|invatare-programare|g|Wmw|https://scratch.mit.edu/|Programare vizuală cu blocuri pentru copii.
+Processing|dezvoltare|invatare-programare|g|Wml|https://processing.org/|Programare creativă pentru artă și grafică.
+BlueJ|dezvoltare|invatare-programare|g|Wml|https://www.bluej.org/|Mediu Java pentru învățarea programării.
+GitHub Copilot|dezvoltare|ai-cod|f|Wml|https://github.com/features/copilot|Asistent AI care completează și explică codul în editor.
+Claude Desktop|dezvoltare|ai-local|f|Wm|https://claude.ai/download|Aplicația Claude pentru calculator, cu acces la fișiere și unelte.
+ChatGPT Desktop|dezvoltare|ai-local|f|Wm|https://openai.com/chatgpt/desktop/|Aplicația ChatGPT pentru Windows și Mac.
+Jan|dezvoltare|ai-local|g|Wml|https://jan.ai/|Asistent AI local, offline, open-source.
+GPT4All|dezvoltare|ai-local|g|Wml|https://www.nomic.ai/gpt4all|Chat cu modele AI locale, pe calculatorul tău.
+Msty|dezvoltare|ai-local|f|Wml|https://msty.app/|Interfață pentru modele AI locale și online.
+Open WebUI|dezvoltare|ai-local|g|Wmlw|https://openwebui.com/|Interfață web pentru Ollama și alte modele AI.
+Alpaca|dezvoltare|ai-local|g|l|https://jeffser.com/alpaca/|Chat cu modele AI locale pe Linux, prin Ollama.

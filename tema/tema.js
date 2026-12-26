@@ -31,7 +31,7 @@
   D.apps.forEach(function (a) { BYID[a.i] = a; (GRP[a.g] = GRP[a.g] || []).push(a); });
   D.ai.forEach(function (a, k) { a.rk = k; AIBY[a.i] = a; });
   var APPS = D.apps.slice().sort(function (a, b) { return b.pop - a.pop; });
-  var PRET = { g: 'Gratuit', f: 'Freemium', p: 'Plătit' };
+  var PRET = { g: 'Gratuit', f: 'Are variantă gratuită', p: 'Plătit' };
   var OSN = { W: 'Windows', m: 'Mac', l: 'Linux', a: 'Android', i: 'iPhone', w: 'Web' };
   var OSK = { windows: 'W', mac: 'm', linux: 'l' };
   var PENTRU = { s: 'Studenți și elevi', c: 'Creatori de conținut', a: 'Afaceri mici' };
@@ -47,7 +47,7 @@
   function altUrl(i) { return HOME + 'p/alternative.html?id=' + encodeURIComponent(i); }
   function exUrl(o) { var p = new URLSearchParams(); for (var k in o) if (o[k]) p.set(k, o[k]); var s = p.toString(); return HOME + 'p/exploreaza.html' + (s ? '?' + s : ''); }
   function aiListUrl(o) { var p = new URLSearchParams(); for (var k in o || {}) if (o[k]) p.set(k, o[k]); var s = p.toString(); return HOME + 'p/ai.html' + (s ? '?' + s : ''); }
-  function free(a) { return a.p === 'g'; }
+  function free(a) { return a.p !== 'p'; }
 
   /* ---------- pictograme ---------- */
   var SVG = {
@@ -176,7 +176,7 @@
     var pc = a.o.split('').filter(function (x) { return 'Wml'.indexOf(x) > -1; }).map(function (x) { return OSN[x]; });
     var rel = related(a, 8), cm = cmds(a), dom = a.s.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, '');
     var own = a.o.indexOf('m') > -1 ? D.mac.filter(function (o) { return (OWNCAT[o.i] || []).indexOf(a.c) > -1; }).slice(0, 3) : [];
-    setMeta(a.n + ': ce este, descărcare și alternative', a.n + (free(a) ? ' (gratuit)' : '') + ' pentru ' + osn.join(', ') + ': ' + a.d + ' Link oficial de descărcare și alternative.');
+    setMeta(a.n + ': ce este, descărcare și alternative', a.n + (a.p === 'g' ? ' (gratuit)' : '') + ' pentru ' + osn.join(', ') + ': ' + a.d + ' Link oficial de descărcare și alternative.');
     render(
       '<div class="wrap">' + crumbs([['Acasă', HOME], [c.n, exUrl({ cat: a.c })], [a.n]]) +
       '<div class="th"><div style="min-width:0;display:flex;flex-direction:column;gap:18px">' +
@@ -189,7 +189,7 @@
       '</div><aside class="side"><section class="box"><h2>Pe scurt</h2><dl class="facts">' +
       '<div><dt>Preț</dt><dd>' + PRET[a.p] + '</dd></div><div><dt>Categorie</dt><dd><a href="' + exUrl({ cat: a.c }) + '">' + esc(c.n) + '</a></dd></div>' +
       (a.v ? '<div><dt>Versiune (Mac)</dt><dd>' + esc(a.v) + '</dd></div>' : '') +
-      '<div><dt>Licență</dt><dd>' + (a.oss ? 'Open-source' : free(a) ? 'Gratuită' : 'Comercială') + '</dd></div>' +
+      '<div><dt>Licență</dt><dd>' + (a.oss ? 'Open-source' : a.p === 'g' ? 'Gratuită' : a.p === 'f' ? 'Gratuită, cu funcții plătite' : 'Comercială') + '</dd></div>' +
       '<div><dt>Site oficial</dt><dd><a href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + esc(dom) + '</a></dd></div></dl>' +
       '<div class="osl" style="margin-top:14px">' + a.o.split('').map(function (x) { return '<span>' + SVG[x] + OSN[x] + '</span>'; }).join('') + '</div></section>' +
       adHtml('lateral') +
@@ -197,8 +197,8 @@
       '</aside></div></div>' +
       sec('Alternative la ' + esc(a.n), 'Programe asemănătoare' + (rel.some(free) ? ', cele gratuite primele' : ''), ['Toate alternativele', altUrl(a.i)], grid(rel, appCard))
     );
-    ld({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.n, description: a.d, applicationCategory: c.n, operatingSystem: osn.join(', '), url: location.href, sameAs: a.s, offers: { '@type': 'Offer', price: free(a) ? '0' : undefined, priceCurrency: 'EUR' } });
-    if (!free(a)) delete document.head.lastChild;
+    ld({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.n, description: a.d, applicationCategory: c.n, operatingSystem: osn.join(', '), url: location.href, sameAs: a.s, offers: { '@type': 'Offer', price: a.p === 'g' ? '0' : undefined, priceCurrency: 'EUR' } });
+    if (a.p !== 'g') delete document.head.lastChild;
   }
 
   /* ---------- alternative ---------- */
@@ -279,7 +279,7 @@
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac și Linux, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate categoriile']].concat(D.cats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
       '<div class="segs">' + segRow('Sistem', [['', 'Toate'], ['windows', SVG.W + 'Windows'], ['mac', SVG.m + 'Mac'], ['linux', SVG.l + 'Linux']], st.os, 'os') +
-      segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div></div>' +
+      segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite / freemium'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div></div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div><div class="more" id="ex-m"><button class="btn" type="button">Arată mai multe</button></div></div>');
     APP.addEventListener('click', function (e) {
       var b = e.target.closest('.fbar [data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
@@ -343,7 +343,8 @@
       for (var k = 0; k < w.length; k++) {
         var t = w[k];
         if (x.h.indexOf(' ' + t) < 0) { if (!(SYN[t] || []).some(function (y) { return x.h.indexOf(' ' + y) > -1; })) return null; s += 1; continue; }
-        s += x.n.indexOf(t) === 0 ? 10 : x.n.indexOf(t) > -1 ? 6 : 1;
+        var nn = ' ' + x.n.replace(/[^a-z0-9+.]+/g, ' ') + ' ';
+        s += nn.indexOf(' ' + t + ' ') > -1 ? 12 : x.n.indexOf(t) === 0 ? 10 : nn.indexOf(' ' + t) > -1 ? 8 : x.n.indexOf(t) > -1 ? 6 : 1;
       }
       return { x: x, s: s + (x.t === 'a' ? x.o.pop / 10 : 0.5) };
     }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 12).map(function (r) { return r.x; });

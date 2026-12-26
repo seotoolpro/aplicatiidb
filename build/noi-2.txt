@@ -1,0 +1,209 @@
+Apple Pages|birou|office|g|mi|https://www.apple.com/pages/|Procesorul de text gratuit de la Apple, cu șabloane elegante.
+Apple Numbers|birou|office|g|mi|https://www.apple.com/numbers/|Tabele de calcul vizuale și ușor de folosit, gratuite pe Mac.
+Apple Keynote|birou|prezentari|g|mi|https://www.apple.com/keynote/|Prezentări spectaculoase cu animații, gratuite pe Mac și iPhone.
+Collabora Office|birou|office|g|Wmlai|https://www.collaboraoffice.com/|Suită office bazată pe LibreOffice, optimizată pentru firme.
+SoftMaker FreeOffice|birou|office|g|Wml|https://www.freeoffice.com/|Suită office gratuită, foarte compatibilă cu fișierele Word, Excel și PowerPoint.
+Calligra|birou|office|g|Wl|https://calligra.org/|Suită office de la KDE: text, tabele, prezentări și diagrame.
+AbiWord|birou|office|g|Wl|https://gitlab.gnome.org/World/AbiWord|Procesor de text ușor și rapid, potrivit pentru calculatoare vechi.
+Gnumeric|birou|office|g|Wl|http://www.gnumeric.org/|Program de calcul tabelar rapid și precis.
+Zoho Workplace|birou|office|f|Wmaiw|https://www.zoho.com/workplace/|Documente, tabele, e-mail și chat pentru firme, online.
+Microsoft Word|birou|office|p|Wmaiw|https://www.microsoft.com/microsoft-365/word|Procesorul de text standard pentru documente, CV-uri și lucrări.
+Microsoft Excel|birou|office|p|Wmaiw|https://www.microsoft.com/microsoft-365/excel|Tabele de calcul, formule, grafice și analiză de date.
+Microsoft PowerPoint|birou|prezentari|p|Wmaiw|https://www.microsoft.com/microsoft-365/powerpoint|Programul standard pentru prezentări, cu Designer și AI.
+Google Sheets|birou|office|g|aiw|https://sheets.google.com/|Tabele online gratuite, cu editare simultană.
+Google Slides|birou|prezentari|g|aiw|https://slides.google.com/|Prezentări online gratuite, ușor de partajat.
+Prezi|birou|prezentari|f|Wmaiw|https://prezi.com/|Prezentări dinamice cu zoom, diferite de diapozitivele clasice.
+Pitch|birou|prezentari|f|Wmaiw|https://pitch.com/|Prezentări moderne create în echipă, cu șabloane frumoase.
+Typora|birou|markdown|p|Wml|https://typora.io/|Editor Markdown elegant, în care vezi textul formatat pe loc.
+MarkText|birou|markdown|g|Wml|https://www.marktext.cc/|Editor Markdown gratuit, simplu și elegant.
+Zettlr|birou|markdown|g|Wml|https://www.zettlr.com/|Editor Markdown pentru lucrări academice și cercetare.
+iA Writer|birou|scriere|p|Wmai|https://ia.net/writer|Editor de text minimalist, fără distrageri, pentru scriitori.
+Ulysses|birou|scriere|p|mi|https://ulysses.app/|Aplicație de scris pentru Mac, cu bibliotecă și publicare directă.
+Scrivener|birou|scriere|p|Wmi|https://www.literatureandlatte.com/scrivener/|Program pentru scris cărți, romane și lucrări lungi.
+FocusWriter|birou|scriere|g|Wml|https://gottcode.org/focuswriter/|Editor de text pe tot ecranul, fără nicio distragere.
+Manuskript|birou|scriere|g|Wml|https://www.theologeek.ch/manuskript/|Program open-source pentru planificarea și scrierea romanelor.
+Bear|birou|notite|f|mi|https://bear.app/|Notițe elegante în Markdown pentru Mac și iPhone.
+Apple Notes|birou|notite|g|mi|https://www.icloud.com/notes|Notițele Apple, sincronizate prin iCloud pe toate dispozitivele.
+Google Keep|birou|notite|g|aiw|https://keep.google.com/|Notițe rapide, liste și mementouri, sincronizate cu contul Google.
+Simplenote|birou|notite|g|Wmlaiw|https://simplenote.com/|Notițe simple și rapide, sincronizate gratuit.
+Standard Notes|birou|notite|f|Wmlaiw|https://standardnotes.com/|Notițe criptate end-to-end, pentru confidențialitate.
+Notesnook|birou|notite|f|Wmlaiw|https://notesnook.com/|Notițe criptate open-source, alternativă la Evernote.
+Trilium Notes|birou|notite|g|Wml|https://triliumnotes.org/|Bază de cunoștințe ierarhică, pentru notițe organizate în arbore.
+AppFlowy|birou|notite|g|Wmlai|https://appflowy.io/|Alternativă open-source la Notion, cu date păstrate local.
+Anytype|birou|notite|g|Wmlai|https://anytype.io/|Spațiu de lucru privat pentru notițe, sarcini și baze de date.
+Capacities|birou|notite|f|Wmaiw|https://capacities.io/|Notițe organizate pe obiecte: oameni, cărți, idei.
+Craft|birou|notite|f|Wmaiw|https://www.craft.do/|Documente și notițe frumoase, ușor de partajat.
+Microsoft Loop|birou|notite|f|aiw|https://loop.microsoft.com/|Spațiu colaborativ de la Microsoft, asemănător cu Notion.
+CherryTree|birou|notite|g|Wl|https://www.giuspen.net/cherrytree/|Notițe ierarhice cu text formatat și cod.
+QOwnNotes|birou|notite|g|Wml|https://www.qownnotes.org/|Notițe Markdown ca fișiere, cu sincronizare Nextcloud.
+Zotero|birou|cercetare|g|Wmli|https://www.zotero.org/|Organizează bibliografia și citările pentru lucrări academice.
+Mendeley|birou|cercetare|g|Wml|https://www.mendeley.com/|Manager de referințe și articole științifice.
+Microsoft To Do|birou|sarcini|g|Waiw|https://to-do.office.com/|Liste de sarcini gratuite, sincronizate cu Outlook.
+Things 3|birou|sarcini|p|mi|https://culturedcode.com/things/|Gestionar de sarcini elegant pentru Mac și iPhone.
+OmniFocus|birou|sarcini|p|miw|https://www.omnigroup.com/omnifocus|Gestionar de sarcini puternic, după metoda GTD.
+Any.do|birou|sarcini|f|Wmaiw|https://www.any.do/|Sarcini, liste și calendar într-o aplicație simplă.
+Planify|birou|sarcini|g|l|https://github.com/alainm23/planify|Gestionar de sarcini modern pentru Linux, cu sincronizare Todoist.
+Super Productivity|birou|sarcini|g|Wmla|https://super-productivity.com/|Sarcini, cronometru și jurnal de timp, open-source.
+Asana|birou|proiecte|f|Wmaiw|https://asana.com/|Gestionare de proiecte și sarcini pentru echipe.
+ClickUp|birou|proiecte|f|Wmlaiw|https://clickup.com/|Platformă totul-în-unul: sarcini, documente, obiective și chat.
+monday.com|birou|proiecte|f|Wmaiw|https://monday.com/|Organizare vizuală a proiectelor și fluxurilor de lucru.
+Jira|birou|proiecte|f|Wmaiw|https://www.atlassian.com/software/jira|Gestionarea proiectelor software, folosită de echipele de programatori.
+Basecamp|birou|proiecte|p|Wmaiw|https://basecamp.com/|Proiecte, discuții și fișiere de echipă într-un singur loc.
+Airtable|birou|proiecte|f|Wmaiw|https://www.airtable.com/|Baze de date simple ca un tabel, pentru orice proiect.
+Miro|birou|whiteboard|f|Wmaiw|https://miro.com/|Tablă albă online pentru brainstorming și planificare în echipă.
+Microsoft Whiteboard|birou|whiteboard|g|Waiw|https://www.microsoft.com/microsoft-365/microsoft-whiteboard|Tablă digitală gratuită pentru idei și lucru în echipă.
+Excalidraw|birou|whiteboard|g|w|https://excalidraw.com/|Desene rapide de mână și diagrame, direct în browser.
+Xournal++|birou|notite-scrise|g|Wml|https://xournalpp.github.io/|Notițe de mână și adnotări pe PDF, pentru tabletă grafică.
+Rnote|birou|notite-scrise|g|Wml|https://rnote.flxzt.net/|Schițe și notițe de mână, cu pagini infinite.
+GoodNotes|birou|notite-scrise|f|Wmai|https://www.goodnotes.com/|Notițe scrise de mână pe tabletă, cu căutare în scris.
+Foxit PDF Reader|birou|pdf|g|Wml|https://www.foxit.com/pdf-reader/|Cititor PDF rapid, cu comentarii și semnare.
+PDF-XChange Editor|birou|pdf|f|W|https://www.tracker-software.com/product/pdf-xchange-editor|Editor PDF pentru Windows, cu OCR și adnotări.
+PDF24 Creator|birou|pdf|g|W|https://tools.pdf24.org/|Unelte PDF gratuite: îmbinare, comprimare, conversie și OCR.
+Stirling PDF|birou|pdf|g|Wmlw|https://www.stirlingpdf.com/|Peste 50 de unelte PDF găzduite de tine, open-source.
+PDF Arranger|birou|pdf|g|Wl|https://github.com/pdfarranger/pdfarranger|Îmbină, împarte, rotește și rearanjează pagini PDF.
+Skim|birou|pdf|g|m|https://skim-app.sourceforge.io/|Cititor PDF pentru Mac, cu notițe și evidențiere.
+PDF Expert|birou|pdf|f|mi|https://pdfexpert.com/|Editor PDF rapid pentru Mac, cu completare și semnare.
+Adobe Acrobat|birou|pdf|p|Wmaiw|https://www.adobe.com/acrobat.html|Editorul PDF profesional: creare, editare, semnare și conversie.
+Nitro PDF Pro|birou|pdf|p|Wm|https://www.gonitro.com/|Editor PDF pentru firme, alternativă la Acrobat.
+Smallpdf|birou|pdf|f|Wmaiw|https://smallpdf.com/|Unelte PDF online: comprimare, conversie, îmbinare și semnare.
+iLovePDF|birou|pdf|f|Wmaiw|https://www.ilovepdf.com/|Unelte PDF online și desktop, simple și rapide.
+Master PDF Editor|birou|pdf|f|Wml|https://code-industry.net/masterpdfeditor/|Editor PDF complet pentru Windows, Mac și Linux.
+Zathura|birou|pdf|g|l|https://pwmt.org/projects/zathura/|Cititor de documente minimalist, controlat din tastatură.
+Sioyek|birou|pdf|g|Wml|https://sioyek.info/|Cititor PDF pentru articole științifice și manuale tehnice.
+Foliate|birou|ebook|g|l|https://johnfactotum.github.io/foliate/|Cititor de cărți electronice frumos pentru Linux.
+Readest|birou|ebook|g|Wmlai|https://readest.com/|Cititor de ebook-uri modern, cu sincronizare și notițe.
+Kindle|birou|ebook|g|Wmaiw|https://www.amazon.com/kindle-dbs/fd/kcp|Citește cărțile Kindle pe calculator și telefon.
+Koodo Reader|birou|ebook|g|Wml|https://koodoreader.com/|Cititor de cărți open-source pentru EPUB, PDF și MOBI.
+Sigil|birou|ebook|g|Wml|https://sigil-ebook.com/|Editor de cărți EPUB pentru autori și editori.
+Thorium Reader|birou|ebook|g|Wml|https://thorium.edrlab.org/|Cititor EPUB și audiobook accesibil, open-source.
+Freeplane|birou|mindmap|g|Wml|https://docs.freeplane.org/|Hărți mentale gratuite, pentru organizarea ideilor.
+MindNode|birou|mindmap|f|mi|https://www.mindnode.com/|Hărți mentale elegante pentru Mac și iPhone.
+SimpleMind|birou|mindmap|f|Wmai|https://simplemind.eu/|Hărți mentale simple pe toate dispozitivele.
+Microsoft Visio|birou|diagrame|p|Ww|https://www.microsoft.com/microsoft-365/visio|Diagrame profesionale, scheme și planuri.
+Lucidchart|birou|diagrame|f|w|https://www.lucidchart.com/|Diagrame și organigrame online, colaborative.
+yEd|birou|diagrame|g|Wml|https://www.yworks.com/products/yed|Editor de diagrame gratuit, cu aranjare automată.
+Dia|birou|diagrame|g|Wl|http://dia-installer.de/|Program clasic pentru diagrame și scheme tehnice.
+GnuCash|birou|finante|g|Wml|https://www.gnucash.org/|Contabilitate personală și pentru firme mici, gratuită.
+HomeBank|birou|finante|g|Wml|https://www.gethomebank.org/|Bugetul familiei ușor de ținut, cu grafice.
+Money Manager Ex|birou|finante|g|Wmla|https://moneymanagerex.org/|Gestionar de finanțe personale simplu și gratuit.
+Actual Budget|birou|finante|g|Wmlw|https://actualbudget.org/|Buget personal open-source, cu metoda plicurilor.
+YNAB|birou|finante|p|aiw|https://www.ynab.com/|Buget personal după metoda „fiecare leu are un rost”.
+KMyMoney|birou|finante|g|Wml|https://kmymoney.org/|Finanțe personale de la KDE, cu conturi și rapoarte.
+Wave|birou|facturare|f|w|https://www.waveapps.com/|Facturare și contabilitate gratuită pentru firme mici.
+SmartBill|birou|facturare|p|aiw|https://www.smartbill.ro/|Facturare și gestiune online, foarte folosită de firmele din România.
+Oblio|birou|facturare|f|w|https://www.oblio.eu/|Facturare online românească, cu plan gratuit și e-Factura.
+FGO|birou|facturare|f|w|https://www.fgo.ro/|Program românesc de facturare online, cu e-Factura și gestiune.
+Saga|birou|facturare|p|W|https://www.sagasoft.ro/|Program de contabilitate folosit de contabilii din România.
+Toggl Track|birou|timp|f|Wmlaiw|https://toggl.com/track/|Cronometrează timpul lucrat pe proiecte, cu rapoarte.
+Clockify|birou|timp|f|Wmlaiw|https://clockify.me/|Pontaj și cronometrare gratuită pentru echipe.
+RescueTime|birou|timp|f|Wmlai|https://www.rescuetime.com/|Află automat pe ce îți petreci timpul la calculator.
+Fantastical|birou|calendar|f|mi|https://flexibits.com/fantastical|Calendar inteligent pentru Mac și iPhone, cu limbaj natural.
+Google Calendar|birou|calendar|g|aiw|https://calendar.google.com/|Calendarul Google, gratuit, cu mementouri și invitații.
+Notion Calendar|birou|calendar|g|Wmi|https://www.notion.com/product/calendar|Calendar modern legat de Notion și Google Calendar.
+Thunderbird Lightning|birou|calendar|g|Wml|https://www.thunderbird.net/|Calendarul integrat în Thunderbird, cu sincronizare.
+Morgen|birou|calendar|f|Wmlai|https://www.morgen.so/|Calendar și planificator zilnic care combină toate calendarele.
+Grammarly|birou|scriere|f|Wmaiw|https://www.grammarly.com/|Corectează gramatica și stilul textelor în engleză.
+LanguageTool|birou|scriere|f|Wmaiw|https://languagetool.org/|Corector gramatical pentru peste 30 de limbi, inclusiv română.
+DeepL|birou|traducere|f|Wmaiw|https://www.deepl.com/app|Traducător foarte natural, cu traducere de documente întregi.
+Crow Translate|birou|traducere|g|Wl|https://crow-translate.github.io/|Traducere rapidă a textului selectat, cu mai multe servicii.
+Dialect|birou|traducere|g|l|https://github.com/dialect-app/dialect|Traducător simplu pentru Linux, cu Google și LibreTranslate.
+Espanso|birou|automatizare|g|Wml|https://espanso.org/|Extinde abrevieri în texte întregi oriunde scrii.
+TextExpander|birou|automatizare|p|Wmi|https://textexpander.com/|Fragmente de text gata scrise, inserate cu o abreviere.
+NAPS2|birou|scanare|g|Wml|https://www.naps2.com/|Scanează documente în PDF, cu OCR, simplu și gratuit.
+VueScan|birou|scanare|p|Wml|https://www.hamrick.com/|Face să meargă peste 7.000 de scanere vechi pe sisteme noi.
+Adobe Scan|birou|scanare|g|ai|https://www.adobe.com/acrobat/mobile/scanner-app.html|Scanează documente cu telefonul și le transformă în PDF.
+Microsoft Lens|birou|scanare|g|ai|https://www.microsoft.com/microsoft-365/microsoft-lens|Scanează documente, table și cărți de vizită cu telefonul.
+NormCap|birou|scanare|g|Wml|https://dynobo.github.io/normcap/|Copiază textul din orice imagine de pe ecran, cu OCR.
+Docusign|birou|semnare|f|aiw|https://www.docusign.com/|Semnează documente electronic, valabil legal.
+Dropbox Sign|birou|semnare|f|w|https://sign.dropbox.com/|Semnături electronice simple pentru contracte și formulare.
+Adobe InDesign|birou|paginare|p|Wm|https://www.adobe.com/products/indesign.html|Paginare profesională pentru reviste, cărți și broșuri.
+Scribus|birou|paginare|g|Wml|https://www.scribus.net/|Program gratuit de paginare (DTP), alternativă la InDesign.
+LyX|birou|latex|g|Wml|https://www.lyx.org/|Editor de documente bazat pe LaTeX, fără să scrii cod.
+TeXstudio|birou|latex|g|Wml|https://www.texstudio.org/|Editor LaTeX complet pentru lucrări științifice.
+Overleaf|birou|latex|f|w|https://www.overleaf.com/|Editor LaTeX online, colaborativ, pentru articole și teze.
+Photoshop Express|foto|editor-foto|f|Wai|https://www.adobe.com/products/photoshop-express.html|Editare foto rapidă și gratuită, cu filtre și retușuri.
+Pixlr|foto|editor-foto|f|aiw|https://pixlr.com/|Editor foto online gratuit, cu straturi și unelte AI.
+Fotor|foto|editor-foto|f|Wmaiw|https://www.fotor.com/|Editare foto și design simplu, cu efecte și colaje.
+Luminar Neo|foto|editor-foto|p|Wm|https://skylum.com/luminar|Editare foto cu AI: cer, piele, lumină și obiecte.
+Pixelmator Pro|foto|editor-foto|p|m|https://www.pixelmator.com/pro/|Editor foto profesional pentru Mac, rapid și intuitiv.
+Acorn|foto|editor-foto|p|m|https://flyingmeat.com/acorn/|Editor de imagini pentru Mac, ieftin și puternic.
+Pinta|foto|editor-foto|g|Wml|https://www.pinta-project.com/|Editor de imagini simplu, asemănător cu Paint.NET.
+PhotoDemon|foto|editor-foto|g|W|https://photodemon.org/|Editor foto portabil, rapid și gratuit pentru Windows.
+Photoflare|foto|editor-foto|g|Wl|https://photoflare.io/|Editor de imagini ușor, cu filtre și unelte de bază.
+LazPaint|foto|editor-foto|g|Wml|https://lazpaint.github.io/|Editor de imagini cu straturi, ușor și gratuit.
+Corel PaintShop Pro|foto|editor-foto|p|W|https://www.paintshoppro.com/|Editor foto pentru Windows, alternativă cu plată unică la Photoshop.
+Microsoft Paint|foto|desen|g|W|https://apps.microsoft.com/detail/9pcfs5b6t72h|Programul clasic de desen din Windows, acum cu straturi și AI.
+KolourPaint|foto|desen|g|Wl|https://apps.kde.org/kolourpaint/|Program simplu de desen, asemănător cu Paint.
+MyPaint|foto|desen|g|Wml|https://mypaint.app/|Pictură digitală cu pânză infinită, pentru tabletă grafică.
+Clip Studio Paint|foto|desen|p|Wmai|https://www.clipstudio.net/|Program profesional pentru benzi desenate, manga și ilustrații.
+Procreate|foto|desen|p|i|https://procreate.com/|Cea mai populară aplicație de desen pe iPad.
+Autodesk Sketchbook|foto|desen|g|Wmai|https://www.sketchbook.com/|Schițe și desen digital gratuit, cu pensule realiste.
+Rebelle|foto|desen|p|Wm|https://www.escapemotions.com/products/rebelle/|Pictură digitală cu acuarelă și ulei realiste.
+Pencil2D|foto|animatie|g|Wml|https://www.pencil2d.org/|Animație 2D desenată de mână, simplă și gratuită.
+OpenToonz|foto|animatie|g|Wml|https://opentoonz.github.io/|Program de animație 2D folosit în studiouri profesionale.
+Synfig Studio|foto|animatie|g|Wml|https://www.synfig.org/|Animație 2D vectorială, gratuită și open-source.
+Aseprite|foto|pixel-art|p|Wml|https://www.aseprite.org/|Editor de pixel art și animație pentru jocuri.
+Pixelorama|foto|pixel-art|g|Wml|https://orama-interactive.itch.io/pixelorama|Editor de pixel art gratuit, cu animație.
+LibreSprite|foto|pixel-art|g|Wml|https://libresprite.github.io/|Editor de sprite-uri și pixel art, open-source.
+CorelDRAW|foto|vectorial|p|Wm|https://www.coreldraw.com/|Grafică vectorială pentru logo-uri, tipar și semnalistică.
+Affinity Designer|foto|vectorial|p|Wmi|https://affinity.serif.com/designer/|Design vectorial profesional, cu plată unică.
+Vectornator|foto|vectorial|g|mi|https://www.linearity.io/|Design vectorial pentru Mac și iPad, acum Linearity Curve.
+Boxy SVG|foto|vectorial|f|Wmlw|https://boxy-svg.com/|Editor SVG simplu, pentru iconițe și grafică web.
+Gravit Designer|foto|vectorial|p|Wmlw|https://www.designer.io/|Design vectorial online și desktop.
+Penpot|foto|ui-design|g|Wmlw|https://penpot.app/|Design de interfețe open-source, alternativă la Figma.
+Sketch|foto|ui-design|p|m|https://www.sketch.com/|Design de interfețe pentru Mac, folosit de designeri UI.
+Lunacy|foto|ui-design|g|Wml|https://icons8.com/lunacy|Design de interfețe gratuit, cu resurse incluse.
+Framer|foto|ui-design|f|w|https://www.framer.com/|Design și publicare de site-uri, fără cod.
+Adobe XD|foto|ui-design|p|Wm|https://helpx.adobe.com/xd/|Design de interfețe și prototipuri de la Adobe.
+Adobe Express|foto|design-online|f|aiw|https://www.adobe.com/express/|Design rapid de postări, afișe și video, cu șabloane.
+VistaCreate|foto|design-online|f|aiw|https://create.vista.com/|Design grafic online cu mii de șabloane animate.
+Visme|foto|design-online|f|w|https://www.visme.co/|Infografice, prezentări și grafice online.
+Adobe Bridge|foto|organizare-foto|g|Wm|https://www.adobe.com/products/bridge.html|Organizează și previzualizează fișierele foto și creative.
+digiKam|foto|organizare-foto|g|Wml|https://www.digikam.org/|Organizare profesională a fotografiilor, cu recunoaștere facială.
+Google Photos|foto|organizare-foto|f|aiw|https://photos.google.com/|Backup automat al pozelor și căutare inteligentă.
+Apple Photos|foto|organizare-foto|g|mi|https://www.apple.com/macos/photos/|Pozele tale organizate și sincronizate prin iCloud.
+Immich|foto|organizare-foto|g|Wmlaiw|https://immich.app/|Alternativă găzduită de tine la Google Photos, open-source.
+Shotwell|foto|organizare-foto|g|l|https://wiki.gnome.org/Apps/Shotwell|Organizator de poze simplu pentru Linux.
+Mylio Photos|foto|organizare-foto|f|Wmai|https://mylio.com/|Toate pozele de pe toate dispozitivele, fără cloud obligatoriu.
+FastStone Image Viewer|foto|viewer-foto|g|W|https://www.faststone.org/|Vizualizator și editor rapid de imagini pentru Windows.
+ImageGlass|foto|viewer-foto|g|W|https://imageglass.org/|Vizualizator de imagini modern și ușor pentru Windows.
+nomacs|foto|viewer-foto|g|Wml|https://nomacs.org/|Vizualizator de imagini rapid, cu sincronizare între ferestre.
+qView|foto|viewer-foto|g|Wml|https://interversehq.com/qview/|Vizualizator de imagini minimalist și foarte rapid.
+Gwenview|foto|viewer-foto|g|Wl|https://apps.kde.org/gwenview/|Vizualizator de imagini de la KDE, cu editări de bază.
+XnConvert|foto|convertor-imagini|g|Wml|https://www.xnview.com/en/xnconvert/|Convertește și redimensionează imagini în lot.
+Converseen|foto|convertor-imagini|g|Wl|https://converseen.fasterland.net/|Convertor de imagini în lot, simplu și gratuit.
+ImageMagick|foto|convertor-imagini|g|Wml|https://imagemagick.org/|Unealtă puternică pentru conversia și procesarea imaginilor.
+Squoosh|foto|convertor-imagini|g|w|https://squoosh.app/|Comprimă imaginile direct în browser, de la Google.
+Caesium|foto|convertor-imagini|g|Wml|https://saerasoft.com/caesium|Comprimă pozele până la 90% fără pierderi vizibile.
+ImageOptim|foto|convertor-imagini|g|m|https://imageoptim.com/|Micșorează imaginile pe Mac fără pierdere de calitate.
+RawTherapee|foto|raw|g|Wml|https://rawtherapee.com/|Procesare de fotografii RAW gratuită și avansată.
+Capture One|foto|raw|p|Wm|https://www.captureone.com/|Editare RAW profesională, preferată de fotografii de studio.
+DxO PhotoLab|foto|raw|p|Wm|https://www.dxo.com/dxo-photolab/|Editare RAW cu eliminare excelentă a zgomotului.
+ON1 Photo RAW|foto|raw|p|Wm|https://www.on1.com/|Editare și organizare RAW cu AI, alternativă la Lightroom.
+ART|foto|raw|g|Wml|https://art.pixls.us/|Editor RAW simplificat, derivat din RawTherapee.
+Hugin|foto|panorama|g|Wml|https://hugin.sourceforge.io/|Creează panorame din mai multe fotografii.
+Topaz Photo AI|foto|ai-foto|p|Wm|https://www.topazlabs.com/topaz-photo-ai|Mărire, claritate și eliminare de zgomot cu AI.
+GIMP Resynthesizer|foto|ai-foto|g|Wl|https://github.com/bootchk/resynthesizer|Plugin GIMP care șterge obiecte din poze și umple automat fundalul.
+Fooocus|foto|ai-foto|g|Wml|https://github.com/lllyasviel/Fooocus|Generează imagini cu AI local, pe calculatorul tău.
+ComfyUI|foto|ai-foto|g|Wml|https://www.comfy.org/|Generare de imagini AI locale prin noduri, pentru utilizatori avansați.
+Autodesk Maya|foto|3d|p|Wml|https://www.autodesk.com/products/maya/|Animație și modelare 3D profesională pentru film și jocuri.
+Cinema 4D|foto|3d|p|Wm|https://www.maxon.net/cinema-4d|Modelare și animație 3D pentru motion design.
+ZBrush|foto|3d|p|Wm|https://www.maxon.net/zbrush|Sculptură digitală 3D pentru personaje și detalii fine.
+Wings 3D|foto|3d|g|Wml|https://www.wings3d.com/|Modelare 3D simplă prin subdiviziune, gratuită.
+Blockbench|foto|3d|g|Wmlw|https://www.blockbench.net/|Modele 3D low-poly, folosit pentru Minecraft și jocuri.
+MagicaVoxel|foto|3d|g|Wm|https://ephtracy.github.io/|Editor de artă voxel 3D, gratuit.
+Sweet Home 3D|foto|cad|g|Wml|https://www.sweethome3d.com/|Proiectează locuința în 2D și vezi-o în 3D.
+AutoCAD|foto|cad|p|Wm|https://www.autodesk.com/products/autocad/|Programul CAD standard pentru desene tehnice și arhitectură.
+Fusion 360|foto|cad|f|Wm|https://www.autodesk.com/products/fusion-360/|CAD 3D pentru produse și printare 3D, gratuit pentru hobby.
+LibreCAD|foto|cad|g|Wml|https://librecad.org/|Desen tehnic CAD 2D, gratuit și open-source.
+OpenSCAD|foto|cad|g|Wml|https://openscad.org/|Modelare 3D prin cod, pentru piese tehnice.
+Tinkercad|foto|cad|g|w|https://www.tinkercad.com/|Modelare 3D simplă în browser, ideală pentru începători.
+Onshape|foto|cad|f|aiw|https://www.onshape.com/|CAD 3D profesional în cloud, gratuit pentru proiecte publice.
+UltiMaker Cura|foto|printare-3d|g|Wml|https://ultimaker.com/software/ultimaker-cura/|Pregătește modelele pentru printarea 3D, cel mai folosit slicer.
+PrusaSlicer|foto|printare-3d|g|Wml|https://www.prusa3d.com/page/prusaslicer_424/|Slicer gratuit pentru imprimante 3D, de la Prusa.
+Bambu Studio|foto|printare-3d|g|Wml|https://bambulab.com/download/studio|Slicer pentru imprimantele Bambu Lab și altele.
+OrcaSlicer|foto|printare-3d|g|Wml|https://orcaslicer.com/|Slicer open-source cu calibrări avansate.
+Coolors|foto|culori|f|w|https://coolors.co/|Generator rapid de palete de culori.
+Color Picker|foto|culori|g|Wml|https://github.com/Toinane/colorpicker|Selectează orice culoare de pe ecran și copiază codul.
+FontForge|foto|fonturi|g|Wml|https://fontforge.org/|Creează și editează fonturi, gratuit.
+NexusFont|foto|fonturi|g|W|https://www.xiles.app/|Organizează și previzualizează fonturile din Windows.

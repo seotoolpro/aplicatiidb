@@ -1,0 +1,169 @@
+# Nume|cat|grup|pret|os|site|descriere   (os: W=Windows m=Mac l=Linux a=Android i=iPhone w=Web)
+Chromium|internet|browser|g|Wml|https://www.chromium.org/|Varianta open-source a lui Chrome, fără serviciile Google integrate.
+Ungoogled Chromium|internet|browser|g|Wml|https://github.com/ungoogled-software/ungoogled-chromium|Chromium curățat de orice legătură cu serverele Google, pentru confidențialitate.
+Waterfox|internet|browser|g|Wml|https://www.waterfox.net/|Browser bazat pe Firefox, rapid, fără telemetrie și cu suport pentru extensii vechi.
+Floorp|internet|browser|g|Wml|https://floorp.app/|Browser japonez bazat pe Firefox, cu bară laterală, file verticale și multe opțiuni.
+Mullvad Browser|internet|browser|g|Wml|https://mullvad.net/browser|Browser anti-urmărire, creat de Tor Project și Mullvad, pentru folosire cu VPN.
+Yandex Browser|internet|browser|g|Wmlai|https://browser.yandex.com/|Browser rapid cu mod turbo pentru conexiuni lente și traducere a paginilor.
+Ecosia Browser|internet|browser|g|Wmlai|https://www.ecosia.org/|Browser care folosește motorul Ecosia: din reclame se plantează copaci.
+DuckDuckGo Browser|internet|browser|g|Wmai|https://duckduckgo.com/app|Browser axat pe confidențialitate, cu blocare de trackere și ștergere rapidă a datelor.
+Safari|internet|browser|g|mi|https://www.apple.com/safari/|Browserul Apple, rapid și eficient pe Mac, cu sincronizare iCloud.
+Orion Browser|internet|browser|g|mi|https://kagi.com/orion/|Browser pentru Mac bazat pe WebKit, care suportă extensii de Chrome și Firefox.
+Pale Moon|internet|browser|g|Wl|https://www.palemoon.org/|Browser independent, ușor, derivat din Firefox, cu interfață clasică.
+Falkon|internet|browser|g|Wl|https://www.falkon.org/|Browser ușor de la KDE, construit pe QtWebEngine.
+Midori|internet|browser|g|Wlma|https://astian.org/midori-browser/|Browser ușor și rapid, potrivit pentru calculatoare mai vechi.
+SeaMonkey|internet|browser|g|Wml|https://www.seamonkey-project.org/|Suită internet clasică: browser, e-mail, editor HTML și chat IRC.
+Thorium|internet|browser|g|Wml|https://thorium.rocks/|Chromium optimizat pentru viteză maximă pe procesoarele moderne.
+Sidekick|internet|browser|f|Wm|https://www.meetsidekick.com/|Browser pentru muncă, cu aplicațiile web preferate în bara laterală.
+Maxthon|internet|browser|g|Wmai|https://www.maxthon.com/|Browser cu sincronizare în cloud, captură de ecran și descărcare de clipuri.
+Avast Secure Browser|internet|browser|g|Wmai|https://www.avast.com/secure-browser|Browser cu protecție anti-phishing și blocare de reclame integrate.
+uTorrent|internet|torrent|f|Wma|https://www.utorrent.com/|Client de torrente foarte răspândit, mic și rapid, cu variantă web.
+BitTorrent|internet|torrent|f|Wma|https://www.bittorrent.com/|Clientul oficial BitTorrent pentru descărcarea fișierelor torrent.
+Deluge|internet|torrent|g|Wml|https://deluge-torrent.org/|Client de torrente open-source, ușor, cu pluginuri și interfață web.
+Tixati|internet|torrent|g|Wl|https://www.tixati.com/|Client de torrente fără reclame, cu grafice detaliate de trafic.
+BiglyBT|internet|torrent|g|Wmla|https://www.biglybt.com/|Client de torrente open-source plin de funcții, urmașul lui Vuze.
+Motrix|internet|descarcari|g|Wml|https://motrix.app/|Manager de descărcări modern pentru HTTP, FTP, torrent și magnet.
+Internet Download Manager|internet|descarcari|p|W|https://www.internetdownloadmanager.com/|Cel mai cunoscut accelerator de descărcări pentru Windows, cu integrare în browser.
+Xtreme Download Manager|internet|descarcari|g|Wml|https://xtremedownloadmanager.com/|Accelerator de descărcări gratuit, care preia și clipuri video din browser.
+AB Download Manager|internet|descarcari|g|Wml|https://abdownloadmanager.com/|Manager de descărcări modern și open-source, cu programare și limitare de viteză.
+uGet|internet|descarcari|g|Wl|https://ugetdm.com/|Manager de descărcări ușor pentru Linux și Windows, cu cozi și categorii.
+Folx|internet|descarcari|f|m|https://mac.eltima.com/download-manager.html|Manager de descărcări și client de torrente pentru Mac.
+4K Video Downloader|internet|descarcare-video|f|Wml|https://www.4kdownload.com/|Descarcă videoclipuri, playlisturi și subtitrări de pe YouTube și alte site-uri.
+Parabolic|internet|descarcare-video|g|Wl|https://github.com/NickvisionApps/Parabolic|Descarcă video și audio de pe sute de site-uri, cu interfață simplă.
+Media Downloader|internet|descarcare-video|g|Wl|https://github.com/mhogomchungu/media-downloader|Interfață grafică pentru yt-dlp, descarcă video de pe multe site-uri.
+Downie|internet|descarcare-video|p|m|https://software.charliemonroe.net/downie/|Descarcă video de pe peste 1.000 de site-uri, pentru Mac.
+ClipGrab|internet|descarcare-video|g|Wml|https://clipgrab.org/|Descarcă și convertește videoclipuri de pe YouTube și Vimeo în MP3 sau MP4.
+FreeTube|internet|youtube|g|Wml|https://freetubeapp.io/|Aplicație YouTube fără reclame și fără urmărire, cu abonamente locale.
+Remmina|internet|remote|g|l|https://remmina.org/|Client de desktop la distanță pentru Linux: RDP, VNC, SSH și SPICE.
+Microsoft Remote Desktop|internet|remote|g|Wmai|https://learn.microsoft.com/windows-server/remote/remote-desktop-services/clients/remote-desktop-clients|Conectare la calculatoare Windows de la distanță prin RDP.
+Chrome Remote Desktop|internet|remote|g|Wmlaiw|https://remotedesktop.google.com/|Control de la distanță gratuit prin browser, cu contul Google.
+Splashtop|internet|remote|p|Wmlai|https://www.splashtop.com/|Acces la distanță rapid pentru muncă și asistență tehnică.
+RealVNC Viewer|internet|remote|f|Wmlai|https://www.realvnc.com/|Client VNC pentru controlul altor calculatoare din rețea sau de la distanță.
+TigerVNC|internet|remote|g|Wml|https://tigervnc.org/|Server și client VNC open-source, rapid și stabil.
+NoMachine|internet|remote|f|Wmlai|https://www.nomachine.com/|Desktop la distanță foarte rapid, gratuit pentru uz personal.
+HopToDesk|internet|remote|g|Wmlai|https://www.hoptodesk.com/|Control de la distanță gratuit și criptat, cu partajare de fișiere.
+Moonlight|internet|remote|g|Wmlai|https://moonlight-stream.org/|Joacă jocurile de pe PC-ul tău pe alt dispozitiv, prin streaming local.
+Sunshine|internet|remote|g|Wml|https://app.lizardbyte.dev/Sunshine/|Server de streaming de jocuri pentru Moonlight, alternativă la NVIDIA GameStream.
+Termius|internet|ssh|f|Wmlai|https://termius.com/|Client SSH modern, cu sincronizare a serverelor pe toate dispozitivele.
+MobaXterm|internet|ssh|f|W|https://mobaxterm.mobatek.net/|Terminal complet pentru Windows: SSH, X11, RDP, VNC și SFTP într-un loc.
+Transmit|internet|ftp|p|m|https://panic.com/transmit/|Client FTP, SFTP și cloud elegant pentru Mac.
+ExpressVPN|internet|vpn|p|Wmlai|https://www.expressvpn.com/|VPN rapid și ușor de folosit, cu servere în peste 100 de țări.
+Surfshark|internet|vpn|p|Wmlai|https://surfshark.com/|VPN ieftin, fără limită de dispozitive, cu blocare de reclame.
+CyberGhost|internet|vpn|p|Wmlai|https://www.cyberghostvpn.com/|VPN cu servere optimizate pentru streaming și torrente.
+Private Internet Access|internet|vpn|p|Wmlai|https://www.privateinternetaccess.com/|VPN open-source, fără jurnale, cu foarte multe servere.
+Windscribe|internet|vpn|f|Wmlai|https://windscribe.com/|VPN cu 10 GB gratuit pe lună și blocare de reclame.
+hide.me VPN|internet|vpn|f|Wmlai|https://hide.me/|VPN cu plan gratuit fără reclame și fără jurnale.
+TunnelBear|internet|vpn|f|Wmai|https://www.tunnelbear.com/|VPN simplu și prietenos, cu plan gratuit lunar.
+Mozilla VPN|internet|vpn|p|Wmlai|https://www.mozilla.org/products/vpn/|VPN-ul Mozilla, bazat pe WireGuard, rapid și privat.
+WireGuard|internet|vpn|g|Wmlai|https://www.wireguard.com/|Protocol VPN modern, rapid și sigur, pentru propriile servere.
+OpenVPN Connect|internet|vpn|g|Wmlai|https://openvpn.net/client/|Clientul oficial pentru conectarea la servere OpenVPN.
+ZeroTier|internet|vpn|f|Wmlai|https://www.zerotier.com/|Rețea virtuală între dispozitivele tale, ca o rețea locală prin internet.
+Speedtest by Ookla|internet|retea|g|Wmai|https://www.speedtest.net/apps|Măsoară viteza internetului: descărcare, încărcare și ping.
+Wireshark|internet|retea|g|Wml|https://www.wireshark.org/|Analizor de trafic de rețea folosit de administratori și specialiști.
+Angry IP Scanner|internet|retea|g|Wml|https://angryip.org/|Scanează rapid rețeaua locală și arată dispozitivele conectate.
+Advanced IP Scanner|internet|retea|g|W|https://www.advanced-ip-scanner.com/|Găsește toate dispozitivele din rețea și accesează-le rapid.
+Fing|internet|retea|f|Wmai|https://www.fing.com/|Află cine e conectat la Wi-Fi-ul tău și verifică securitatea rețelei.
+NetLimiter|internet|retea|p|W|https://www.netlimiter.com/|Controlează și limitează viteza internetului pentru fiecare aplicație.
+Nmap|internet|retea|g|Wml|https://nmap.org/|Scanner de rețea și porturi, standardul pentru audit de securitate.
+Warpinator|internet|transfer|g|Wla|https://github.com/linuxmint/warpinator|Trimite fișiere între calculatoarele din aceeași rețea, de la Linux Mint.
+Snapdrop|internet|transfer|g|w|https://snapdrop.net/|Trimite fișiere între dispozitive din aceeași rețea, direct din browser.
+WeTransfer|internet|transfer|f|Wmaiw|https://wetransfer.com/|Trimite fișiere mari, de până la 3 GB gratuit, printr-un link.
+Send Anywhere|internet|transfer|f|Wmlaiw|https://send-anywhere.com/|Trimite fișiere între orice dispozitive cu un cod din 6 cifre.
+OnionShare|internet|transfer|g|Wml|https://onionshare.org/|Partajează fișiere anonim și sigur prin rețeaua Tor.
+Feedly|internet|rss|f|aiw|https://feedly.com/|Cititor de știri RSS: urmărești site-urile preferate într-un singur loc.
+NetNewsWire|internet|rss|g|mi|https://netnewswire.com/|Cititor RSS gratuit și rapid pentru Mac și iPhone.
+NewsFlash|internet|rss|g|l|https://gitlab.com/news-flash/news_flash_gtk|Cititor de știri RSS modern pentru Linux, cu sincronizare.
+QuiteRSS|internet|rss|g|Wml|https://quiterss.org/|Cititor RSS rapid, cu filtre și browser integrat.
+Google Earth Pro|internet|harti|g|Wml|https://www.google.com/earth/|Globul Pământului în 3D, cu imagini din satelit și Street View.
+Pocket Casts|multimedia|podcast|f|Wmaiw|https://pocketcasts.com/|Aplicație de podcasturi cu sincronizare și viteză de redare variabilă.
+Microsoft Edge WebView2|utilitare|componente|g|W|https://developer.microsoft.com/microsoft-edge/webview2/|Componentă necesară multor aplicații moderne pentru Windows.
+Viber|comunicare|mesagerie|g|Wmlai|https://www.viber.com/|Apeluri și mesaje gratuite, foarte folosit în România pentru familie și prieteni.
+Element|comunicare|mesagerie|g|Wmlaiw|https://element.io/|Mesagerie criptată pe rețeaua deschisă Matrix, pentru persoane și echipe.
+Session|comunicare|mesagerie|g|Wmlai|https://getsession.org/|Mesagerie anonimă, fără număr de telefon, cu criptare end-to-end.
+Threema|comunicare|mesagerie|p|Wmlai|https://threema.ch/|Mesagerie elvețiană criptată, fără număr de telefon sau e-mail.
+WeChat|comunicare|mesagerie|g|Wmlai|https://www.wechat.com/|Cea mai folosită aplicație de mesagerie din China.
+LINE|comunicare|mesagerie|g|Wmai|https://line.me/|Mesagerie populară în Asia, cu apeluri și autocolante.
+KakaoTalk|comunicare|mesagerie|g|Wmai|https://www.kakaocorp.com/page/service/service/KakaoTalk|Mesageria principală din Coreea de Sud.
+Wire|comunicare|mesagerie|f|Wmlaiw|https://wire.com/|Mesagerie și apeluri criptate pentru persoane și firme.
+SimpleX Chat|comunicare|mesagerie|g|Wmlai|https://simplex.chat/|Mesagerie fără identificatori de utilizator, axată pe confidențialitate.
+Delta Chat|comunicare|mesagerie|g|Wmlai|https://delta.chat/|Mesagerie care folosește adresa ta de e-mail, cu criptare automată.
+Briar|comunicare|mesagerie|g|Wla|https://briarproject.org/|Mesagerie fără servere, care merge și prin Bluetooth sau Wi-Fi.
+Jami|comunicare|mesagerie|g|Wmlai|https://jami.net/|Apeluri și mesaje peer-to-peer, fără servere centrale.
+qTox|comunicare|mesagerie|g|Wml|https://qtox.github.io/|Mesagerie criptată descentralizată, bazată pe protocolul Tox.
+Pidgin|comunicare|mesagerie|g|Wl|https://pidgin.im/|Client de chat care conectează mai multe rețele de mesagerie.
+Ferdium|comunicare|mesagerie|g|Wml|https://ferdium.org/|Adună WhatsApp, Messenger, Slack și alte servicii într-o singură fereastră.
+Franz|comunicare|mesagerie|f|Wml|https://meetfranz.com/|Toate serviciile de mesagerie într-o singură aplicație.
+Rambox|comunicare|mesagerie|f|Wml|https://rambox.app/|Spațiu de lucru care adună sute de aplicații web de mesagerie și productivitate.
+Beeper|comunicare|mesagerie|f|Wmlai|https://www.beeper.com/|Toate chat-urile tale, WhatsApp, Telegram, Instagram și altele, într-un singur inbox.
+Caprine|comunicare|mesagerie|g|Wml|https://sindresorhus.com/caprine|Aplicație neoficială pentru Facebook Messenger, cu mod întunecat și confidențialitate.
+ZapZap|comunicare|mesagerie|g|l|https://rtosta.com/zapzap/|WhatsApp pentru Linux, cu notificări și tema sistemului.
+Vesktop|comunicare|chat-comunitati|g|Wml|https://github.com/Vencord/Vesktop|Client Discord alternativ, mai rapid, cu partajare de ecran cu sunet pe Linux.
+TeamSpeak|comunicare|chat-comunitati|f|Wmlai|https://www.teamspeak.com/|Chat vocal de calitate, foarte folosit de echipele de gameri.
+Mumble|comunicare|chat-comunitati|g|Wmlai|https://www.mumble.info/|Chat vocal open-source cu latență mică, pentru jocuri și comunități.
+Guilded|comunicare|chat-comunitati|g|Wmaiw|https://www.guilded.gg/|Chat pentru comunități de gameri, cu calendare și turnee.
+Revolt|comunicare|chat-comunitati|g|Wmlaiw|https://revolt.chat/|Alternativă open-source la Discord, cu servere și canale.
+Mattermost|comunicare|chat-echipe|f|Wmlaiw|https://mattermost.com/|Chat pentru echipe găzduit de tine, alternativă la Slack.
+Rocket.Chat|comunicare|chat-echipe|f|Wmlaiw|https://www.rocket.chat/|Platformă de chat open-source pentru firme, cu găzduire proprie.
+Zulip|comunicare|chat-echipe|f|Wmlaiw|https://zulip.com/|Chat de echipă organizat pe subiecte, ușor de urmărit.
+Google Chat|comunicare|chat-echipe|g|aiw|https://chat.google.com/|Chat de echipă integrat cu Gmail și Google Workspace.
+Webex|comunicare|video-call|f|Wmlai|https://www.webex.com/|Ședințe video, webinarii și apeluri de la Cisco.
+Jitsi Meet|comunicare|video-call|g|Wmlaiw|https://meet.jit.si/|Apeluri video gratuite, fără cont, direct din browser sau aplicație.
+GoTo Meeting|comunicare|video-call|p|Wmai|https://www.goto.com/meeting|Ședințe video pentru firme, cu planificare și înregistrare.
+BlueJeans|comunicare|video-call|p|Wmai|https://www.bluejeans.com/|Platformă de ședințe video pentru companii.
+FaceTime|comunicare|video-call|g|mi|https://support.apple.com/facetime|Apeluri video și audio între dispozitivele Apple.
+Microsoft Teams Free|comunicare|video-call|g|Wmai|https://www.microsoft.com/microsoft-teams/free|Versiunea gratuită de Teams pentru familie și prieteni.
+Skype|comunicare|video-call|g|Wml|https://www.skype.com/|Apeluri video clasice, înlocuite acum de Microsoft Teams.
+Gmail|comunicare|email|g|aiw|https://mail.google.com/|Cel mai folosit serviciu de e-mail, cu 15 GB gratuit.
+Proton Mail|comunicare|email|f|Wmlaiw|https://proton.me/mail|E-mail criptat din Elveția, cu plan gratuit.
+Tuta Mail|comunicare|email|f|Wmlaiw|https://tuta.com/|E-mail criptat german, cu calendar criptat inclus.
+Mailspring|comunicare|email|f|Wml|https://getmailspring.com/|Client de e-mail rapid și modern, cu șabloane și urmărire.
+eM Client|comunicare|email|f|Wm|https://www.emclient.com/|Client de e-mail complet pentru Windows și Mac, cu calendar și sarcini.
+Betterbird|comunicare|email|g|Wml|https://www.betterbird.eu/|Variantă îmbunătățită de Thunderbird, cu reparații suplimentare.
+Mailbird|comunicare|email|p|Wm|https://www.getmailbird.com/|Client de e-mail pentru Windows cu toate conturile într-un loc.
+Canary Mail|comunicare|email|f|Wmai|https://canarymail.io/|Client de e-mail securizat, cu criptare și asistent AI.
+Airmail|comunicare|email|f|mi|https://airmailapp.com/|Client de e-mail rapid și personalizabil pentru Mac și iPhone.
+Mimestream|comunicare|email|p|m|https://mimestream.com/|Client Gmail nativ pentru Mac, rapid și elegant.
+Geary|comunicare|email|g|l|https://wiki.gnome.org/Apps/Geary|Client de e-mail simplu pentru Linux, de la GNOME.
+Evolution|comunicare|email|g|l|https://wiki.gnome.org/Apps/Evolution|E-mail, calendar și contacte pentru Linux, asemănător cu Outlook.
+Claws Mail|comunicare|email|g|Wl|https://www.claws-mail.org/|Client de e-mail ușor și rapid, cu pluginuri.
+BlueMail|comunicare|email|g|Wmlai|https://bluemail.me/|Client de e-mail gratuit pentru toate conturile, pe orice dispozitiv.
+Superhuman|comunicare|email|p|Wmiw|https://superhuman.com/|Client de e-mail foarte rapid, controlat din tastatură, cu AI.
+Shift|comunicare|email|f|Wm|https://tryshift.com/|Toate conturile de e-mail și aplicațiile web într-o singură fereastră.
+Yahoo Mail|comunicare|email|g|aiw|https://mail.yahoo.com/|Serviciu de e-mail cu 1 TB spațiu gratuit.
+Instagram|comunicare|social|g|Waiw|https://www.instagram.com/|Fotografii, Reels și mesaje cu prietenii, acum și pe Windows.
+Facebook|comunicare|social|g|aiw|https://www.facebook.com/|Rețeaua socială cu cei mai mulți utilizatori din România.
+TikTok|comunicare|social|g|Waiw|https://www.tiktok.com/|Clipuri video scurte, tendințe și transmisii live.
+X|comunicare|social|g|aiw|https://x.com/|Rețeaua socială pentru știri și discuții în timp real, fostul Twitter.
+Threads|comunicare|social|g|aiw|https://www.threads.net/|Rețea socială de texte scurte de la Instagram.
+Bluesky|comunicare|social|g|aiw|https://bsky.app/|Rețea socială descentralizată, asemănătoare cu vechiul Twitter.
+Mastodon|comunicare|social|g|aiw|https://joinmastodon.org/|Rețea socială descentralizată, fără reclame și fără algoritmi.
+Reddit|comunicare|social|g|aiw|https://www.reddit.com/|Comunități pe orice subiect, cu discuții și voturi.
+LinkedIn|comunicare|social|g|Waiw|https://www.linkedin.com/|Rețeaua profesională pentru cariere, joburi și afaceri.
+Pinterest|comunicare|social|g|aiw|https://www.pinterest.com/|Idei vizuale pentru casă, rețete, modă și proiecte.
+Snapchat|comunicare|social|g|aiw|https://www.snapchat.com/|Mesaje foto care dispar, filtre și povești.
+Tumblr|comunicare|social|g|aiw|https://www.tumblr.com/|Platformă de blogging și artă cu comunități creative.
+Tokodon|comunicare|social|g|Wla|https://apps.kde.org/tokodon/|Client Mastodon pentru calculator, de la KDE.
+Ivory|comunicare|social|p|mi|https://tapbots.com/ivory/|Client Mastodon elegant pentru Mac și iPhone.
+Hootsuite|comunicare|social-media-mgmt|p|aiw|https://www.hootsuite.com/|Programează și gestionează postările pe toate rețelele sociale.
+Buffer|comunicare|social-media-mgmt|f|aiw|https://buffer.com/|Programează postări pe Facebook, Instagram, LinkedIn și altele.
+Meta Business Suite|comunicare|social-media-mgmt|g|aiw|https://business.facebook.com/|Gestionează paginile de Facebook și Instagram, mesajele și postările.
+Calendly|comunicare|programari|f|aiw|https://calendly.com/|Programări automate: oamenii aleg singuri o oră liberă din calendarul tău.
+Doodle|comunicare|programari|f|aiw|https://doodle.com/|Găsește rapid o dată potrivită pentru o întâlnire în grup.
+Loom|comunicare|video-mesaje|f|Wmaiw|https://www.loom.com/|Înregistrează rapid ecranul și camera și trimite clipul ca link.
+Krisp|comunicare|audio-apeluri|f|Wm|https://krisp.ai/|Elimină zgomotul de fundal din apeluri, cu AI.
+NVIDIA Broadcast|comunicare|audio-apeluri|g|W|https://www.nvidia.com/broadcast-app/|Elimină zgomotul și fundalul din apeluri și transmisii, pe plăci NVIDIA.
+Grandstream Wave|comunicare|voip|g|Wmai|https://www.grandstream.com/products/wave|Telefon VoIP pe calculator și mobil.
+Zoiper|comunicare|voip|f|Wmlai|https://www.zoiper.com/|Telefon VoIP pentru apeluri prin centrale SIP.
+Linphone|comunicare|voip|g|Wmlai|https://www.linphone.org/|Telefon VoIP open-source, cu apeluri video și mesaje.
+MicroSIP|comunicare|voip|g|W|https://www.microsip.org/|Telefon SIP minuscul și ușor pentru Windows.
+Android Messages|comunicare|sms|g|aw|https://messages.google.com/web|Trimite SMS-uri de pe calculator prin telefonul cu Android.
+Phone Link|comunicare|sms|g|W|https://www.microsoft.com/windows/sync-across-your-devices|Legătura Windows cu telefonul: SMS, apeluri, poze și notificări.
+KDE Connect|comunicare|sms|g|Wmla|https://kdeconnect.kde.org/|Leagă telefonul de calculator: notificări, fișiere, SMS și telecomandă.
+Intel Unison|comunicare|sms|g|Wai|https://www.intel.com/unison|Conectează telefonul de calculatorul Windows pentru mesaje și fișiere.
+Gajim|comunicare|mesagerie|g|Wl|https://gajim.org/|Client XMPP (Jabber) complet, cu criptare.
+HexChat|comunicare|irc|g|Wl|https://hexchat.github.io/|Client IRC gratuit și ușor de folosit.
+Konversation|comunicare|irc|g|l|https://konversation.kde.org/|Client IRC prietenos de la KDE.
+Halloy|comunicare|irc|g|Wml|https://halloy.chat/|Client IRC modern și rapid, scris în Rust.
+Chatterino|comunicare|chat-comunitati|g|Wml|https://chatterino.com/|Client de chat pentru Twitch, cu emoticoane și mai multe canale.
+Streamlabs|comunicare|streaming|g|Wm|https://streamlabs.com/|Transmisii live pe Twitch, YouTube și TikTok, cu alerte și teme.
+Restream|comunicare|streaming|f|w|https://restream.io/|Transmite live simultan pe mai multe platforme.
