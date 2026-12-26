@@ -36,5 +36,5 @@ jobs:
         run: |
           mkdir -p /tmp/p && cp -r prev /tmp/p/
           git config user.name "seotoolpro"; git config user.email "seotoolpro@users.noreply.github.com"
-          git fetch --quiet origin proba && git checkout -q proba
+          git fetch --quiet origin proba && git reset -q --hard && git clean -fdq -e prev && git checkout -fq proba
           rm -rf prev && cp -r /tmp/p/prev . && git add -A prev && git commit -qm "Previzualizare" && git push -q origin proba
