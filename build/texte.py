@@ -52,10 +52,14 @@ def ask(model, facts, token):
                 raise
             last = '%s HTTP %s %s' % (url, e.code, e.read().decode('utf-8', 'replace')[:200])
             continue
+        except Exception as e:
+            last = '%s %s' % (url, e)
+            continue
         try:
             c = json.loads(raw)['choices'][0]['message']['content']
         except Exception:
-            last = '%s %s %s răspuns: %s' % (url, code, ctype, raw[:200])
+            last = '%s %s %s răspuns: %r' % (url, code, ctype, raw[:200])
+            print('  ', last, flush=True)
             continue
         m = re.search(r'\{.*\}', c or '', re.S)
         if not m:
