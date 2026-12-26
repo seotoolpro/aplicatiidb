@@ -2,7 +2,7 @@ name: Capturi și texte (zilnic, automat)
 
 on:
   schedule:
-    - cron: '23 4 * * *'
+    - cron: '23 */3 * * *'   # la 3 ore; când totul e gata, o rulare durează câteva minute
   workflow_dispatch:
     inputs:
       seed_run:
@@ -76,7 +76,7 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
-        run: python3 build/texte.py --fapte media/data/fapte.json --out media/data/texte.json --max 3000 --minutes 150
+        run: python3 build/texte.py --fapte media/data/fapte.json --out media/data/texte.json --max 3000 --minutes 100
 
       - name: Fișiere pe aplicație
         if: always()

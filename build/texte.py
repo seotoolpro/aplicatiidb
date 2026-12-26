@@ -120,38 +120,55 @@ def main():
         order = [a['i'] for a in media.load_apps()]
     ids = [i for i in order if i in F and i not in out][:args.max]
     print('texte de scris acum: %d (gata deja: %d)' % (len(ids), len(out)), flush=True)
-    t0, q429 = time.time(), 0
-    for i in ids:
-        if args.minutes and time.time() - t0 > args.minutes * 60:
-            print('timpul alocat s-a terminat; continuă la următoarea rulare')
-            break
-        if q429 >= 6:
-            print('cota zilnică Gemini pare atinsă; continuă la următoarea rulare')
-            break
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+    t0, st, lock = time.time(), {'q429': 0, 'last': 0.0, 'n': 0}, threading.Lock()
+
+    def slot():
+        # cel mult o cerere la 4 secunde (≈15 pe minut), pe toate firele
+        with lock:
+            d = st['last'] + 4 - time.time()
+            st['last'] = max(time.time(), st['last'] + 4)
+        if d > 0:
+            time.sleep(d)
+
+    def job(i):
+        if (args.minutes and time.time() - t0 > args.minutes * 60) or st['q429'] >= 8:
+            return
         facts = clean(F[i])
         for attempt in range(4):
             model = MODELS[0] if attempt < 2 else MODELS[min(attempt - 1, len(MODELS) - 1)]
+            slot()
             try:
                 t = ask(model, facts, token)
             except urllib.error.HTTPError as e:
                 msg = e.read().decode('utf-8', 'replace')[:300].replace(token, '***')
                 print(i, model, 'HTTP', e.code, msg, flush=True)
                 if e.code == 429:
-                    q429 += 1
-                    time.sleep(65 if attempt < 3 else 0)
+                    with lock:
+                        st['q429'] += 1
+                    time.sleep(40)
                 continue
             except Exception as e:
-                print(i, model, 'eroare', e, flush=True)
+                print(i, model, 'eroare', str(e)[:200], flush=True)
                 continue
             err = check(t, F[i]['nume'])
             if not err:
-                q429 = 0
-                out[i] = t
+                with lock:
+                    st['q429'] = 0
+                    out[i] = t
+                    st['n'] += 1
+                    if st['n'] % 20 == 0:
+                        json.dump(out, open(args.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
                 print('ok', i, len(t['despre'].split()), 'cuvinte', flush=True)
-                break
+                return
             print(i, 'respins:', ', '.join(err), flush=True)
-        json.dump(out, open(args.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        time.sleep(7)
+
+    with ThreadPoolExecutor(4) as ex:
+        list(ex.map(job, ids))
+    if st['q429'] >= 8:
+        print('cota Gemini pare atinsă; continuă la următoarea rulare')
+    json.dump(out, open(args.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('texte gata:', len(out))
 
 
