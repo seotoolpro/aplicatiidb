@@ -17,15 +17,11 @@ jobs:
           IDS: ${{ inputs.ids }}
         run: |
           python3 - <<'PY'
-          import sys, json, re, urllib.parse
+          import sys, json, re
           sys.path.insert(0, 'build')
           import media
-          for pid in ['XPDNZJFNCR1B07', 'XP8BT8DW290MPQ']:
-              for u in ['https://storeedgefd.dsx.mp.microsoft.com/v9.0/products/%s?market=US&locale=en-US&deviceFamily=Windows.Desktop',
-                        'https://storeedgefd.dsx.mp.microsoft.com/v8.0/sdk/products?market=US&locale=en-US&deviceFamily=Windows.Desktop&productIds=%s',
-                        'https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/%s?Market=US']:
-                  p = media.get(u % pid); t = json.dumps(p)
-                  print('try', pid, u[40:80], len(t), re.findall(r'"(?:Url|Uri|url)": "([^"]+(?:jpg|png|jpeg)[^"]*)"', t)[:3], [m for m in re.findall(r'"(\w*[Ss]creenshot\w*)"', t)][:3])
-          p = media.get('https://storeedgefd.dsx.mp.microsoft.com/v9.0/pages/pdp?productId=9WZDNCRFJ3PS&market=US&locale=en-US&deviceFamily=Windows.Desktop')
-          t = json.dumps(p); i = t.find('"Screenshots"'); print('pdpshots', t[i:i+700])
+          p = media.get('https://storeedgefd.dsx.mp.microsoft.com/v9.0/products/XPDNZJFNCR1B07?market=US&locale=en-US&deviceFamily=Windows.Desktop')
+          t = json.dumps(p)
+          for m in list(re.finditer('creenshot', t))[:2]: print('ctx', t[max(0, m.start()-500):m.start()+400])
+          print('keys', list((p or {}).keys()), list(((p or {}).get('Payload') or {}).keys())[:40])
           PY
