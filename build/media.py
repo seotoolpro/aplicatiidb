@@ -207,12 +207,12 @@ def post_json(url, data):
 def src_msstore(a, F):
     if not re.search('[Ww]', a.get('o', '')):
         return None
-    pid = a['wg'] if re.match(r'^[A-Z0-9]{12}$', a.get('wg') or '') else None
+    pid = a['wg'] if re.match(r'^[A-Z0-9]{12,14}$', a.get('wg') or '') else None
     if not pid:
         j = post_json(MSE + 'manifestSearch', {'Query': {'KeyWord': a['n'], 'MatchType': 'Substring'}})
         n0 = nm(a['n'])
         cand = [(nm(d.get('PackageName')), d.get('PackageIdentifier')) for d in ((j or {}).get('Data') or [])]
-        cand = [c for c in cand if re.match(r'^[A-Z0-9]{12}$', c[1] or '')]
+        cand = [c for c in cand if re.match(r'^[A-Z0-9]{12,14}$', c[1] or '')]
         pid = next((p for t, p in cand if t == n0), None) or next(
             (p for t, p in cand if t.startswith(n0) and len(t) - len(n0) <= 14), None)
     if not pid:
