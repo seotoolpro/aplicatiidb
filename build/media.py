@@ -119,10 +119,14 @@ def src_wiki(a, F):
         for f in files[:3]:
             WIKI.wait()
             i = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({
-                'action': 'query', 'format': 'json', 'titles': 'File:' + f, 'prop': 'imageinfo',
-                'iiprop': 'url|size', 'iiurlwidth': 1280}))
+                'action': 'query', 'format': 'json', 'titles': 'File:' + f, 'prop': 'imageinfo|categories',
+                'iiprop': 'url|size', 'iiurlwidth': 1280, 'cllimit': 50}))
             for pg in ((i or {}).get('query') or {}).get('pages', {}).values():
                 ii = (pg.get('imageinfo') or [{}])[0]
+                cats = ' '.join(c.get('title', '') for c in pg.get('categories') or [])
+                # doar capturi de ecran reale (nu clădiri, oameni sau logo-uri)
+                if not re.search(r'screenshot|screen shot|captur', f + ' ' + cats, re.I):
+                    continue
                 if ii.get('width', 0) >= MINW:
                     tw = ii.get('thumbwidth') or ii['width']
                     out.append({'u': ii.get('thumburl') or ii['url'], 'w': tw,
@@ -297,7 +301,8 @@ def main():
     # de refăcut: aplicații noi și capturi App Store de iPhone la aplicații de Mac
     todo = [a for a in apps if a['i'] not in OLD or a['i'] not in FACTS or (
         OLD[a['i']]['src'] == 'appstore' and 'm' in a.get('o', '') and OLD[a['i']]['shots'] and
-        OLD[a['i']]['shots'][0]['w'] < OLD[a['i']]['shots'][0]['h'])]
+        OLD[a['i']]['shots'][0]['w'] < OLD[a['i']]['shots'][0]['h']) or (
+        OLD[a['i']]['src'] == 'wikipedia' and OLD[a['i']].get('wv') != 2)]
     if args.max_new:
         todo = todo[:args.max_new]
     print('de verificat: %d din %d' % (len(todo), len(apps)), flush=True)
@@ -309,6 +314,8 @@ def main():
             old = OLD.get(a['i'])
             if old and old.get('local') and r['src'] == 'site':
                 r = old
+            if r['src'] == 'wikipedia':
+                r['wv'] = 2
             OLD[a['i']] = r
             FACTS[a['i']] = f
             done[0] += 1
