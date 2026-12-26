@@ -57,7 +57,7 @@ body#layout .section h4{font-size:15px}
 <body>
 <!--@@HEADER@@-->
 <header class='top'><div class='wrap'>
-<a aria-label='AplicatiiDB, prima pagină' class='logo' expr:href='data:blog.canonicalHomepageUrl'><i>A</i><em>Aplicatii<span>DB</span></em></a>
+<a class='logo' expr:href='data:blog.canonicalHomepageUrl'><i>A</i><em>Aplicatii<span>DB</span></em></a>
 <nav aria-label='Meniu principal' class='nav'><a data-nav='aplicatii' expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html"'>Aplicații</a><a data-nav='ai' expr:href='data:blog.canonicalHomepageUrl + "p/ai.html"'>Unelte AI</a><a data-nav='gratuite' expr:href='data:blog.canonicalHomepageUrl + "p/exploreaza.html?pret=gratuite"'>Gratuite</a><a data-nav='alternative' expr:href='data:blog.canonicalHomepageUrl + "p/alternative.html"'>Alternative</a><a data-nav='articole' expr:href='data:blog.canonicalHomepageUrl + "search?max-results=12"'>Articole</a></nav>
 <button class='srch js-search' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='m20 20-3.5-3.5'></path></svg><span>Caută aplicații&#8230;</span><kbd>/</kbd></button>
 <button aria-label='Caută' class='ibtn srch-m js-search' style='margin-left:auto' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='m20 20-3.5-3.5'></path></svg></button>

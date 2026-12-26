@@ -33,13 +33,13 @@ crit = esb(css[:css.index('/* butoane, etichete */')], 'css')
 
 def headcdn(base):
     # versiune zilnică: browserul ia fișierele noi cel mult o dată pe zi
-    return esb("""(function(){var d=new Date(),q='?d='+d.getUTCFullYear()+('0'+(d.getUTCMonth()+1)).slice(-2)+('0'+d.getUTCDate()).slice(-2),b=%s;window.__ADBQ=q;
+    return esb("""(function(){var d=new Date(),q='?d='+d.getUTCFullYear()+('0'+(d.getUTCMonth()+1)).slice(-2)+('0'+d.getUTCDate()).slice(-2)+'b',b=%s;window.__ADBQ=q;
 var l=document.createElement('link');l.rel='preload';l.as='script';l.href=b+'adb.js'+q;document.head.appendChild(l);
 document.write('<link rel="stylesheet" href="'+b+'adb.css'+q+'" onerror="this.onerror=null;this.href=this.href.replace(\\'//cdn.\\',\\'//fastly.\\')">');})();""" % ('"' + base + '"'), 'js')
 
 def loader(bases):
     return esb("""(function(){var B=%s,i=0,t,ok=0;
-function fail(){var a=document.getElementById('app');if(a)a.innerHTML='<div class="wrap" style="padding:60px 0;text-align:center"><h1 style="font-size:24px">Pagina nu s-a încărcat complet</h1><p style="margin:12px 0 20px">Verifică conexiunea la internet și încearcă din nou.</p><button class="btn p" onclick="location.reload()">Reîncarcă pagina</button></div>';}
+function fail(){document.documentElement.classList.add('adb-ok');var a=document.getElementById('app');if(a)a.innerHTML='<div class="wrap" style="padding:60px 0;text-align:center"><h1 style="font-size:24px">Pagina nu s-a încărcat complet</h1><p style="margin:12px 0 20px">Verifică conexiunea la internet și încearcă din nou.</p><button class="btn p" onclick="location.reload()">Reîncarcă pagina</button></div>';}
 function next(){clearTimeout(t);if(ok)return;if(++i<B.length)go();else fail();}
 function go(){var s=document.createElement('script'),me=i;s.src=B[i]+'adb.js'+(window.__ADBQ||'');s.onload=function(){if(window.__ADB){ok=1;clearTimeout(t);}else if(me===i)next();};s.onerror=function(){if(me===i)next();};t=setTimeout(function(){if(me===i)next();},4000);document.body.appendChild(s);}
 go();})();""" % bases, 'js')

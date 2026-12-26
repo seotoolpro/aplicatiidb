@@ -422,4 +422,5 @@
   }
   else if (root.classList.contains('is-post')) fillAds(document);
   if (APP2) APP2.hidden = true;
+  root.classList.add('adb-ok');
 })();
