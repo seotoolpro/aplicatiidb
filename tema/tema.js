@@ -235,7 +235,10 @@
     getJSON('a/' + fid + '.json', 0, function (m, base) {
       if (!box.isConnected) return;
       if (!m) { box.innerHTML = ''; return; }
-      var shots = (m.s || []).map(function (x) { return { u: /^https?:/.test(x.u) ? x.u : base + x.u, w: x.w, h: x.h }; }), h = '';
+      var shots = (m.s || []).map(function (x) { return { u: /^https?:/.test(x.u) ? x.u : base + x.u, w: x.w, h: x.h }; }).filter(function (x) {
+        // de pe Wikimedia păstrăm doar capturi de ecran, nu fotografii (clădiri, oameni)
+        return m.src !== 'wikipedia' || /screen|shot|captur/i.test(x.u) || /\.png(\?|$)/i.test(x.u.split('?')[0]);
+      }), h = '';
       if (shots.length) {
         h += '<section class="box gal"><h2>Cum arată ' + esc(name) + '</h2><button class="gal-m" type="button" data-i="0" aria-label="Mărește captura"><img src="' + esc(shots[0].u) + '" alt="Captură de ecran ' + esc(name) + '" referrerpolicy="no-referrer"' + (shots[0].w ? ' width="' + shots[0].w + '" height="' + shots[0].h + '"' : '') + '></button>' +
           (shots.length > 1 ? '<div class="gal-t">' + shots.map(function (x, k) { return '<button type="button" data-i="' + k + '"' + (k ? '' : ' class="on"') + ' aria-label="Captura ' + (k + 1) + '"><img src="' + esc(x.u) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></button>'; }).join('') + '</div>' : '') +
