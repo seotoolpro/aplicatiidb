@@ -17,24 +17,26 @@ jobs:
           IDS: ${{ inputs.ids }}
         run: |
           python3 - <<'PY'
-          import os, sys, json, urllib.parse
+          import sys, json, urllib.parse, urllib.request
           sys.path.insert(0, 'build')
           import media
-          apps = {a['i']: a for a in media.load_apps()}
-          brew = {c['token']: {'url': c.get('url'), 'homepage': c.get('homepage')} for c in json.load(open('data/raw/cask.json'))} if os.path.exists('data/raw/cask.json') else {}
-          for i in os.environ['IDS'].split(','):
-              a = apps.get(i)
-              if not a: print(i, 'lipsă'); continue
-              F = {}
-              if a.get('br') and brew.get(a['br']): F['homebrew'] = brew[a['br']]
-              print('==', i, {k: a.get(k) for k in ('n','s','o','wg','br')})
-              for n, fn in [('msstore', media.src_msstore), ('appstore', media.src_appstore), ('readme', media.src_readme)]:
-                  try: r = fn(a, F)
-                  except Exception as e: r = 'EROARE %r' % e
-                  print('  ', n, (r[:1] if isinstance(r, list) else r))
-              if 'W' in a.get('o',''):
-                  j = media.get('https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?' + urllib.parse.urlencode({'market':'US','languages':'en-US','query':a['n'],'productFamilyNames':'apps'}))
-                  print('   ms titluri:', [p.get('Title') for r in ((j or {}).get('Results') or []) for p in (r.get('Products') or [])][:6])
-              j = media.get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': 'software', 'limit': 6, 'country': 'us'}))
-              print('   ios:', [(r.get('trackName'), r.get('sellerUrl')) for r in (j or {}).get('results', [])][:6])
+          j = media.get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': 'NordVPN', 'entity': 'macSoftware', 'limit': 3, 'country': 'us'}))
+          for r in (j or {}).get('results', []): print('mac', r.get('trackName'), r.get('kind'), len(r.get('screenshotUrls') or []), (r.get('screenshotUrls') or [''])[0][-50:])
+          j = media.get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': 'NordVPN', 'entity': 'software', 'limit': 2, 'country': 'us'}))
+          for r in (j or {}).get('results', []): print('ios', r.get('trackName'), r.get('kind'), len(r.get('screenshotUrls') or []), (r.get('screenshotUrls') or [''])[:2], len(r.get('ipadScreenshotUrls') or []))
+          j = media.get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': 'Kaspersky', 'entity': 'software', 'limit': 3, 'country': 'gb'}))
+          print('gb', [(r.get('trackName'), r.get('sellerUrl')) for r in (j or {}).get('results', [])])
+          def post(u, d):
+              rq = urllib.request.Request(u, data=json.dumps(d).encode(), headers={'Content-Type': 'application/json', 'User-Agent': media.UA})
+              try:
+                  with urllib.request.urlopen(rq, timeout=25) as r: return json.loads(r.read())
+              except Exception as e: return 'ERR %r' % e
+          s = post('https://storeedgefd.dsx.mp.microsoft.com/v9.0/manifestSearch', {'Query': {'KeyWord': 'Avast Free Antivirus', 'MatchType': 'Substring'}})
+          print('search', json.dumps(s)[:600])
+          for pid in ['XPDNZJFNCR1B07', '9WZDNCRFJ3PS']:
+              p = media.get('https://storeedgefd.dsx.mp.microsoft.com/v9.0/pages/pdp?' + urllib.parse.urlencode({'productId': pid, 'market': 'US', 'locale': 'en-US', 'deviceFamily': 'Windows.Desktop'}))
+              t = json.dumps(p)
+              print('pdp', pid, len(t), [x for x in __import__('re').findall(r'"(Screenshots?|ImagePurpose|Images)"', t)][:5], t[:300])
+              d = media.get('https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=%s&market=US&languages=en-US' % pid)
+              print('catalog', pid, json.dumps(d)[:300])
           PY
