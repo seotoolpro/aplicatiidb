@@ -44,10 +44,11 @@ def gem_models(key):
         m = re.search(r'gemini-(\d+(?:\.\d+)?)', n)
         return float(m.group(1)) if m else 0
     ok = [m['name'] for m in L if 'generateContent' in m.get('supportedGenerationMethods', [])
-          and re.search(r'gemini-[\d.]+-(pro|flash)', m['name']) and not re.search(r'lite|image|tts|live|audio|thinking|exp|preview|embedding', m['name'])]
-    flash = sorted([n for n in ok if '-flash' in n], key=ver, reverse=True)
-    pro = sorted([n for n in ok if '-pro' in n], key=ver, reverse=True)
-    _MODEL.extend(flash[:2] or ['models/gemini-2.5-flash'])
+          and re.search(r'gemini-[\d.]+-flash', m['name']) and not re.search(r'image|tts|live|audio|thinking|exp|preview|embedding|\d{3}$', m['name'])]
+    # fiecare model are cota gratuită proprie: întâi „flash”, apoi „flash-lite”, de la cel mai nou la cel mai vechi
+    flash = sorted([n for n in ok if 'lite' not in n], key=ver, reverse=True)
+    lite = sorted([n for n in ok if 'lite' in n], key=ver, reverse=True)
+    _MODEL.extend((flash[:4] + lite[:3]) or ['models/gemini-2.5-flash'])
     print('modele Gemini:', _MODEL, flush=True)
     return _MODEL
 
@@ -123,6 +124,11 @@ def main():
     import threading
     from concurrent.futures import ThreadPoolExecutor
     t0, st, lock = time.time(), {'q429': 0, 'last': 0.0, 'n': 0}, threading.Lock()
+    dead, hits = set(), {}
+
+    def pick(attempt):
+        alive = [m for m in MODELS if m not in dead]
+        return alive[attempt % len(alive)] if alive and attempt >= 2 and len(alive) > 1 else (alive[0] if alive else None)
 
     def slot():
         # cel mult o cerere la 4 secunde (≈15 pe minut), pe toate firele
@@ -133,11 +139,13 @@ def main():
             time.sleep(d)
 
     def job(i):
-        if (args.minutes and time.time() - t0 > args.minutes * 60) or st['q429'] >= 8:
+        if (args.minutes and time.time() - t0 > args.minutes * 60) or len(dead) >= len(MODELS):
             return
         facts = clean(F[i])
         for attempt in range(4):
-            model = MODELS[0] if attempt < 2 else MODELS[min(attempt - 1, len(MODELS) - 1)]
+            model = pick(attempt)
+            if not model:
+                return
             slot()
             try:
                 t = ask(model, facts, token)
@@ -146,8 +154,14 @@ def main():
                 print(i, model, 'HTTP', e.code, msg, flush=True)
                 if e.code == 429:
                     with lock:
-                        st['q429'] += 1
-                    time.sleep(40)
+                        hits[model] = hits.get(model, 0) + 1
+                        if hits[model] >= 3 and model not in dead:
+                            dead.add(model)
+                            print('cota zilnică atinsă pentru', model, '-> trec la următorul model', flush=True)
+                    time.sleep(20)
+                elif e.code == 404 or e.code == 400:
+                    with lock:
+                        dead.add(model)
                 continue
             except Exception as e:
                 print(i, model, 'eroare', str(e)[:200], flush=True)
@@ -155,7 +169,7 @@ def main():
             err = check(t, F[i]['nume'])
             if not err:
                 with lock:
-                    st['q429'] = 0
+                    hits[model] = 0
                     out[i] = t
                     st['n'] += 1
                     if st['n'] % 20 == 0:
@@ -166,8 +180,8 @@ def main():
 
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(job, ids))
-    if st['q429'] >= 8:
-        print('cota Gemini pare atinsă; continuă la următoarea rulare')
+    if len(dead) >= len(MODELS):
+        print('cota gratuită atinsă la toate modelele; continuă la următoarea rulare')
     json.dump(out, open(args.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('texte gata:', len(out))
 
