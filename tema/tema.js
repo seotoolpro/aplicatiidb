@@ -109,6 +109,17 @@
   /* ---------- reclame (gadgeturi HTML din Aspect → Reclame) ---------- */
   var AD = { home: 'HTML1', app: 'HTML2', lateral: 'HTML3', lista: 'HTML4', 'art-in': 'HTML5', 'art-end': 'HTML6' };
   function adHtml(where) { return '<div class="ad" data-ad="' + where + '"></div>'; }
+  /* carduri de aplicații în articole: <div class="adb-apps" data-ids="gimp,krita"></div> */
+  function embeds() {
+    $$('.post-body .adb-apps[data-ids]').forEach(function (d) {
+      var ids = d.getAttribute('data-ids').split(',').map(function (x) { return x.trim(); });
+      var apps = [], ais = [];
+      ids.forEach(function (i) { if (i.indexOf('ai:') === 0) { if (AIBY[i.slice(3)]) ais.push(AIBY[i.slice(3)]); } else if (BYID[i]) apps.push(BYID[i]); else if (AIBY[i]) ais.push(AIBY[i]); });
+      d.innerHTML = (apps.length ? grid(apps, appCard) : '') + (ais.length ? grid(ais, aiCard) : '');
+      $$('.grid', d).forEach(function (g) { var n = g.children.length; g.className = 'grid ' + (n % 3 === 0 ? 'g3' : 'g2'); });
+      d.removeAttribute('data-ids');
+    });
+  }
   function fillAds(scope) {
     $$('.ad[data-ad]', scope).forEach(function (d) {
       var tpl = $('template.ad-src[data-w="' + AD[d.getAttribute('data-ad')] + '"]');
@@ -421,6 +432,7 @@
     ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'AplicatiiDB', url: location.origin + HOME, inLanguage: 'ro-RO' });
   }
   else if (root.classList.contains('is-post')) fillAds(document);
+  embeds();
   if (APP2) APP2.hidden = true;
   root.classList.add('adb-ok');
 })();
