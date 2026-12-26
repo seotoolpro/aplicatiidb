@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+"""Capturi de ecran și fapte pentru fiecare aplicație (rulează pe GitHub Actions).
+
+Surse, în ordine: Flathub -> Wikipedia/Wikidata -> App Store -> Microsoft Store -> Snapcraft.
+Ce rămâne fără captură este marcat 'site' (robotul face captură la site-ul oficial).
+
+  python3 build/media.py --out probe [--winget /tmp/winget] [--limit N]
+"""
+import argparse, json, os, re, sys, threading, time, unicodedata, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+B = os.path.dirname(os.path.abspath(__file__))
+UA = 'AplicatiiDB-catalog/1.0 (+https://aplicatiidb.blogspot.com/)'
+MINW = 600
+
+
+def nm(x):
+    return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', (x or '').lower()))
+
+
+def dom(u):
+    h = urllib.parse.urlparse(u or '').netloc.lower().split(':')[0]
+    if h.startswith('www.'):
+        h = h[4:]
+    p = h.split('.')
+    return '.'.join(p[-3:]) if len(p) > 2 and p[-2] in ('co', 'com', 'org') and len(p[-1]) == 2 else '.'.join(p[-2:])
+
+
+def get(url, hdr=None, tries=3, raw=False):
+    for k in range(tries):
+        try:
+            rq = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json', **(hdr or {})})
+            with urllib.request.urlopen(rq, timeout=25) as r:
+                b = r.read()
+                return b if raw else json.loads(b)
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404, 410):
+                return None
+            time.sleep(2 + 3 * k)
+        except Exception:
+            time.sleep(2 + 3 * k)
+    return None
+
+
+class Throttle:
+    def __init__(self, gap):
+        self.gap, self.t, self.l = gap, 0, threading.Lock()
+
+    def wait(self):
+        with self.l:
+            d = self.t + self.gap - time.time()
+            if d > 0:
+                time.sleep(d)
+            self.t = time.time()
+
+
+ITUNES = Throttle(3.2)   # API-ul Apple permite ~20 cereri/minut
+WIKI = Throttle(0.15)
+
+
+def strip_html(s):
+    s = re.sub(r'<li>', '\n- ', s or '')
+    s = re.sub(r'<[^>]+>', ' ', s)
+    return re.sub(r'[ \t]+', ' ', re.sub(r'\n\s*', '\n', s)).strip()
+
+
+# ---------- surse ----------
+
+def src_flathub(a, F):
+    if not a.get('fh'):
+        return None
+    j = get('https://flathub.org/api/v2/appstream/' + urllib.parse.quote(a['fh']))
+    if not j:
+        return None
+    F['flathub'] = {'summary': j.get('summary'), 'descriere': strip_html(j.get('description'))[:2500],
+                    'dezvoltator': j.get('developer_name'), 'licenta': j.get('project_license')}
+    out = []
+    for s in j.get('screenshots') or []:
+        best = None
+        sz = s.get('sizes') or []
+        sz = [(k.split('x') + [u]) for k, u in sz.items()] if isinstance(sz, dict) else [(x.get('width'), x.get('height'), x.get('src')) for x in sz]
+        for w, h, u in sz:
+            try:
+                w, h = int(w), int(h)
+            except Exception:
+                continue
+            if u and w >= MINW and (best is None or abs(w - 1248) < abs(best[0] - 1248)):
+                best = (w, h, u)
+        if best:
+            out.append({'u': best[2], 'w': best[0], 'h': best[1]})
+    return out[:4] or None
+
+
+def src_wiki(a, F):
+    WIKI.wait()
+    q = get('https://en.wikipedia.org/w/api.php?' + urllib.parse.urlencode({
+        'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': a['n'] + ' software', 'gsrlimit': 4,
+        'prop': 'pageprops|extracts', 'ppprop': 'wikibase_item', 'exintro': 1, 'explaintext': 1, 'exlimit': 4}))
+    pages = sorted(((q or {}).get('query') or {}).get('pages', {}).values(), key=lambda p: p.get('index', 9))
+    ids = [p['pageprops']['wikibase_item'] for p in pages if p.get('pageprops', {}).get('wikibase_item')]
+    if not ids:
+        return None
+    WIKI.wait()
+    w = get('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode({
+        'action': 'wbgetentities', 'format': 'json', 'ids': '|'.join(ids), 'props': 'claims'}))
+    ad = dom(a.get('s'))
+    for p in pages:
+        e = ((w or {}).get('entities') or {}).get(p.get('pageprops', {}).get('wikibase_item'))
+        if not e:
+            continue
+        cl = e.get('claims', {})
+        sites = [dom(c['mainsnak'].get('datavalue', {}).get('value', '')) for c in cl.get('P856', [])]
+        if ad not in sites:
+            continue
+        F['wikipedia'] = {'titlu': p.get('title'), 'extras': (p.get('extract') or '')[:2000]}
+        files = [c['mainsnak'].get('datavalue', {}).get('value', '') for c in cl.get('P18', [])]
+        files = [f for f in files if f and not re.search(r'logo|icon|\.svg$', f, re.I)]
+        out = []
+        for f in files[:3]:
+            WIKI.wait()
+            i = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({
+                'action': 'query', 'format': 'json', 'titles': 'File:' + f, 'prop': 'imageinfo',
+                'iiprop': 'url|size', 'iiurlwidth': 1280}))
+            for pg in ((i or {}).get('query') or {}).get('pages', {}).values():
+                ii = (pg.get('imageinfo') or [{}])[0]
+                if ii.get('width', 0) >= MINW:
+                    tw = ii.get('thumbwidth') or ii['width']
+                    out.append({'u': ii.get('thumburl') or ii['url'], 'w': tw,
+                                'h': ii.get('thumbheight') or ii['height'], 'lic': 'commons', 'pg': ii.get('descriptionurl')})
+        return out or None
+    return None
+
+
+def src_appstore(a, F):
+    if not re.search('[mi]', a.get('o', '')):
+        return None
+    for ent in (['macSoftware', 'software'] if 'm' in a['o'] else ['software']):
+        ITUNES.wait()
+        j = get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': ent, 'limit': 8, 'country': 'us'}))
+        for r in (j or {}).get('results', []):
+            ok = nm(r.get('trackName', '')).startswith(nm(a['n'])) and (
+                dom(r.get('sellerUrl')) == dom(a.get('s')) or nm(r.get('trackName')) == nm(a['n']))
+            if not ok:
+                continue
+            F.setdefault('appstore', {'dezvoltator': r.get('sellerName'), 'descriere': (r.get('description') or '')[:2000],
+                                      'pret': r.get('formattedPrice'), 'gen': r.get('primaryGenreName')})
+            out = []
+            for u in (r.get('screenshotUrls') or []) + (r.get('ipadScreenshotUrls') or []):
+                m = re.search(r'/(\d+)x(\d+)\w*\.(?:png|jpg|jpeg|webp)$', u)
+                w, h = (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+                if max(w, h) >= MINW:
+                    out.append({'u': u, 'w': w, 'h': h})
+            if out:
+                return out[:4]
+    return None
+
+
+def src_msstore(a, F):
+    if 'W' not in a.get('o', ''):
+        return None
+    j = get('https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?' + urllib.parse.urlencode(
+        {'market': 'US', 'languages': 'en-US', 'query': a['n'], 'productFamilyNames': 'apps'}))
+    pid = None
+    for r in ((j or {}).get('Results') or []):
+        for p in r.get('Products') or []:
+            if nm(p.get('Title')) == nm(a['n']):
+                pid = p.get('ProductId')
+                break
+        if pid:
+            break
+    if not pid:
+        return None
+    d = get('https://displaycatalog.mp.microsoft.com/v7.0/products?' + urllib.parse.urlencode(
+        {'bigIds': pid, 'market': 'US', 'languages': 'en-US'}))
+    out = []
+    for p in (d or {}).get('Products') or []:
+        for lp in p.get('LocalizedProperties') or []:
+            F.setdefault('msstore', {'dezvoltator': lp.get('PublisherName'), 'descriere': (lp.get('ProductDescription') or '')[:2000]})
+            for im in lp.get('Images') or []:
+                if im.get('ImagePurpose') == 'Screenshot' and im.get('Width', 0) >= MINW:
+                    u = im.get('Uri', '')
+                    out.append({'u': ('https:' + u) if u.startswith('//') else u, 'w': im['Width'], 'h': im.get('Height')})
+    return out[:4] or None
+
+
+def src_snap(a, F):
+    if 'l' not in a.get('o', ''):
+        return None
+    j = get('https://api.snapcraft.io/v2/snaps/find?' + urllib.parse.urlencode({'q': a['n'], 'fields': 'title,media,website,summary'}),
+            {'Snap-Device-Series': '16'})
+    for r in (j or {}).get('results', []):
+        s = r.get('snap', {})
+        if nm(s.get('title')) != nm(a['n']):
+            continue
+        out = [{'u': m['url'], 'w': m.get('width') or 0, 'h': m.get('height') or 0}
+               for m in s.get('media') or [] if m.get('type') == 'screenshot' and (m.get('width') or MINW) >= MINW]
+        if out:
+            return out[:4]
+    return None
+
+
+SOURCES = [('flathub', src_flathub), ('wikipedia', src_wiki), ('appstore', src_appstore), ('msstore', src_msstore), ('snap', src_snap)]
+
+
+def winget_facts(a, wdir):
+    if not (wdir and a.get('wg')):
+        return None
+    import subprocess
+    parts = a['wg'].split('.')
+    base = 'manifests/%s/%s' % (parts[0][0].lower(), '/'.join(parts))
+    try:
+        ls = subprocess.run(['git', '-C', wdir, 'ls-tree', '--name-only', 'HEAD', base + '/'], capture_output=True, text=True, timeout=60).stdout.split()
+        vers = [v.rsplit('/', 1)[-1] for v in ls if re.match(r'^[\d.]+$', v.rsplit('/', 1)[-1])]
+        if not vers:
+            return None
+        v = sorted(vers, key=lambda x: [int(y) for y in x.split('.') if y.isdigit()])[-1]
+        y = subprocess.run(['git', '-C', wdir, 'show', 'HEAD:%s/%s/%s.locale.en-US.yaml' % (base, v, a['wg'])],
+                           capture_output=True, text=True, timeout=120).stdout
+    except Exception:
+        return None
+    if not y:
+        return None
+    import yaml
+    try:
+        m = yaml.safe_load(y) or {}
+    except Exception:
+        return None
+    return {k: m.get(K) for k, K in [('dezvoltator', 'Publisher'), ('licenta', 'License'), ('scurt', 'ShortDescription'),
+                                     ('descriere', 'Description'), ('etichete', 'Tags'), ('versiune', 'PackageVersion')] if m.get(K)}
+
+
+def one(a, args, brew):
+    F = {'nume': a['n'], 'site': a.get('s'), 'sisteme': a.get('o'), 'pret': a.get('p'), 'categorie': a.get('c'),
+         'open_source': bool(a.get('oss')), 'descriere_ro': a.get('d'), 'versiune': a.get('v')}
+    if a.get('br') and brew.get(a['br']):
+        F['homebrew'] = brew[a['br']]
+    wf = winget_facts(a, args.winget)
+    if wf:
+        F['winget'] = wf
+    res = {'i': a['i'], 'n': a['n'], 'src': 'site', 'shots': []}
+    for name, fn in SOURCES:
+        if args.only_cheap and name == 'appstore':
+            continue
+        try:
+            sh = fn(a, F)
+        except Exception as e:
+            print('eroare', name, a['i'], e, file=sys.stderr)
+            sh = None
+        if sh:
+            res['src'], res['shots'] = name, sh
+            break
+    # faptele din Wikipedia ajută textele chiar dacă imaginea vine din altă sursă
+    if 'wikipedia' not in F and res['src'] != 'wikipedia':
+        try:
+            src_wiki(a, F)
+        except Exception:
+            pass
+    return res, F
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--out', default='probe')
+    ap.add_argument('--winget')
+    ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--only-cheap', action='store_true')
+    args = ap.parse_args()
+    s = open(os.path.join(B, 'date.js'), encoding='utf-8').read()
+    D = json.loads(s[s.index('{'):s.rindex('}') + 1])
+    apps = sorted(D['apps'], key=lambda x: -x['pop'])
+    for x in D['ai']:
+        apps.append({'i': 'ai:' + x['i'], 'n': x['n'], 's': x['s'], 'o': 'w', 'p': x['p'], 'c': 'ai', 'd': x['d'], 'pop': 0})
+    if args.limit:
+        apps = apps[:args.limit]
+    brew = {}
+    try:
+        for c in json.load(open(os.path.join(B, '..', 'data', 'raw', 'cask.json'))):
+            brew[c['token']] = {'descriere': c.get('desc'), 'versiune': c.get('version')}
+    except Exception as e:
+        print('fără cask.json', e)
+    os.makedirs(args.out, exist_ok=True)
+    R, FACTS, t0, done = [], {}, time.time(), [0]
+    lock = threading.Lock()
+
+    def job(a):
+        r, f = one(a, args, brew)
+        with lock:
+            R.append(r)
+            FACTS[a['i']] = f
+            done[0] += 1
+            if done[0] % 50 == 0:
+                print('%d/%d  %.0fs' % (done[0], len(apps), time.time() - t0), flush=True)
+
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(job, apps))
+    R.sort(key=lambda r: [x['i'] for x in apps].index(r['i']))
+    json.dump(R, open(os.path.join(args.out, 'capturi.json'), 'w'), ensure_ascii=False, indent=0)
+    json.dump(FACTS, open(os.path.join(args.out, 'fapte.json'), 'w'), ensure_ascii=False)
+    cnt = {}
+    for r in R:
+        cnt[r['src']] = cnt.get(r['src'], 0) + 1
+    rep = ['Aplicații verificate: %d (în %.0f s)' % (len(R), time.time() - t0)]
+    for k in ['flathub', 'wikipedia', 'appstore', 'msstore', 'snap', 'site']:
+        rep.append('  %-10s %5d  (%.1f%%)' % (k, cnt.get(k, 0), 100.0 * cnt.get(k, 0) / max(1, len(R))))
+    print('\n'.join(rep))
+    open(os.path.join(args.out, 'raport.txt'), 'w').write('\n'.join(rep) + '\n')
+
+
+if __name__ == '__main__':
+    main()
