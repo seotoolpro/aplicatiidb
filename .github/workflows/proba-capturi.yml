@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       ids:
-        default: "avast,kaspersky,malwarebytes,avira-free-security,rectangle,alt-tab,adobe-reader,nordvpn"
+        default: "avast,kaspersky,malwarebytes,avira-free-security,nordvpn,adobe-reader,rectangle,ccleaner"
 jobs:
   p:
     runs-on: ubuntu-latest
@@ -17,11 +17,14 @@ jobs:
           IDS: ${{ inputs.ids }}
         run: |
           python3 - <<'PY'
-          import sys, json, re
+          import os, sys, json
           sys.path.insert(0, 'build')
           import media
-          p = media.get('https://storeedgefd.dsx.mp.microsoft.com/v9.0/products/XPDNZJFNCR1B07?market=US&locale=en-US&deviceFamily=Windows.Desktop')
-          t = json.dumps(p)
-          for m in list(re.finditer('creenshot', t))[:2]: print('ctx', t[max(0, m.start()-500):m.start()+400])
-          print('keys', list((p or {}).keys()), list(((p or {}).get('Payload') or {}).keys())[:40])
+          apps = {a['i']: a for a in media.load_apps()}
+          for i in os.environ['IDS'].split(','):
+              a = apps[i]; F = {}
+              for n, fn in [('msstore', media.src_msstore), ('appstore', media.src_appstore)]:
+                  try: r = fn(a, F)
+                  except Exception as e: r = 'EROARE %r' % e
+                  print('rez', i, n, (r[:1] if isinstance(r, list) else r))
           PY

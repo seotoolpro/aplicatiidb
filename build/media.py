@@ -140,18 +140,33 @@ def src_wiki(a, F):
     return None
 
 
+def apple_big(u):
+    """URL-urile Apple cer o miniatură (ex. 320x480bb.jpg); cerem varianta mare."""
+    m = re.search(r'/(\d+)x(\d+)\w*\.(?:png|jpg|jpeg|webp)$', u or '')
+    if not m or re.search(r'/\d+x0w\.jpg$', u):
+        return None
+    w, h = int(m.group(1)), int(m.group(2))
+    big = re.findall(r'(\d{3,4})x(\d{3,4})', u[:m.start()])
+    if big:
+        w, h = int(big[-1][0]), int(big[-1][1])
+    tw = 1280 if w >= h else 640
+    return {'u': u[:m.start()] + '/%dx0w.jpg' % tw, 'w': tw, 'h': round(tw * h / max(w, 1))}
+
+
 def src_appstore(a, F):
     o = a.get('o', '')
     ents = (['macSoftware', 'software'] if 'm' in o else ['software'])
     ab = base(a.get('s'))
-    for ent in ents:
+    for ent, ctry in [(e, c) for e in ents for c in ('us', 'gb')]:
         ITUNES.wait()
-        j = get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': ent, 'limit': 10, 'country': 'us'}))
+        j = get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': ent, 'limit': 10, 'country': ctry}))
         for r in (j or {}).get('results', []):
             tn, n0 = nm(r.get('trackName', '')), nm(a['n'])
+            first = nm(a['n'].split()[0]) if a['n'].split() else n0
             same_firm = ab and len(ab) > 2 and base(r.get('sellerUrl')) == ab
-            ok = tn == n0 or (tn.startswith(n0) and (same_firm or dom(r.get('sellerUrl')) == dom(a.get('s')))) or (
-                same_firm and n0 in tn)
+            no_seller = not r.get('sellerUrl')
+            ok = tn == n0 or (tn.startswith(n0) and (same_firm or no_seller or dom(r.get('sellerUrl')) == dom(a.get('s')))) or (
+                same_firm and len(first) >= 4 and tn.startswith(first))
             if not ok:
                 continue
             F.setdefault('appstore', {'dezvoltator': r.get('sellerName'), 'descriere': (r.get('description') or '')[:2000],
@@ -160,10 +175,9 @@ def src_appstore(a, F):
                 continue
             out = []
             for u in (r.get('screenshotUrls') or []) + (r.get('ipadScreenshotUrls') or []):
-                m = re.search(r'/(\d+)x(\d+)\w*\.(?:png|jpg|jpeg|webp)$', u)
-                w, h = (int(m.group(1)), int(m.group(2))) if m else (0, 0)
-                if max(w, h) >= MINW:
-                    out.append({'u': u, 'w': w, 'h': h})
+                x = apple_big(u)
+                if x:
+                    out.append(x)
             land = [x for x in out if x['w'] > x['h']]
             if 'm' in a['o'] and land:
                 out = land
@@ -172,35 +186,42 @@ def src_appstore(a, F):
     return None
 
 
+MSE = 'https://storeedgefd.dsx.mp.microsoft.com/v9.0/'
+
+
+def post_json(url, data):
+    for k in range(3):
+        try:
+            rq = urllib.request.Request(url, data=json.dumps(data).encode(), headers={'Content-Type': 'application/json', 'User-Agent': UA})
+            with urllib.request.urlopen(rq, timeout=25) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404):
+                return None
+            time.sleep(2 + 3 * k)
+        except Exception:
+            time.sleep(2 + 3 * k)
+    return None
+
+
 def src_msstore(a, F):
     if not re.search('[Ww]', a.get('o', '')):
         return None
     pid = a['wg'] if re.match(r'^[A-Z0-9]{12}$', a.get('wg') or '') else None
     if not pid:
-        j = get('https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?' + urllib.parse.urlencode(
-            {'market': 'US', 'languages': 'en-US', 'query': a['n'], 'productFamilyNames': 'apps'}))
+        j = post_json(MSE + 'manifestSearch', {'Query': {'KeyWord': a['n'], 'MatchType': 'Substring'}})
         n0 = nm(a['n'])
-        cand = [p for r in ((j or {}).get('Results') or []) for p in (r.get('Products') or [])]
-        for p in cand:
-            if nm(p.get('Title')) == n0:
-                pid = p.get('ProductId'); break
-        if not pid:
-            for p in cand:
-                t = nm(p.get('Title'))
-                if t.startswith(n0) and len(t) - len(n0) <= 14:
-                    pid = p.get('ProductId'); break
+        cand = [(nm(d.get('PackageName')), d.get('PackageIdentifier')) for d in ((j or {}).get('Data') or [])]
+        cand = [c for c in cand if re.match(r'^[A-Z0-9]{12}$', c[1] or '')]
+        pid = next((p for t, p in cand if t == n0), None) or next(
+            (p for t, p in cand if t.startswith(n0) and len(t) - len(n0) <= 14), None)
     if not pid:
         return None
-    d = get('https://displaycatalog.mp.microsoft.com/v7.0/products?' + urllib.parse.urlencode(
-        {'bigIds': pid, 'market': 'US', 'languages': 'en-US'}))
-    out = []
-    for p in (d or {}).get('Products') or []:
-        for lp in p.get('LocalizedProperties') or []:
-            F.setdefault('msstore', {'dezvoltator': lp.get('PublisherName'), 'descriere': (lp.get('ProductDescription') or '')[:2000]})
-            for im in lp.get('Images') or []:
-                if im.get('ImagePurpose') == 'Screenshot' and im.get('Width', 0) >= MINW:
-                    u = im.get('Uri', '')
-                    out.append({'u': ('https:' + u) if u.startswith('//') else u, 'w': im['Width'], 'h': im.get('Height')})
+    p = (get(MSE + 'products/%s?market=US&locale=en-US&deviceFamily=Windows.Desktop' % pid) or {}).get('Payload') or {}
+    if p.get('PublisherName'):
+        F.setdefault('msstore', {'dezvoltator': p.get('PublisherName'), 'descriere': (p.get('Description') or '')[:2000]})
+    out = [{'u': im['Url'], 'w': im.get('Width'), 'h': im.get('Height')} for im in p.get('Images') or []
+           if im.get('ImageType') == 'screenshot' and (im.get('Width') or 0) >= MINW and im.get('Url', '').startswith('https://')]
     return out[:4] or None
 
 
@@ -365,12 +386,15 @@ def main():
     OLD = {r['i']: r for r in json.load(open(pc))} if os.path.exists(pc) else {}
     FACTS = json.load(open(pf)) if os.path.exists(pf) else {}
     byid = {a['i']: a for a in apps}
+    for r in OLD.values():
+        if r['src'] == 'appstore':
+            r['shots'] = [apple_big(x['u']) or x for x in r['shots']]
     # de refăcut: aplicații noi și capturi App Store de iPhone la aplicații de Mac
     todo = [a for a in apps if a['i'] not in OLD or a['i'] not in FACTS or (
         OLD[a['i']]['src'] == 'appstore' and 'm' in a.get('o', '') and OLD[a['i']]['shots'] and
         OLD[a['i']]['shots'][0]['w'] < OLD[a['i']]['shots'][0]['h']) or (
         OLD[a['i']]['src'] == 'wikipedia' and OLD[a['i']].get('wv') != 2) or (
-        OLD[a['i']]['src'] in ('site', 'og') and OLD[a['i']].get('rv') != 4)]
+        OLD[a['i']]['src'] in ('site', 'og') and OLD[a['i']].get('rv') != 5)]
     if args.max_new:
         todo = todo[:args.max_new]
     print('de verificat: %d din %d' % (len(todo), len(apps)), flush=True)
@@ -381,7 +405,7 @@ def main():
         with lock:
             old = OLD.get(a['i'])
             if r['src'] == 'site':
-                r['rv'] = 4
+                r['rv'] = 5
             if r['src'] == 'wikipedia':
                 r['wv'] = 2
             OLD[a['i']] = r
