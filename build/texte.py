@@ -38,8 +38,15 @@ def ask(model, facts, token):
     rq = urllib.request.Request(API, data=json.dumps(body).encode(), method='POST', headers={
         'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'Accept': 'application/json'})
     with urllib.request.urlopen(rq, timeout=120) as r:
-        j = json.loads(r.read())
-    return json.loads(j['choices'][0]['message']['content'])
+        raw = r.read().decode('utf-8', 'replace')
+    try:
+        c = json.loads(raw)['choices'][0]['message']['content']
+    except Exception:
+        raise ValueError('răspuns API neașteptat: ' + raw[:300])
+    m = re.search(r'\{.*\}', c or '', re.S)
+    if not m:
+        raise ValueError('fără JSON în răspuns: ' + (c or '')[:300])
+    return json.loads(m.group(0))
 
 
 def check(t, name):
