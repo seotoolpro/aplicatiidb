@@ -195,13 +195,14 @@
       '<p class="lead">' + esc(a.d) + '</p><div class="tags">' + pretTag(a.p) + (a.oss ? '<span class="tag oss">Open-source</span>' : '') + osn.map(function (x) { return '<span class="tag">' + x + '</span>'; }).join('') + '</div>' +
       '<div class="acts"><a class="btn p" href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + SVG.ext + 'Descarcă de pe site-ul oficial</a><a class="btn" href="' + altUrl(a.i) + '">' + SVG.alt + 'Alternative</a><button class="btn js-share" type="button" aria-label="Distribuie">' + SVG.shr + '</button></div>' +
       '<p class="note">Linkul duce pe ' + esc(dom) + '. AplicatiiDB nu găzduiește fișiere: descarci mereu versiunea originală, direct de la producător.</p></section>' +
-      adHtml('app') +
+      MEDIA_PH + adHtml('app') +
       (cm.length ? '<section class="box"><h2>Instalare rapidă din linia de comandă</h2><div class="inst">' + cm.map(function (x) { return '<div class="cmd"><span>' + x[0] + '</span><code>' + esc(x[1]) + '</code><button type="button" data-copy="' + esc(x[1]) + '">Copiază</button></div>'; }).join('') + '</div><p class="note">Opțional, pentru utilizatori avansați: winget (Windows), Homebrew (Mac) și Flatpak (Linux) instalează și actualizează aplicația automat.</p></section>' : '') +
+      faqBox(a, cm, dom, rel) +
       '</div><aside class="side"><section class="box"><h2>Pe scurt</h2><dl class="facts">' +
       '<div><dt>Preț</dt><dd>' + PRET[a.p] + '</dd></div><div><dt>Categorie</dt><dd><a href="' + exUrl({ cat: a.c }) + '">' + esc(c.n) + '</a></dd></div>' +
       (a.v ? '<div><dt>Versiune (Mac)</dt><dd>' + esc(a.v) + '</dd></div>' : '') +
-      '<div><dt>Licență</dt><dd>' + (a.oss ? 'Open-source' : a.p === 'g' ? 'Gratuită' : a.p === 'f' ? 'Gratuită, cu funcții plătite' : 'Comercială') + '</dd></div>' +
-      '<div><dt>Site oficial</dt><dd><a href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + esc(dom) + '</a></dd></div></dl>' +
+      '<div><dt>Licență</dt><dd class="js-lic">' + (a.oss ? 'Open-source' : a.p === 'g' ? 'Gratuită' : a.p === 'f' ? 'Gratuită, cu funcții plătite' : 'Comercială') + '</dd></div>' +
+      '<div><dt>Site oficial</dt><dd><a href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + esc(dom) + '</a></dd></div><div class="js-dev" hidden></div></dl>' +
       '<div class="osl" style="margin-top:14px">' + a.o.split('').map(function (x) { return '<span>' + SVG[x] + OSN[x] + '</span>'; }).join('') + '</div></section>' +
       adHtml('lateral') +
       (own.length ? '<section class="box"><h2>Pe Mac? Încearcă și</h2>' + own.map(function (o) { return '<a class="ac" style="margin-top:10px" href="' + o.u + '" rel="noopener"><div><b>' + esc(o.n) + '</b><small>' + esc(o.d) + '</small></div></a>'; }).join('') + '</section>' : '') +
@@ -210,6 +211,94 @@
     );
     ld({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.n, description: a.d, applicationCategory: c.n, operatingSystem: osn.join(', '), url: location.href, sameAs: a.s, offers: { '@type': 'Offer', price: a.p === 'g' ? '0' : undefined, priceCurrency: 'EUR' } });
     if (a.p !== 'g') delete document.head.lastChild;
+    faqLd(a, cm, dom, rel);
+    loadMedia(a.i, a.n);
+  }
+
+
+  /* ---------- capturi + texte (ramura media de pe jsDelivr) ---------- */
+  var MEDIA = ['https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@media/', 'https://fastly.jsdelivr.net/gh/seotoolpro/aplicatiidb@media/'];
+  var MEDIA_PH = '<div class="js-media"><section class="box gal is-load" aria-hidden="true"><div class="gal-m"></div></section></div>';
+  var SRCN = { flathub: 'Flathub', wikipedia: 'Wikimedia Commons', appstore: 'App Store', msstore: 'Microsoft Store', snap: 'Snapcraft', site: 'site-ul oficial', og: 'site-ul oficial' };
+  var ICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  function getJSON(path, k, cb) {
+    var x = new XMLHttpRequest(), done = false, t = setTimeout(function () { if (!done) { done = true; x.abort(); next(); } }, 5000);
+    function next() { if (k + 1 < MEDIA.length) getJSON(path, k + 1, cb); else cb(null); }
+    x.open('GET', MEDIA[k] + path + (window.__ADBQ || ''));
+    x.onload = function () { if (done) return; done = true; clearTimeout(t); var j = null; if (x.status === 200) { try { j = JSON.parse(x.responseText); } catch (e) {} } if (j) cb(j, MEDIA[k]); else next(); };
+    x.onerror = function () { if (done) return; done = true; clearTimeout(t); next(); };
+    x.send();
+  }
+  function loadMedia(fid, name) {
+    var box = $('.js-media');
+    if (!box) return;
+    getJSON('a/' + fid + '.json', 0, function (m, base) {
+      if (!box.isConnected) return;
+      if (!m) { box.innerHTML = ''; return; }
+      var shots = (m.s || []).map(function (x) { return { u: /^https?:/.test(x.u) ? x.u : base + x.u, w: x.w, h: x.h }; }), h = '';
+      if (shots.length) {
+        h += '<section class="box gal"><h2>Cum arată ' + esc(name) + '</h2><button class="gal-m" type="button" data-i="0" aria-label="Mărește captura"><img src="' + esc(shots[0].u) + '" alt="Captură de ecran ' + esc(name) + '" referrerpolicy="no-referrer"' + (shots[0].w ? ' width="' + shots[0].w + '" height="' + shots[0].h + '"' : '') + '></button>' +
+          (shots.length > 1 ? '<div class="gal-t">' + shots.map(function (x, k) { return '<button type="button" data-i="' + k + '"' + (k ? '' : ' class="on"') + ' aria-label="Captura ' + (k + 1) + '"><img src="' + esc(x.u) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></button>'; }).join('') + '</div>' : '') +
+          '<p class="note">' + (m.src === 'site' || m.src === 'og' ? 'Imagine de pe site-ul oficial ' + esc(name) + '.' : 'Capturi: ' + (m.credit ? '<a href="' + esc(m.credit) + '" target="_blank" rel="noopener nofollow">' + SRCN[m.src] + '</a>' : SRCN[m.src] || '') + '.') + '</p></section>';
+      }
+      var t = m.t;
+      if (t) {
+        h += '<section class="box prose"><h2>Despre ' + esc(name) + '</h2>' + t.despre.split(/\n\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+          '<h3>Funcții principale</h3><ul class="ticks">' + t.functii.map(function (x) { return '<li>' + ICK + '<span>' + esc(x) + '</span></li>'; }).join('') + '</ul>' +
+          '<h3>Pentru cine este potrivită</h3><p>' + esc(t.pentru) + '</p></section>' +
+          '<section class="box"><div class="pc"><div class="pc-a"><h3>Avantaje</h3><ul>' + t.avantaje.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
+          (t.dezavantaje && t.dezavantaje.length ? '<div class="pc-d"><h3>Dezavantaje</h3><ul>' + t.dezavantaje.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' : '') + '</div></section>';
+      }
+      box.innerHTML = h;
+      var dv = $('.js-dev');
+      if (dv && m.dev) { dv.outerHTML = (m.dev ? '<div><dt>Dezvoltator</dt><dd>' + esc(m.dev) + '</dd></div>' : '') + ''; }
+      var li = $('.js-lic');
+      if (li && m.lic && !/^Proprietar/.test(m.lic) && m.lic.length < 30) li.textContent += ' (' + m.lic + ')';
+      if (shots.length) {
+        ld({ '@context': 'https://schema.org', '@type': 'ImageGallery', name: 'Capturi ' + name, image: shots.map(function (x) { return x.u; }) });
+        box.addEventListener('click', function (e) {
+          var b = e.target.closest('button[data-i]');
+          if (!b) return;
+          var k = +b.getAttribute('data-i');
+          if (b.classList.contains('gal-m')) return lightbox(shots, k, name);
+          var mi = $('.gal-m img', box); mi.src = shots[k].u; mi.removeAttribute('width'); mi.removeAttribute('height');
+          $('.gal-m', box).setAttribute('data-i', k);
+          $$('.gal-t button', box).forEach(function (x, j) { x.classList.toggle('on', j === k); });
+        });
+      }
+    });
+  }
+  function lightbox(shots, k, name) {
+    var o = document.createElement('div');
+    o.className = 'lb';
+    o.setAttribute('role', 'dialog');
+    o.setAttribute('aria-label', 'Capturi ' + name);
+    o.innerHTML = '<img alt="" referrerpolicy="no-referrer"><button class="lb-x" type="button" aria-label="Închide">✕</button>' + (shots.length > 1 ? '<button class="lb-p" type="button" aria-label="Înapoi">‹</button><button class="lb-n" type="button" aria-label="Înainte">›</button><span class="lb-c"></span>' : '');
+    function show() { $('img', o).src = shots[k].u; $('img', o).alt = 'Captură ' + (k + 1) + ' ' + name; var c = $('.lb-c', o); if (c) c.textContent = (k + 1) + ' / ' + shots.length; }
+    function go(d) { k = (k + d + shots.length) % shots.length; show(); }
+    function close() { o.remove(); document.removeEventListener('keydown', key); document.documentElement.style.overflow = ''; }
+    function key(e) { if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); }
+    o.addEventListener('click', function (e) { if (e.target.closest('.lb-p')) go(-1); else if (e.target.closest('.lb-n')) go(1); else if (e.target === o || e.target.closest('.lb-x')) close(); });
+    document.addEventListener('keydown', key);
+    document.documentElement.style.overflow = 'hidden';
+    document.body.appendChild(o);
+    show();
+    $('.lb-x', o).focus();
+  }
+  function faqItems(a, cm, dom, rel) {
+    var osn = a.o.split('').map(function (x) { return OSN[x]; }), fr = rel.filter(free).slice(0, 3).map(function (x) { return x.n; }), q = [];
+    q.push(['Este ' + a.n + ' gratuit?', a.p === 'g' ? 'Da, ' + a.n + ' este gratuit' + (a.oss ? ' și open-source: codul sursă este public' : '') + '.' : a.p === 'f' ? a.n + ' are o variantă gratuită, iar unele funcții sunt disponibile doar contra cost.' : 'Nu, ' + a.n + ' este o aplicație cu plată.' + (fr.length ? ' Alternative gratuite: ' + fr.join(', ') + '.' : '')]);
+    q.push(['Pe ce sisteme funcționează ' + a.n + '?', a.n + ' este disponibil pentru ' + osn.join(', ') + '.']);
+    q.push(['De unde descarc ' + a.n + '?', 'Descarcă ' + a.n + ' doar de pe site-ul oficial, ' + dom + '. AplicatiiDB nu găzduiește fișiere, ci te trimite direct la producător.' + (cm.length ? ' Utilizatorii avansați îl pot instala și din linia de comandă, cu ' + cm.map(function (x) { return x[1].split(' ')[0]; }).join(', ') + '.' : '')]);
+    if (rel.length) q.push(['Ce alternative are ' + a.n + '?', 'Printre alternative se numără ' + rel.slice(0, 4).map(function (x) { return x.n; }).join(', ') + '.' + (fr.length ? ' Gratuite: ' + fr.join(', ') + '.' : '')]);
+    q.push(['Este sigur să instalez ' + a.n + '?', 'Da, dacă îl descarci de pe site-ul oficial al producătorului și îl ții actualizat. Evită site-urile care oferă versiuni modificate sau „crăcuite”.']);
+    return q;
+  }
+  function faqBox(a, cm, dom, rel) {
+    return '<section class="box faq"><h2>Întrebări frecvente</h2>' + faqItems(a, cm, dom, rel).map(function (x, k) { return '<details' + (k ? '' : ' open') + '><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join('') + '</section>';
+  }
+  function faqLd(a, cm, dom, rel) {
+    ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems(a, cm, dom, rel).map(function (x) { return { '@type': 'Question', name: x[0], acceptedAnswer: { '@type': 'Answer', text: x[1] } }; }) });
   }
 
   /* ---------- alternative ---------- */
@@ -335,9 +424,10 @@
       '<div class="th"><div style="min-width:0;display:flex;flex-direction:column;gap:18px"><section class="box"><div class="tt">' + logo(a, 'xl') + '<div><h1>' + esc(a.n) + '</h1><p>' + esc(a.f) + ' · ' + esc(c.n) + '</p></div></div>' +
       '<p class="lead">' + esc(a.d) + '</p><div class="tags">' + pretTag(a.p) + (a.ro ? '<span class="tag ro">Știe română</span>' : '<span class="tag">Doar în engleză</span>') + '</div>' +
       '<div class="acts"><a class="btn p" href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + SVG.ext + 'Deschide ' + esc(a.n) + '</a><button class="btn js-share" type="button" aria-label="Distribuie">' + SVG.shr + '</button></div>' +
-      '<p class="note">Linkul duce pe ' + esc(dom) + ', site-ul oficial.</p></section>' + adHtml('app') + '</div>' +
+      '<p class="note">Linkul duce pe ' + esc(dom) + ', site-ul oficial.</p></section>' + MEDIA_PH + adHtml('app') + '</div>' +
       '<aside class="side"><section class="box"><h2>Pe scurt</h2><dl class="facts"><div><dt>Firmă</dt><dd>' + esc(a.f) + '</dd></div><div><dt>Preț</dt><dd>' + PRET[a.p] + '</dd></div><div><dt>Limba română</dt><dd>' + (a.ro ? 'Da' : 'Nu') + '</dd></div><div><dt>Potrivit pentru</dt><dd>' + pentru.join(', ') + '</dd></div><div><dt>Site</dt><dd><a href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + esc(dom) + '</a></dd></div></dl></section>' + adHtml('lateral') + '</aside></div></div>' +
       sec('Alternative la ' + esc(a.n), 'Alte unelte AI din categoria ' + esc(c.n.toLowerCase()), ['Toate', aiListUrl({ cat: a.c })], grid(rel, aiCard)));
+    loadMedia('ai-' + a.i, a.n);
   }
 
   function notFound(t, s) {
