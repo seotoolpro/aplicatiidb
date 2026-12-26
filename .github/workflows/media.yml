@@ -80,8 +80,12 @@ jobs:
           git config user.name "seotoolpro"; git config user.email "seotoolpro@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "Nicio schimbare."; exit 0; fi
+          CH=$(git diff --cached --name-only | grep -E '^(a|shots)/' || true)
           git commit -qm "Capturi și texte $(date -u +%Y-%m-%d)"
           git push --quiet origin media
+          # golește cache-ul jsDelivr pentru fișierele schimbate
+          for f in $CH; do curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@media/$f"; sleep 0.15; done
+          echo "cache golit pentru $(echo "$CH" | grep -c . ) fișiere"
 
       - name: Texte în română (Gemini)
         continue-on-error: true
@@ -101,5 +105,9 @@ jobs:
           git config user.name "seotoolpro"; git config user.email "seotoolpro@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "Nicio schimbare."; exit 0; fi
+          CH=$(git diff --cached --name-only | grep -E '^(a|shots)/' || true)
           git commit -qm "Capturi și texte $(date -u +%Y-%m-%d)"
           git push --quiet origin media
+          # golește cache-ul jsDelivr pentru fișierele schimbate
+          for f in $CH; do curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@media/$f"; sleep 0.15; done
+          echo "cache golit pentru $(echo "$CH" | grep -c . ) fișiere"
