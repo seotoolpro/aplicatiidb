@@ -1,0 +1,178 @@
+{
+ "vlc": {
+  "despre": "VLC media player este un player multimedia gratuit și open source, dezvoltat de VideoLAN, disponibil pentru Windows, Mac, Linux, Android și iPhone sau iPad. Aplicația rezolvă problema compatibilității dintre diverse formate media, permițând redarea majorității fișierelor audio și video fără a fi necesară instalarea unor pachete suplimentare de codecuri. Utilizatorii nu mai trebuie să caute pluginuri dedicate pentru formate mai puțin obișnuite, deoarece programul integrează direct bibliotecile necesare de decodare.\n\nModul de utilizare este intuitiv și rapid. Poți deschide direct fișiere stocate pe dispozitiv, discuri precum DVD-uri, CD-uri audio sau VCD-uri, fluxuri transmise prin rețea ori imagini de la camere web. Pe lângă redarea clasică, VLC poate fi utilizat pentru transcodarea fișierelor multimedia în alte formate și funcționează inclusiv ca server de streaming prin rețele locale sau pe internet, totul fără reclame sau urmărirea activității utilizatorului.",
+  "functii": [
+   "Redă majoritatea fișierelor video și audio fără pachete suplimentare de codecuri.",
+   "Permite rularea conținutului de pe DVD-uri, CD-uri audio și VCD-uri.",
+   "Poate recepționa și transmite fluxuri media prin diverse protocoale de streaming.",
+   "Oferă opțiuni de transcodare a fișierelor multimedia în alte formate.",
+   "Permite redarea semnalului video provenit de la camere web și dispozitive externe."
+  ],
+  "pentru": "Aplicația este potrivită pentru oricine dorește să vizioneze clipuri sau să asculte muzică fără grija formatelor incompatibile. De asemenea, se adresează utilizatorilor care au nevoie de redare de pe discuri optice sau streaming în rețea.",
+  "avantaje": [
+   "Complet gratuit, open source și fără reclame sau urmărirea utilizatorilor.",
+   "Include codecuri integrate pentru majoritatea formatelor video și audio populare.",
+   "Disponibil pe multiple sisteme de operare pentru calculatoare și dispozitive mobile."
+  ],
+  "dezavantaje": []
+ },
+ "gimp": {
+  "despre": "GIMP (GNU Image Manipulation Program) este un editor foto și de grafică raster gratuit și open-source, dezvoltat de o comunitate de voluntari. Programul rezolvă nevoia de prelucrare avansată a imaginilor fără costuri de licență, fiind o alternativă la soluțiile comerciale precum Photoshop. Utilizatorii pot retușa fotografii, pot crea compoziții vizuale complexe și pot converti fișiere între diverse formate grafice pe sistemele de operare Windows, Mac și Linux.\n\nÎn utilizarea de zi cu zi, GIMP pune la dispoziție instrumente bazate pe straturi, măști și filtre pentru ajustarea detaliată a fiecărui element vizual. Aplicația permite realizarea de retușuri de calitate, pictură sau desen liber și compoziții grafice elaborate. Totodată, sarcinile complexe pot fi automatizate prin scripturi avansate, iar programul suportă procesarea în serie și conversia rapidă a imaginilor. În plus, capacitățile sale pot fi extinse cu ușurință prin adăugarea de extensii și pluginuri externe.",
+  "functii": [
+   "Permite editarea avansată a imaginilor folosind straturi, măști și filtre variate.",
+   "Oferă instrumente pentru retușarea fotografiilor și realizarea de compoziții grafice.",
+   "Convertește fișiere între diferite formate grafice.",
+   "Suportă automatizarea sarcinilor prin scripturi și procesarea imaginilor în serie.",
+   "Permite extinderea capacităților prin instalarea de pluginuri și extensii externe.",
+   "Include unelte pentru pictură și desen liber pe grafică raster."
+  ],
+  "pentru": "GIMP este potrivit pentru fotografi, graficieni și creatori de conținut care au nevoie de un editor foto complet, fără costuri de licență.",
+  "avantaje": [
+   "Este complet gratuit și open-source sub licență GPL.",
+   "Funcționează pe sistemele de operare Windows, Mac și Linux.",
+   "Poate fi extins prin pluginuri și automatizat prin scripturi."
+  ],
+  "dezavantaje": [
+   "Nu este disponibil pe platforme mobile precum Android sau iOS.",
+   "Nu este un program proiectat special pentru desen artistic."
+  ]
+ },
+ "chrome": {
+  "despre": "Google Chrome este un browser web dezvoltat de Google, creat pentru navigarea rapidă și sigură pe internet. Aplicația oferă o interfață minimalistă și permite utilizatorilor să exploreze pagini web, să caute informații și să acceseze diverse servicii online. Lansat inițial pentru Windows, programul a fost extins ulterior pentru a funcționa pe calculatoare și dispozitive mobile, devenind o unealtă centrală pentru activitățile zilnice pe rețea.\n\nUtilizarea aplicației este simplă și intuitivă, punând la dispoziție o bară de adrese pentru căutări directe și navigare către site-urile dorite. Prin intermediul contului Google, utilizatorii își pot sincroniza datele de navigare între toate dispozitivele pe care lucrează. De asemenea, Chrome poate fi personalizat cu ușurință folosind numeroase extensii disponibile, oferind o experiență adaptată preferințelor fiecăruia, fie că este vorba despre muncă, studiu sau divertisment.",
+  "functii": [
+   "Navigarea pe pagini web printr-o interfață minimalistă și simplu de utilizat.",
+   "Sincronizarea datelor de navigare prin intermediul contului Google.",
+   "Personalizarea experienței de utilizare prin instalarea de mii de extensii.",
+   "Căutarea rapidă și directă a informațiilor pe internet.",
+   "Rularea aplicațiilor web pe diverse sisteme de operare.",
+   "Compatibilitatea cu extensiile bazate pe specificația Manifest V3."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor care doresc un browser rapid pentru utilizare zilnică și sincronizare ușoară între calculatoare și dispozitive mobile. Este potrivită și pentru utilizatorii care au nevoie de personalizare prin extensii.",
+  "avantaje": [
+   "Este disponibil gratuit pe principalele platforme desktop și mobile.",
+   "Permite sincronizarea datelor între dispozitive prin contul Google.",
+   "Oferă posibilitatea de personalizare prin mii de extensii."
+  ],
+  "dezavantaje": [
+   "Aplicația este distribuită sub licență proprietară și nu este open-source.",
+   "Versiunea pentru iOS nu folosește motorul de randare Blink utilizat pe celelalte platforme."
+  ]
+ },
+ "obsidian": {
+  "despre": "Obsidian este o aplicație de birou dedicată gestionării cunoștințelor și luării de notițe în format text simplu Markdown, salvate direct într-un dosar local de pe dispozitiv. Programul rezolvă problema organizării ideilor răsfirate și a documentării complexe prin stabilirea de conexiuni logice și legături bidirecționale între pagini. În acest fel, informațiile nu rămân izolate în fișiere separate, ci formează o rețea accesibilă de notițe interconectate.\n\nUtilizatorii își redactează textele folosind standardele CommonMark sau GitHub Flavored Markdown, având posibilitatea de a insera etichete, note de subsol, diagrame mermaid și formule matematice LaTeX. Navigarea și explorarea bazei de cunoștințe se realizează fluent prin intermediul vizualizării interactive a grafului de idei sau cu ajutorul legăturilor interne. Capacitățile aplicației pot fi extinse cu ușurință prin sistemul integrat de pluginuri, fără a fi obligatorie crearea unui cont pentru utilizarea de bază.",
+  "functii": [
+   "Salvează notițele local în fișiere text simplu în format Markdown.",
+   "Oferă o vizualizare interactivă sub formă de grafic pentru explorarea legăturilor.",
+   "Permite crearea de legături bidirecționale și inserarea de fișiere externe.",
+   "Include suport pentru expresii matematice LaTeX, diagrame mermaid și etichete.",
+   "Permite extinderea funcționalităților printr-un sistem cu peste douăzeci de pluginuri.",
+   "Suportă standardele de redactare CommonMark și GitHub Flavored Markdown."
+  ],
+  "pentru": "Aplicația este potrivită pentru persoanele care doresc să își organizeze notițele, documentațiile sau bazele personale de cunoștințe pe propriul calculator.",
+  "avantaje": [
+   "Datele sunt salvate local în fișiere text simplu ușor accesibile.",
+   "Utilizarea de bază este gratuită pentru uz personal și comercial.",
+   "Conexiunile dintre idei pot fi vizualizate într-un grafic interactiv."
+  ],
+  "dezavantaje": [
+   "Nu este disponibilă ca aplicație web.",
+   "Serviciile pentru sincronizare și publicare online sunt oferite contra cost."
+  ]
+ },
+ "discord": {
+  "despre": "Discord este o platformă gratuită de comunicare ce reunește apelurile vocale, apelurile video și schimbul de mesaje text într-un singur loc. Creată inițial pentru pasionații de jocuri video, aplicația rezolvă nevoia de comunicare directă și organizată în cadrul unor grupuri de prieteni, cluburi școlare sau comunități de mari dimensiuni. Utilizatorii se pot conecta între ei prin mesaje directe individuale, conversații de grup restrânse sau prin alăturarea la servere tematice accesibile pe bază de invitație.\n\nÎn cadrul fiecărui server, discuțiile sunt structurate pe canale de text și canale de voce dedicate. Utilizatorii pot intra oricând într-un canal audio pentru a discuta fără a iniția un apel clasic, având și posibilitatea de a transmite fluxuri video în direct sau de a partaja ecranul în timp real. De asemenea, Discord include unelte de moderare pentru administratori, permițând stabilirea de permisiuni specifice pentru fiecare membru. Serviciul rulează pe calculatoare cu Windows, Mac și Linux, pe dispozitive mobile Android și iOS, precum și direct în browserul web.",
+  "functii": [
+   "Comunicare prin mesaje scrise, apeluri vocale și transmisiuni video.",
+   "Organizarea discuțiilor pe servere structurate în canale tematice text și audio.",
+   "Conectare vocală instantanee prin simpla accesare a unui canal audio disponibil.",
+   "Partajarea ecranului și transmiterea de conținut video în timp real către prieteni.",
+   "Conversații private directe sau în grupuri de până la zece persoane.",
+   "Instrumente de moderare și atribuire de drepturi de acces personalizate membrilor."
+  ],
+  "pentru": "Discord se potrivește comunităților de orice dimensiune, gamerilor, cluburilor școlare și echipelor care au nevoie de un spațiu comun pentru a vorbi și a colabora zilnic.",
+  "avantaje": [
+   "Accesibil pe numeroase sisteme de operare și direct în browser",
+   "Canale vocale deschise în care se poate intra fără a apela",
+   "Utilizare gratuită pentru apeluri, chat și partajare de ecran"
+  ],
+  "dezavantaje": [
+   "Aplicația nu este open source, având o licență proprietară",
+   "Versiunea Flatpak rulează izolat și limitează funcții precum Game Activity sau Rich Presence"
+  ]
+ },
+ "libreoffice": {
+  "despre": "LibreOffice este o suită de birou gratuită și open source, dezvoltată de The Document Foundation pentru sistemele de operare Windows, Mac și Linux. Aplicația oferă o alternativă completă pentru pachetele de productivitate comerciale, rezolvând nevoia de a crea și edita documente fără costuri de licențiere. Aceasta include programe dedicate pentru diverse activități de birou, cum ar fi procesarea de text prin Writer, calculul tabelar prin Calc și crearea de prezentări prin Impress.\n\nPe lângă sarcinile clasice de birou, suita pune la dispoziție instrumente pentru grafică vectorială în Draw, gestionarea bazelor de date în Base și redactarea formulelor prin Math. Utilizatorii pot deschide, edita și salva fișiere într-o gamă largă de formate, inclusiv formatul OpenDocument și formatele compatibile cu Microsoft Word sau Excel. Interfața curată permite organizarea rapidă a proiectelor personale sau profesionale, facilitând partajarea documentelor cu alți utilizatori fără griji legate de compatibilitate.",
+  "functii": [
+   "Writer permite redactarea și formatarea avansată a documentelor de text.",
+   "Calc oferă foi de calcul tabelar pentru analize și prelucrarea datelor numerice.",
+   "Impress ajută la crearea și susținerea de prezentări vizuale interactive.",
+   "Draw include unelte pentru realizarea de diagrame și grafică vectorială.",
+   "Base gestionează baze de date pentru stocarea și organizarea informațiilor.",
+   "Math facilitează scrierea și editarea formulelor matematice complexe în documente."
+  ],
+  "pentru": "LibreOffice se potrivește utilizatorilor individuali, elevilor și profesioniștilor care au nevoie de o suită completă de birou pe calculator.",
+  "avantaje": [
+   "Este complet gratuită și open source sub licența MPL-2.0.",
+   "Asigură compatibilitate cu formatele Microsoft Office și OpenDocument.",
+   "Include șase aplicații diferite pentru documente, tabele, prezentări, baze de date și grafică."
+  ],
+  "dezavantaje": [
+   "Nu oferă versiuni oficiale dezvoltate direct pentru Android sau iOS.",
+   "Suportul tehnic pentru companii nu este oferit direct de fundație, necesitând parteneri externi."
+  ]
+ },
+ "audacity": {
+  "despre": "Audacity este un editor și înregistrator audio digital multi-track, gratuit și open source, disponibil pentru sistemele de operare Windows, Mac și Linux. Aplicația rezolvă problema prelucrării sunetului fără a necesita soluții comerciale costisitoare, oferind utilizatorilor posibilitatea de a înregistra semnal live, de a curăța zgomotul de fond și de a îmbunătăți calitatea pieselor audio sau a podcasturilor. De asemenea, facilitează digitalizarea înregistrărilor vechi de pe casete și discuri.\n\nÎn linii mari, programul permite importarea fișierelor sonore în diverse formate populare, cum ar fi WAV, MP3 sau FLAC, pentru a fi tăiate, mixate sau suprapuse pe mai multe piste. Utilizatorii pot regla viteza, pot modifica tonul și pot aplica o varietate de efecte sonore sau analize de frecvență prin vizualizarea spectrogramelor. În plus, Audacity suportă module externe precum pluginurile VST3 sau Nyquist, ceea ce permite extinderea capacităților de editare și exportul facil al proiectelor finalizate.",
+  "functii": [
+   "Înregistrează semnal audio live și convertește casete vechi în format digital.",
+   "Editează și combină fișiere audio precum WAV, MP3, FLAC și Ogg Vorbis.",
+   "Permite tăierea, copierea, lipirea și mixarea sunetelor pe piste multiple.",
+   "Modifică viteza și tonul înregistrărilor și aplică diverse efecte audio.",
+   "Curăță zgomotul nedorit și vizualizează frecvențele sonore în modul spectrogramă.",
+   "Suportă pluginuri terțe precum VST3, Nyquist și analizatori științifici Vamp."
+  ],
+  "pentru": "Audacity este potrivit pentru realizatorii de podcasturi, creatorii de muzică și oricine dorește să înregistreze sau să editeze sunet rapid și fără costuri.",
+  "avantaje": [
+   "Este complet gratuit și open source, fără costuri de utilizare.",
+   "Funcționează pe marile sisteme de operare pentru calculatoare.",
+   "Suportă o gamă extinsă de formate audio și pluginuri VST3."
+  ],
+  "dezavantaje": []
+ },
+ "obs": {
+  "despre": "OBS Studio este o aplicație gratuită și open source destinată capturii de ecran, înregistrării video și transmisiilor live pe platforme precum YouTube și Twitch. Programul rezolvă nevoia utilizatorilor de a transmite sau înregistra conținut video direct de pe computer, oferind un control complet asupra surselor audio și video. Software-ul este compatibil cu sistemele de operare Windows, Mac și Linux.\n\nPentru a folosi aplicația, poți crea scene personalizate care combină imagini, ferestre de browser, camere web, text și plăci de captură. Trecerea între scene se realizează fluid prin tranziții configurabile, iar modul Studio îți permite să previzualizezi conținutul înainte de a-l trimite în direct către public. De asemenea, interfața modulară de tip Dock îți dă libertatea de a rearanja panourile de lucru exact așa cum dorești, iar mixerul audio integrat include filtre utile pentru reducerea zgomotului și suport pentru pluginuri VST.",
+  "functii": [
+   "Permite captarea și mixarea în timp real a surselor video și audio multiple.",
+   "Oferă posibilitatea de a comuta între un număr nelimitat de scene personalizate.",
+   "Include un mixer audio cu filtre de zgomot și suport pentru pluginuri VST.",
+   "Modul Studio permite previzualizarea scenelor înainte de transmiterea lor în direct.",
+   "Interfața modulară de tip Dock permite rearanjarea liberă a panourilor de lucru.",
+   "Opțiunea Multiview ajută la monitorizarea simultană a până la opt scene diferite."
+  ],
+  "pentru": "Aplicația se adresează celor care doresc să transmită live pe platforme video sau să realizeze înregistrări de ecran. Este potrivită pentru creatori de conținut care au nevoie de producții video cu multiple surse.",
+  "avantaje": [
+   "Complet gratuită și cu cod sursă deschis sub licență GPL.",
+   "Disponibilă pe sistemele de operare Windows, Mac și Linux.",
+   "Flexibilitate ridicată prin personalizarea scenelor și a interfeței modulare."
+  ],
+  "dezavantaje": []
+ },
+ "blender": {
+  "despre": "Blender este o suită completă și gratuită de creație 3D, dezvoltată ca proiect open source de către Blender Foundation și o comunitate internațională de creatori. Aplicația rezolvă nevoia unui pachet software complet pentru generarea de conținut vizual digital pe sistemele Windows, Mac și Linux. În loc să utilizeze aplicații separate pentru fiecare etapă a producției, utilizatorii beneficiază de un flux integrat de lucru, adaptat atât pentru imagini statice, cât și pentru animații sau efecte vizuale complexe.\n\nÎn linii mari, programul acoperă întregul proces de producție tridimensională, de la modelare, sculptură digitală și configurare de schelete, până la simulări, randare și compoziție grafică. De asemenea, interfața grafică unificată bazată pe OpenGL permite realizarea de animații 2D, urmărire a mișcării și editare video. Blender rulează având cerințe relativ reduse de memorie și spațiu pe disc, oferind o experiență constantă pe diverse platforme.",
+  "functii": [
+   "Permite modelarea tridimensională și sculptura digitală a obiectelor.",
+   "Oferă instrumente pentru realizarea de animații 3D și animații 2D.",
+   "Include funcții de simulare fizică, randare a scenelor și compoziție grafică.",
+   "Asigură urmărirea mișcării camerei și integrarea efectelor vizuale în cadre.",
+   "Pune la dispoziție un modul integrat pentru editare video completă.",
+   "Dispune de funcționalități pentru crearea de modele destinate imprimării 3D."
+  ],
+  "pentru": "Blender este potrivit pentru artiști individuali, mici studiouri de animație, studenți, cercetători și pasionați de grafică 3D sau efecte vizuale.",
+  "avantaje": [
+   "Este complet gratuit și open source sub licență GPL.",
+   "Integrează întregul flux de creație 3D și editare video într-un singur loc.",
+   "Funcționează pe mai multe platforme, având cerințe relativ reduse de sistem."
+  ],
+  "dezavantaje": []
+ }
+}

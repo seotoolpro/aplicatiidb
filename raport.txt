@@ -1,0 +1,7 @@
+Aplicații verificate: 1406 (în 2945 s)
+  flathub      391  (27.8%)
+  wikipedia    201  (14.3%)
+  appstore     210  (14.9%)
+  msstore       28  (2.0%)
+  snap          15  (1.1%)
+  site         561  (39.9%)
