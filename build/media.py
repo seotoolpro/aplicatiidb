@@ -26,6 +26,11 @@ def dom(u):
     return '.'.join(p[-3:]) if len(p) > 2 and p[-2] in ('co', 'com', 'org') and len(p[-1]) == 2 else '.'.join(p[-2:])
 
 
+def base(u):
+    d = dom(u)
+    return d.split('.')[0] if d else ''
+
+
 def get(url, hdr=None, tries=3, raw=False):
     for k in range(tries):
         try:
@@ -136,14 +141,17 @@ def src_wiki(a, F):
 
 
 def src_appstore(a, F):
-    if not re.search('[mi]', a.get('o', '')):
-        return None
-    for ent in (['macSoftware', 'software'] if 'm' in a['o'] else ['software']):
+    o = a.get('o', '')
+    ents = (['macSoftware', 'software'] if 'm' in o else ['software'])
+    ab = base(a.get('s'))
+    for ent in ents:
         ITUNES.wait()
-        j = get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': ent, 'limit': 8, 'country': 'us'}))
+        j = get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': a['n'], 'entity': ent, 'limit': 10, 'country': 'us'}))
         for r in (j or {}).get('results', []):
-            ok = nm(r.get('trackName', '')).startswith(nm(a['n'])) and (
-                dom(r.get('sellerUrl')) == dom(a.get('s')) or nm(r.get('trackName')) == nm(a['n']))
+            tn, n0 = nm(r.get('trackName', '')), nm(a['n'])
+            same_firm = ab and len(ab) > 2 and base(r.get('sellerUrl')) == ab
+            ok = tn == n0 or (tn.startswith(n0) and (same_firm or dom(r.get('sellerUrl')) == dom(a.get('s')))) or (
+                same_firm and n0 in tn)
             if not ok:
                 continue
             F.setdefault('appstore', {'dezvoltator': r.get('sellerName'), 'descriere': (r.get('description') or '')[:2000],
@@ -165,18 +173,22 @@ def src_appstore(a, F):
 
 
 def src_msstore(a, F):
-    if 'W' not in a.get('o', ''):
+    if not re.search('[Ww]', a.get('o', '')):
         return None
-    j = get('https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?' + urllib.parse.urlencode(
-        {'market': 'US', 'languages': 'en-US', 'query': a['n'], 'productFamilyNames': 'apps'}))
-    pid = None
-    for r in ((j or {}).get('Results') or []):
-        for p in r.get('Products') or []:
-            if nm(p.get('Title')) == nm(a['n']):
-                pid = p.get('ProductId')
-                break
-        if pid:
-            break
+    pid = a['wg'] if re.match(r'^[A-Z0-9]{12}$', a.get('wg') or '') else None
+    if not pid:
+        j = get('https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?' + urllib.parse.urlencode(
+            {'market': 'US', 'languages': 'en-US', 'query': a['n'], 'productFamilyNames': 'apps'}))
+        n0 = nm(a['n'])
+        cand = [p for r in ((j or {}).get('Results') or []) for p in (r.get('Products') or [])]
+        for p in cand:
+            if nm(p.get('Title')) == n0:
+                pid = p.get('ProductId'); break
+        if not pid:
+            for p in cand:
+                t = nm(p.get('Title'))
+                if t.startswith(n0) and len(t) - len(n0) <= 14:
+                    pid = p.get('ProductId'); break
     if not pid:
         return None
     d = get('https://displaycatalog.mp.microsoft.com/v7.0/products?' + urllib.parse.urlencode(
@@ -208,7 +220,61 @@ def src_snap(a, F):
     return None
 
 
-SOURCES = [('flathub', src_flathub), ('wikipedia', src_wiki), ('appstore', src_appstore), ('msstore', src_msstore), ('snap', src_snap)]
+GH = Throttle(0.8)
+
+
+def gh_repo(a, F):
+    for u in [a.get('s') or '', ((F.get('winget') or {}).get('sursa') or '')]:
+        m = re.match(r'https?://(?:www\.)?github\.com/([\w.-]+)/([\w.-]+)', u)
+        if m:
+            return m.group(1), m.group(2).removesuffix('.git')
+    return None
+
+
+def img_size(url):
+    try:
+        from PIL import Image
+        import io
+        b = get(url, {'Accept': 'image/*'}, tries=2, raw=True)
+        if not b or len(b) > 12e6:
+            return 0, 0
+        return Image.open(io.BytesIO(b)).size
+    except Exception:
+        return 0, 0
+
+
+def src_readme(a, F):
+    rp = gh_repo(a, F)
+    if not rp:
+        return None
+    GH.wait()
+    hdr = {'Accept': 'application/vnd.github.raw'}
+    if os.environ.get('GITHUB_TOKEN'):
+        hdr['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
+    meta = get('https://api.github.com/repos/%s/%s/readme' % rp, {k: v for k, v in hdr.items() if k != 'Accept'})
+    if not meta or not meta.get('download_url'):
+        return None
+    txt = (get(meta['download_url'], {'Accept': 'text/plain'}, raw=True) or b'').decode('utf-8', 'ignore')
+    root = meta['download_url'].rsplit('/', 1)[0] + '/'
+    urls = re.findall(r'!\[[^\]]*\]\(\s*<?([^)\s>]+)', txt) + re.findall(r'<img[^>]+src=["\']([^"\']+)', txt, re.I)
+    out, seen = [], set()
+    for u in urls:
+        if re.search(r'shields\.io|badge|\.svg(\?|$)|logo|icon|banner|sponsor|donate|paypal|ko-fi|patreon|star-history|contrib|avatar|\.gif(\?|$)', u, re.I):
+            continue
+        u = urllib.parse.urljoin(root, u)
+        u = re.sub(r'^https://github\.com/([^/]+)/([^/]+)/(?:blob|raw)/', r'https://raw.githubusercontent.com/\1/\2/', u)
+        if u in seen or not u.startswith('https://'):
+            continue
+        seen.add(u)
+        w, h = img_size(u)
+        if w >= MINW and h >= 300 and w / max(h, 1) < 3.2:
+            out.append({'u': u, 'w': w, 'h': h})
+        if len(out) >= 4 or len(seen) >= 10:
+            break
+    return out or None
+
+
+SOURCES = [('flathub', src_flathub), ('wikipedia', src_wiki), ('msstore', src_msstore), ('appstore', src_appstore), ('snap', src_snap), ('readme', src_readme)]
 
 
 def winget_facts(a, wdir):
@@ -235,7 +301,7 @@ def winget_facts(a, wdir):
     except Exception:
         return None
     return {k: m.get(K) for k, K in [('dezvoltator', 'Publisher'), ('licenta', 'License'), ('scurt', 'ShortDescription'),
-                                     ('descriere', 'Description'), ('etichete', 'Tags'), ('versiune', 'PackageVersion')] if m.get(K)}
+                                     ('descriere', 'Description'), ('etichete', 'Tags'), ('versiune', 'PackageVersion'), ('sursa', 'PublisherUrl')] if m.get(K)}
 
 
 def one(a, args, brew):
@@ -302,7 +368,8 @@ def main():
     todo = [a for a in apps if a['i'] not in OLD or a['i'] not in FACTS or (
         OLD[a['i']]['src'] == 'appstore' and 'm' in a.get('o', '') and OLD[a['i']]['shots'] and
         OLD[a['i']]['shots'][0]['w'] < OLD[a['i']]['shots'][0]['h']) or (
-        OLD[a['i']]['src'] == 'wikipedia' and OLD[a['i']].get('wv') != 2)]
+        OLD[a['i']]['src'] == 'wikipedia' and OLD[a['i']].get('wv') != 2) or (
+        OLD[a['i']]['src'] in ('site', 'og') and OLD[a['i']].get('rv') != 3)]
     if args.max_new:
         todo = todo[:args.max_new]
     print('de verificat: %d din %d' % (len(todo), len(apps)), flush=True)
@@ -312,8 +379,8 @@ def main():
         r, f = one(a, args, brew)
         with lock:
             old = OLD.get(a['i'])
-            if old and old.get('local') and r['src'] == 'site':
-                r = old
+            if r['src'] == 'site':
+                r['rv'] = 3
             if r['src'] == 'wikipedia':
                 r['wv'] = 2
             OLD[a['i']] = r
@@ -331,7 +398,7 @@ def main():
     for r in R:
         cnt[r['src']] = cnt.get(r['src'], 0) + 1
     rep = ['Aplicații: %d (verificate acum %d, în %.0f s)' % (len(R), len(todo), time.time() - t0)]
-    for k in ['flathub', 'wikipedia', 'appstore', 'msstore', 'snap', 'site', 'og']:
+    for k in ['flathub', 'wikipedia', 'appstore', 'msstore', 'snap', 'readme', 'site', 'og']:
         rep.append('  %-10s %5d  (%.1f%%)' % (k, cnt.get(k, 0), 100.0 * cnt.get(k, 0) / max(1, len(R))))
     print('\n'.join(rep))
     open(os.path.join(args.out, 'raport.txt'), 'w').write('\n'.join(rep) + '\n')

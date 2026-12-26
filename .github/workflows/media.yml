@@ -67,10 +67,9 @@ jobs:
         run: python3 -I build/fetch.py
 
       - name: Capturi din surse (doar aplicații noi)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 build/media.py --out media/data --winget /tmp/winget
-
-      - name: Capturi la site-urile oficiale
-        run: python3 build/site_shot.py --capturi media/data/capturi.json --fapte media/data/fapte.json --dir media/shots --max 800
 
       - name: Fișiere pe aplicație (capturi)
         run: python3 build/pack.py media
