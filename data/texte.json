@@ -13331,5 +13331,192 @@
    "Aplicația este disponibilă doar cu plată",
    "Nu este un software open source"
   ]
+ },
+ "mpc-hc": {
+  "despre": "MPC-HC, cunoscut și sub numele complet Media Player Classic - Home Cinema, este un player multimedia gratuit și open-source creat pentru sistemele de operare Microsoft Windows pe 32 și 64 de biți. Aplicația rezolvă problema redării eficiente a fișierelor video și audio, punând la dispoziție o interfață simplă și intuitivă, inspirată din vechiul Windows Media Player 6.4. Această versiune este menținută în prezent de dezvoltatorul clsid2 și de comunitatea dedicată de pe forumul Doom9.\n\nModul de utilizare este facil, permițând încărcarea și rularea rapidă a fișierelor media în cele mai populare formate disponibile. Fiind un player bazat pe tehnologia DirectShow, MPC-HC oferă o flexibilitate ridicată și permite extinderea opțiunilor de funcționalitate cu ajutorul filtrelor de la terți. Programul este extrem de ușor pentru sistem și este distribuit adesea ca player standard în pachete populare de codecuri, cum ar fi K-Lite Codec Pack.",
+  "functii": [
+   "Redă fișiere video și audio într-o gamă largă de formate obișnuite.",
+   "Folosește o interfață simplă inspirată din stilul clasic Windows Media Player.",
+   "Permite extinderea opțiunilor prin integrarea filtrelor DirectShow de la terți.",
+   "Rulează pe versiuni ale sistemului de operare Windows pe 32 și 64 biți.",
+   "Se integrează ca player standard în pachetul de codecuri K-Lite Codec Pack."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Windows care caută un player media simplu, ușor și personalizabil pentru redarea fișierelor audio și video.",
+  "avantaje": [
+   "Este o aplicație gratuită și open-source.",
+   "Consumă foarte puține resurse de sistem în timpul funcționării.",
+   "Oferă suport pentru toate formatele comune audio și video."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pentru sistemul de operare Windows.",
+   "Dezvoltarea proiectului original s-a oprit în 2006, fiind continuat doar prin fork-uri."
+  ]
+ },
+ "send-anywhere": {
+  "despre": "Send Anywhere este un serviciu de partajare a fișierelor dezvoltat pentru transferul rapid al conținutului digital între multiple platforme. Aplicația rezolvă problema trimiterii directe a documentelor, pozelor la dimensiune originală sau altor date, fără a fi necesară autentificarea sau crearea unui cont. Soluția este disponibilă pe sisteme precum Windows, Mac, Linux, Android, iPhone sau iPad, dar și direct prin intermediul unui browser web.\n\nUtilizarea este extrem de simplă și se bazează pe o cheie de securitate formată din șase cifre generată după selectarea fișierelor. Când codul este introdus pe dispozitivul destinatar, transferul începe instantaneu. De asemenea, se pot genera linkuri de partajare valabile timp de 48 de ore pentru mai mulți destinatari sau se pot trimite notificări directe către alte dispozitive. Varianta pentru mobil oferă și playere dedicate pentru fișiere audio și video.",
+  "functii": [
+   "Transferă fișiere instantaneu prin intermediul unui cod de securitate din șase cifre.",
+   "Generează linkuri de partajare valabile 48 de ore pentru mai mulți destinatari.",
+   "Trimite fotografii și materiale video păstrând dimensiunea lor originală.",
+   "Expediază notificări directe către alte dispozitive pentru primirea fișierelor fără cod.",
+   "Redă fișierele audio primite și permite crearea de liste de redare.",
+   "Redă fișiere video direct în aplicație, oferind suport pentru subtitrări multilingve."
+  ],
+  "pentru": "Aplicația este potrivită pentru persoanele care doresc să transfere rapid fișiere între diferite dispozitive fără să își creeze un cont. De asemenea, este ideală pentru cei care vor să partajeze conținut media la calitatea originală.",
+  "avantaje": [
+   "Funcționează fără a fi necesară autentificarea sau înregistrarea.",
+   "Este disponibilă pe desktop, dispozitive mobile și în browser.",
+   "Trimite fișierele foto și video la dimensiunea originală."
+  ],
+  "dezavantaje": [
+   "Codul sursă al aplicației este proprietar, nu open-source.",
+   "Include funcții avansate care necesită o variantă plătită."
+  ]
+ },
+ "amazon-music": {
+  "despre": "Amazon Music este o platformă multimedia de streaming pentru muzică și podcasturi, disponibilă pe sisteme de operare precum Windows, Mac, Android, iPhone, iPad, dar și direct în browser. Aplicația rezolvă problema accesului la conținut audio pe diverse dispozitive, oferind utilizatorilor posibilitatea de a descoperi piese noi și de a asculta posturi radio. Lansat inițial sub numele de Amazon MP3, serviciul a evoluat continuu și oferă un catalog extins ce acoperă cerințele ascultătorilor din întreaga lume.\n\nUtilizarea platformei este simplă și oferă flexibilitate prin variantele sale de acces. Serviciul include o opțiune gratuită susținută de reclame, o versiune inclusă în abonamentul Prime și opțiunea Amazon Music Unlimited pentru acces complet. Utilizatorii pot importa rapid liste de redare de pe alte servicii, pot salva muzica cumpărată în cloud și pot asculta piese în mod offline. De asemenea, platforma oferă transmisie audio la calitate HD și Ultra HD.",
+  "functii": [
+   "Redă muzică și podcasturi în mod gratuit cu reclame incluse.",
+   "Oferă ascultare fără reclame pentru utilizatorii cu abonament Prime.",
+   "Permite descărcarea melodiilor pentru ascultare offline în abonamentul Unlimited.",
+   "Facilitează importul listelor de redare existente din alte platforme.",
+   "Transmite conținut audio la calitate înaltă HD și Ultra HD.",
+   "Stochează gratuit în cloud muzica MP3 cumpărată de pe Amazon."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor care doresc să asculte muzică și podcasturi pe telefon, calculator sau în browser. Este potrivită atât pentru utilizatorii ce doresc un serviciu gratuit, cât și pentru cei care au un abonament Prime.",
+  "avantaje": [
+   "Acces gratuit la posturi de radio și playlisturi fără card bancar.",
+   "Redare audio la calitate HD și Ultra HD.",
+   "Posibilitate de import rapid al playlisturilor din alte platforme."
+  ],
+  "dezavantaje": [
+   "Varianta gratuită conține reclame și limitări la redarea pieselor.",
+   "Vânzarea melodiilor este restricționată teritorial din cauza acordurilor de licențiere."
+  ]
+ },
+ "potplayer": {
+  "despre": "PotPlayer este un player multimedia gratuit dezvoltat de compania Kakao pentru sistemul de operare Windows. Această aplicație multifuncțională este creată pentru a reda o gamă largă de formate video și audio, rezolvând problema compatibilității fișierelor media și oferind o performanță ridicată cu un consum redus de resurse prin intermediul accelerării hardware.\n\nPentru a folosi PotPlayer, utilizatorul descarcă și instalează aplicația pe un computer cu Windows. Programul oferă opțiuni extinse de personalizare, suport pentru diverse tipuri de ochelari 3D și compatibilitate cu numeroase formate de subtitrări precum SMI, SRT, DVD, Blu-ray, ASS sau SSA, asigurând o redare facilă a conținutului multimedia preferat.",
+  "functii": [
+   "Redă o gamă variată de formate video și audio.",
+   "Oferă accelerare hardware folosind tehnologii precum DXVA, CUDA și QuickSync.",
+   "Include suport extins pentru diverse formate de subtitrări.",
+   "Permite utilizarea de ochelari 3D pentru conținut compatibil.",
+   "Asigură performanță maximă cu un consum minim de resurse."
+  ],
+  "pentru": "Aplicația se potrivește utilizatorilor de Windows care au nevoie de un player multimedia versatil și gratuit pentru redarea diverselor fișiere video și audio.",
+  "avantaje": [
+   "Este o aplicație gratuită.",
+   "Consum redus de resurse.",
+   "Suport pentru numeroase formate și subtitrări."
+  ],
+  "dezavantaje": [
+   "Este disponibilă doar pentru sistemul de operare Windows.",
+   "Nu este o aplicație open-source."
+  ]
+ },
+ "nextdns": {
+  "despre": "NextDNS este o soluție de securitate concepută pentru a oferi un mediu online mai sigur și mai privat prin filtrarea traficului DNS. Aplicația acționează ca un firewall modern, protejând utilizatorii împotriva amenințărilor cibernetice, cum ar fi site-urile periculoase, tentativele de phishing și programele malware. Aceasta blochează automat reclamele și trackerele care monitorizează activitatea pe internet, asigurând totodată criptarea interogărilor DNS pentru a preveni manipularea sau supravegherea acestora de către furnizorii de servicii de internet.\n\nUtilizarea aplicației este simplă și se realizează prin configurarea unui profil personalizat pe platforma web dedicată. Odată activat, NextDNS funcționează la nivelul întregului sistem, acoperind atât aplicațiile instalate, cât și navigarea în browsere. Utilizatorii pot gestiona setările de securitate, pot activa filtre de control parental și pot monitoriza traficul prin intermediul unui tablou de bord intuitiv. Aplicația este disponibilă pe o gamă largă de platforme, inclusiv Windows, Mac, Linux, Android și dispozitivele Apple, oferind flexibilitate în configurarea rețelelor de încredere și gestionarea regulilor de blocare a domeniilor.",
+  "functii": [
+   "Blochează automat reclamele și trackerele pe site-uri și în aplicații.",
+   "Protejează dispozitivele împotriva malware-ului, phishing-ului și a domeniilor malițioase.",
+   "Criptează traficul DNS pentru a preveni supravegherea activității online.",
+   "Permite activarea funcțiilor de control parental și filtrare a conținutului.",
+   "Oferă un tablou de bord pentru vizualizarea logurilor și a statisticilor.",
+   "Permite excluderea rețelelor Wi-Fi de încredere din procesul de filtrare."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii care doresc să își îmbunătățească securitatea cibernetică și confidențialitatea datelor. De asemenea, este utilă părinților care vor să implementeze un control parental eficient asupra conținutului accesat de copii.",
+  "avantaje": [
+   "Protecție la nivelul întregului sistem",
+   "Interfață pentru gestionarea regulilor",
+   "Disponibilitate pe multiple platforme"
+  ],
+  "dezavantaje": [
+   "Funcții suplimentare disponibile doar în varianta plătită",
+   "Aplicație cu licență proprietară"
+  ]
+ },
+ "mailbird": {
+  "despre": "Mailbird este un client de e-mail creat pentru calculatoarele cu sisteme de operare Windows și Mac. Aplicația rezolvă problema gestionării fragmentate a comunicării zilnice, adunând toate conturile de poștă electronică, mesajele și lista de contacte într-o singură platformă unificată. Astfel, utilizatorii își pot organiza întreaga activitate fără a mai comuta între ferestre sau servicii web separate, economisind timp și menținând ordinea în căsuța poștală.\n\nÎn utilizarea zilnică, Mailbird integrează direct instrumente cunoscute precum Microsoft Teams, Slack, WhatsApp sau diverse calendare. Aplicația oferă opțiuni precum urmărirea deschiderii mesajelor de către destinatari, blocarea expeditorilor nedoriți, căutarea avansată a fișierelor atașate vechi și scurtături de tastatură. De asemenea, include un instrument bazat pe inteligență artificială pentru generarea de răspunsuri. Mailbird este disponibil într-o versiune gratuită cu funcții limitate, precum și în variante cu plată pe bază de abonament.",
+  "functii": [
+   "Adună toate conturile de e-mail și contactele într-un singur loc.",
+   "Integrează aplicații precum Microsoft Teams, Slack, WhatsApp și calendare.",
+   "Generează răspunsuri la mesaje folosind un instrument bazat pe inteligență artificială.",
+   "Permite blocarea expeditorilor pentru a preveni mesajele de tip spam.",
+   "Oferă funcții de urmărire a momentului în care destinatarii deschid mesajele.",
+   "Permite personalizarea aspectului vizual prin teme și fundaluri personalizate."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor și profesioniștilor care folosesc mai multe conturi de e-mail și doresc să le gestioneze eficient dintr-un singur spațiu de lucru. Este potrivită pentru utilizatorii de Windows și Mac ce caută o mai bună organizare a comunicării.",
+  "avantaje": [
+   "Centralizarea tuturor conturilor de e-mail într-o singură interfață",
+   "Integrarea directă cu aplicații terțe de mesagerie și productivitate",
+   "Asistență prin inteligență artificială pentru redactarea rapidă a mesajelor"
+  ],
+  "dezavantaje": [
+   "Versiunea gratuită limitează numărul de conturi și opțiunile accesibile",
+   "Aplicația nu oferă suport pentru alte platforme în afară de Windows și Mac"
+  ]
+ },
+ "any-do": {
+  "despre": "Any.do este o platformă de productivitate concepută pentru gestionarea sarcinilor, a listelor și a calendarului într-o singură interfață simplă. Aplicația ajută utilizatorii să își organizeze activitățile zilnice, proiectele de familie sau sarcinile de echipă, oferind o soluție centralizată pentru planificarea timpului. Aceasta rezolvă problema fragmentării informațiilor prin sincronizarea datelor în cloud între dispozitive mobile, desktop, web și tablete, asigurând accesul permanent la liste și remindere.\n\nUtilizarea aplicației este intuitivă, permițând adăugarea rapidă de sarcini, setarea de mementouri recurente și partajarea listelor cu alte persoane pentru colaborare eficientă. Utilizatorii pot atașa fișiere, note sau înregistrări audio sarcinilor, pot integra calendare și pot gestiona proiecte complexe prin sub-sarcini. Designul curat facilitează concentrarea asupra obiectivelor zilnice, transformând aplicația într-un instrument versatil pentru organizarea vieții personale și profesionale. Aceasta este disponibilă pe Windows, Mac, Android, iPhone, iPad și prin intermediul browserelor web.",
+  "functii": [
+   "Sincronizarea automată a datelor între dispozitive mobile, desktop și web.",
+   "Setarea de mementouri unice sau recurente pentru sarcinile importante.",
+   "Partajarea listelor și a sarcinilor cu alți utilizatori pentru colaborare.",
+   "Atașarea de fișiere, note și înregistrări audio sarcinilor individuale.",
+   "Integrarea calendarului personal cu listele de sarcini și proiecte.",
+   "Gestionarea proiectelor prin utilizarea de sub-sarcini și liste organizate."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor, familiilor și echipelor mici care doresc să își organizeze activitățile zilnice și proiectele într-un singur loc. Este utilă oricui are nevoie de un instrument de planificare accesibil de pe mai multe platforme.",
+  "avantaje": [
+   "Sincronizare cloud între multiple platforme",
+   "Interfață simplă și ușor de utilizat",
+   "Funcționalități multiple integrate într-o singură aplicație"
+  ],
+  "dezavantaje": [
+   "Unele funcții sunt disponibile doar în varianta plătită",
+   "Nu este o aplicație open source"
+  ]
+ },
+ "wondershare-uniconverter": {
+  "despre": "Wondershare UniConverter este o suită multimedia complexă, disponibilă pentru sistemele de operare Windows și Mac, concepută pentru a gestiona fișiere video, audio și imagini. Aplicația oferă utilizatorilor o soluție completă pentru conversia, comprimarea și editarea conținutului media, fiind compatibilă cu peste 1.000 de formate diferite. Aceasta integrează tehnologii bazate pe inteligență artificială pentru a îmbunătăți calitatea vizuală, a genera subtitrări sau a elimina elemente nedorite din fișiere.\n\nUtilizarea programului este intuitivă, fiind structurată pentru a eficientiza fluxul de lucru prin funcții de procesare în loturi și accelerare hardware GPU. Utilizatorii pot converti fișiere la rezoluții 4K sau 8K, pot descărca conținut video direct de pe internet prin intermediul linkurilor și pot ajusta setările tehnice precum rata de biți sau rezoluția. Aplicația se adresează celor care au nevoie de un instrument versatil pentru prelucrarea rapidă a materialelor multimedia, oferind totodată un set de credite gratuite pentru testarea funcțiilor avansate bazate pe inteligență artificială. Este o soluție potrivită pentru gestionarea eficientă a bibliotecilor media personale sau profesionale.",
+  "functii": [
+   "Convertește fișiere video, audio și imagini în peste 1.000 de formate diferite.",
+   "Comprimă fișierele video cu până la 85% fără a pierde din calitate.",
+   "Descarcă videoclipuri de pe internet prin intermediul linkurilor cu un singur clic.",
+   "Îmbunătățește calitatea vizuală a materialelor video folosind instrumente bazate pe inteligență artificială.",
+   "Procesează fișierele în loturi pentru a economisi timp în timpul editării.",
+   "Înregistrează ecranul și activitatea din jocuri pentru crearea de conținut video."
+  ],
+  "pentru": "Aplicația este potrivită pentru creatorii de conținut și utilizatorii care au nevoie de un instrument eficient pentru editarea, conversia și optimizarea fișierelor multimedia.",
+  "avantaje": [
+   "Suport pentru o gamă vastă de formate",
+   "Accelerare hardware pentru conversii rapide",
+   "Instrumente avansate bazate pe inteligență artificială"
+  ],
+  "dezavantaje": [
+   "Aplicația este disponibilă doar cu plată",
+   "Unele funcții avansate necesită credite suplimentare"
+  ]
+ },
+ "go": {
+  "despre": "Go este o aplicație mobilă dezvoltată de VM Mobile Team, creată pentru a aduce jocul strategic antic de Go pe dispozitivele utilizatorilor. Aceasta oferă o experiență digitală accesibilă, permițând pasionaților să exploreze complexitatea acestui joc clasic direct de pe telefon. Aplicația este concepută pentru a fi intuitivă, oferind un mediu de joc elegant și ușor de utilizat, indiferent de nivelul de experiență al jucătorului.\n\nUtilizatorii pot alege între diverse dimensiuni ale tablei de joc, precum 9x9, 13x13 sau varianta tradițională de 19x19, adaptându-se astfel atât pentru partide rapide, cât și pentru sesiuni de strategie aprofundată. Aplicația include opțiuni pentru a juca împotriva unei inteligențe artificiale cu niveluri de dificultate variate sau împotriva prietenilor. De asemenea, funcționalități precum salvarea partidelor, posibilitatea de a anula mutări și un clasament global contribuie la o experiență completă, facilitând învățarea și îmbunătățirea constantă a abilităților tactice în cadrul comunității internaționale de jucători.",
+  "functii": [
+   "Alegeți între dimensiuni de tablă 9x9, 13x13 sau 19x19.",
+   "Jucați împotriva unei inteligențe artificiale cu niveluri de dificultate variate.",
+   "Anulați mutările efectuate pentru a vă rafina strategia de joc.",
+   "Salvați și încărcați partidele pentru a continua oricând doriți.",
+   "Vizualizați clasamentul global pentru a vedea progresul dumneavoastră.",
+   "Partajați meciurile preferate cu prietenii prin funcția dedicată."
+  ],
+  "pentru": "Aplicația este potrivită atât pentru începătorii care doresc să învețe regulile jocului, cât și pentru jucătorii experimentați care caută o platformă mobilă pentru antrenament.",
+  "avantaje": [
+   "Interfață grafică curată și intuitivă.",
+   "Varietate de niveluri pentru inteligența artificială.",
+   "Flexibilitate în alegerea dimensiunii tablei."
+  ],
+  "dezavantaje": [
+   "Aplicația necesită plata unei sume de 4.99 dolari.",
+   "Nu este menționată disponibilitatea pe alte platforme în afară de App Store."
+  ]
  }
 }
