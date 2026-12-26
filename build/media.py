@@ -224,7 +224,8 @@ GH = Throttle(0.8)
 
 
 def gh_repo(a, F):
-    for u in [a.get('s') or '', ((F.get('winget') or {}).get('sursa') or '')]:
+    hb = F.get('homebrew') or {}
+    for u in [a.get('s') or '', ((F.get('winget') or {}).get('sursa') or ''), hb.get('homepage') or '', hb.get('url') or '']:
         m = re.match(r'https?://(?:www\.)?github\.com/([\w.-]+)/([\w.-]+)', u)
         if m:
             return m.group(1), m.group(2).removesuffix('.git')
@@ -356,7 +357,7 @@ def main():
     brew = {}
     try:
         for c in json.load(open(os.path.join(B, '..', 'data', 'raw', 'cask.json'))):
-            brew[c['token']] = {'descriere': c.get('desc'), 'versiune': c.get('version')}
+            brew[c['token']] = {'descriere': c.get('desc'), 'versiune': c.get('version'), 'url': c.get('url'), 'homepage': c.get('homepage')}
     except Exception as e:
         print('fără cask.json', e)
     os.makedirs(args.out, exist_ok=True)
@@ -369,7 +370,7 @@ def main():
         OLD[a['i']]['src'] == 'appstore' and 'm' in a.get('o', '') and OLD[a['i']]['shots'] and
         OLD[a['i']]['shots'][0]['w'] < OLD[a['i']]['shots'][0]['h']) or (
         OLD[a['i']]['src'] == 'wikipedia' and OLD[a['i']].get('wv') != 2) or (
-        OLD[a['i']]['src'] in ('site', 'og') and OLD[a['i']].get('rv') != 3)]
+        OLD[a['i']]['src'] in ('site', 'og') and OLD[a['i']].get('rv') != 4)]
     if args.max_new:
         todo = todo[:args.max_new]
     print('de verificat: %d din %d' % (len(todo), len(apps)), flush=True)
@@ -380,7 +381,7 @@ def main():
         with lock:
             old = OLD.get(a['i'])
             if r['src'] == 'site':
-                r['rv'] = 3
+                r['rv'] = 4
             if r['src'] == 'wikipedia':
                 r['wv'] = 2
             OLD[a['i']] = r
