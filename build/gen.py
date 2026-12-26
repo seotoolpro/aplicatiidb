@@ -33,7 +33,7 @@ fhn={}
 for k_,h in fh.items():
     if h.get('name'): fhn.setdefault(nm(h['name']),[]).append(k_)
 wgn={}
-for w in open(R+'/winget-ids-case.txt'):
+for w in open(B+'/../data/winget-ids.txt'):
     w=w.strip(); pub,_,nme=w.partition('.')
     if nme: wgn.setdefault(nm(nme),[]).append(w); wgn.setdefault(nm(pub+nme),[]).append(w)
 SKIP={'Skype','Microsoft Edge WebView2','Gravit Designer','Adobe XD','Thunderbird Lightning','Spotify Podcasts','Infuse Server','Microsoft Teams Free','GIMP Resynthesizer'}
@@ -96,7 +96,8 @@ for k,((i,n,c,g,p,x,br,fl,wi,site,d),cur) in enumerate(rowsall):
 ids=[a['i'] for a in apps]; assert len(ids)==len(set(ids))
 ai=[{'i':i,'n':n,'f':f,'c':c,'p':p,'ro':int(ro),'s':s,'u':u,'d':d,'dm':urlparse(s).netloc} for i,n,f,c,p,ro,s,u,d in rows('ai.txt',9)]
 mac=[{'i':i,'n':n,'u':'https://www.seotoolpro.ro/p/'+pg+'.html','d':d} for i,n,pg,d in rows('mac-proprii.txt',4)]
-out={'v':'2026-12-26','cats':CATS,'aicats':AICATS,'apps':apps,'ai':ai,'mac':mac}
+import datetime
+out={'v':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d'),'cats':CATS,'aicats':AICATS,'apps':apps,'ai':ai,'mac':mac}
 js='window.ADB='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';'
 open(B+'/date.js','w').write(js)
 print(len(apps),len(ai),len(mac),len(js.encode()))

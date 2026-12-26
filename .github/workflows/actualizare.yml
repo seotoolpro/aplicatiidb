@@ -1,0 +1,67 @@
+name: Actualizare săptămânală catalog
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # luni, 05:17 ora României (iarna)
+  workflow_dispatch:        # se poate porni și manual din tab-ul Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizare
+  cancel-in-progress: false
+
+jobs:
+  actualizare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Unelte de build
+        run: npm ci --no-audit --no-fund
+
+      - name: Lista winget (doar structura, fără fișiere)
+        continue-on-error: true
+        run: git clone --quiet --depth 1 --filter=blob:none --no-checkout https://github.com/microsoft/winget-pkgs.git /tmp/winget
+
+      - name: Descarcă datele (Homebrew, Flathub, winget)
+        run: |
+          if [ -d /tmp/winget ]; then python3 -I build/fetch.py --winget /tmp/winget; else python3 -I build/fetch.py; fi
+
+      - name: Construiește catalogul
+        run: python3 tema/build.py
+
+      - name: Verificare de siguranță
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          s = open('build/date.js').read(); d = json.loads(s[s.index('{'):s.rindex('}') + 1]); a = d['apps']
+          n = {k: sum(k in x for x in a) for k in ('br', 'fh', 'wg')}
+          print('aplicații', len(a), n)
+          if len(a) < 1300 or n['br'] < 450 or n['fh'] < 350 or n['wg'] < 550:
+              sys.exit('Date incomplete: nu public nimic.')
+          PY
+
+      - name: Publică dacă s-a schimbat ceva
+        run: |
+          if git diff --quiet -- cdn/ build/date.js data/winget-ids.txt; then
+            echo "Nicio schimbare."; exit 0
+          fi
+          git config user.name "seotoolpro"
+          git config user.email "seotoolpro@users.noreply.github.com"
+          git add cdn/ build/date.js data/winget-ids.txt tema/dist/
+          git commit -m "Actualizare automată catalog $(date -u +%Y-%m-%d)"
+          git push
+          for f in adb.js adb.css; do
+            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/cdn/$f" > /dev/null && echo "golit cache $f"
+          done
