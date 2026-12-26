@@ -1,0 +1,38 @@
+name: Previzualizare pagini noi (nu publică pe site)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Aplicații'
+        default: 'vlc,obsidian,notion,ai-chatgpt'
+
+permissions:
+  contents: write
+
+jobs:
+  prev:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unelte
+        run: npm ci --no-audit --no-fund && npm i --no-save playwright && npx playwright install --with-deps chromium > /dev/null
+      - name: Construiește
+        run: python3 -I build/fetch.py && python3 tema/build.py
+      - name: Capturi
+        run: |
+          (cd tema/test && python3 -m http.server 8787 > /dev/null 2>&1 &) ; sleep 2
+          mkdir -p prev && node build/prev.cjs "${{ inputs.ids }}" && ls -la prev
+      - name: Salvează pe ramura „proba”
+        run: |
+          mkdir -p /tmp/p && cp -r prev /tmp/p/
+          git config user.name "seotoolpro"; git config user.email "seotoolpro@users.noreply.github.com"
+          git fetch --quiet origin proba && git checkout -q proba
+          rm -rf prev && cp -r /tmp/p/prev . && git add -A prev && git commit -qm "Previzualizare" && git push -q origin proba
