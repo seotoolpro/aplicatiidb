@@ -100,7 +100,7 @@
   }
   function ownBlock(list, title) {
     return '<section class="wrap sec"><div class="own"><div class="sh"><div><h2>' + (title || ' Aplicațiile noastre pentru Mac') + '</h2><p>Gratuite, native, făcute în România de echipa SEO Tool Pro.</p></div><a href="https://www.seotoolpro.ro/#aplicatii" rel="noopener">Toate →</a></div><div class="own-g">' +
-      list.map(function (o) { return '<a class="oc" href="' + o.u + '" rel="noopener"><b><i></i>' + esc(o.n) + '</b><p>' + esc(o.d) + '</p></a>'; }).join('') + '</div></div></section>';
+      list.map(function (o) { return '<a class="oc" href="' + o.u + '" rel="noopener"><b><i style="background:linear-gradient(135deg,' + tint(o.n) + ',#111827)">' + esc(o.n.charAt(0)) + '</i>' + esc(o.n) + '</b><p>' + esc(o.d) + '</p></a>'; }).join('') + '</div></div></section>';
   }
   function crumbs(items) {
     return '<nav class="crumbs" aria-label="Navigare">' + items.map(function (x, k) { return (k ? SVG.chev : '') + (x[1] ? '<a href="' + x[1] + '">' + esc(x[0]) + '</a>' : '<span>' + esc(x[0]) + '</span>'); }).join('') + '</nav>';
@@ -146,7 +146,7 @@
         return '<a class="bc" style="--g:' + b[1] + '" href="' + aiListUrl({ pentru: b[0] }) + '"><small>' + plural(n, 'unealtă', 'unelte') + '</small><h3>' + PENTRU[b[0]] + '</h3><span>' + b[2] + '</span></a>';
       }).join('') + '</div></section>' +
       sec('⇄ Alternative căutate', 'Variante gratuite pentru programele scumpe', ['Toate alternativele', HOME + 'p/alternative.html'], '<div class="alts">' + altTop.map(function (a) {
-        var n = (GRP[a.g] || []).filter(function (x) { return x !== a && free(x); }).length;
+        var n = related(a, 24).filter(free).length;
         return '<a class="ac" href="' + altUrl(a.i) + '">' + logo(a, 'sm') + '<div><b>Alternative la ' + esc(a.n) + '</b><small>' + plural(n, 'variantă gratuită', 'variante gratuite') + '</small></div><span class="arr">→</span></a>';
       }).join('') + '</div>') +
       ownBlock(D.mac)
@@ -208,7 +208,7 @@
       setMeta('Alternative gratuite la programele populare', 'Alternative gratuite și open-source la Photoshop, Office, TeamViewer, WinRAR, Premiere și alte programe populare.');
       var seen = {}, list = APPS.filter(function (x) { if (seen[x.g] || (GRP[x.g] || []).length < 3) return false; seen[x.g] = 1; return true; });
       return render('<div class="wrap"><div class="ph"><h1>Alternative la programele populare</h1><p>Alege programul pe care vrei să-l înlocuiești și vezi variantele, gratuite primele.</p></div>' + adHtml('lista') +
-        '<div class="alts">' + list.map(function (x) { var n = GRP[x.g].length - 1; return '<a class="ac" href="' + altUrl(x.i) + '">' + logo(x, 'sm') + '<div><b>Alternative la ' + esc(x.n) + '</b><small>' + plural(n, 'variantă', 'variante') + ' · ' + esc(CAT[x.c].n) + '</small></div><span class="arr">→</span></a>'; }).join('') + '</div></div>');
+        '<div class="alts">' + list.map(function (x) { var n = related(x, 24).length; return '<a class="ac" href="' + altUrl(x.i) + '">' + logo(x, 'sm') + '<div><b>Alternative la ' + esc(x.n) + '</b><small>' + plural(n, 'variantă', 'variante') + ' · ' + esc(CAT[x.c].n) + '</small></div><span class="arr">→</span></a>'; }).join('') + '</div></div>');
     }
     var rel = related(a, 24), nf = rel.filter(free).length;
     setMeta('Alternative la ' + a.n + (nf ? ': ' + plural(nf, 'variantă gratuită', 'variante gratuite') : ''), 'Cele mai bune alternative la ' + a.n + ', pentru Windows, Mac și Linux, cu preț, platforme și link oficial. ' + (nf ? 'Variantele gratuite apar primele.' : ''));
@@ -223,6 +223,29 @@
   function chipRow(items, cur, key) {
     return '<div class="frow" role="group">' + items.map(function (x) { return '<button type="button" class="chip' + ((cur || '') === x[0] ? ' on' : '') + '" data-k="' + key + '" data-v="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
   }
+  /* rând de filtre pe o singură linie (desktop), cu buton „+N” */
+  function fitRows() {
+    $$('.frow').forEach(function (row) {
+      var mc = $('.mc', row);
+      if (!mc) { mc = el('<button type="button" class="chip mc"></button>'); row.appendChild(mc); mc.onclick = function () { row.classList.toggle('open'); fit(row); }; }
+      fit(row);
+    });
+    function fit(row) {
+      var ch = $$('.chip[data-k]', row), mc = $('.mc', row);
+      ch.forEach(function (c) { c.classList.remove('hid'); });
+      mc.hidden = true;
+      if (innerWidth <= 640 || row.scrollWidth <= row.clientWidth + 1 && !row.classList.contains('open')) { if (!row.classList.contains('open')) return; }
+      if (row.classList.contains('open')) { mc.hidden = false; mc.textContent = 'Mai puține ▴'; return; }
+      mc.hidden = false; mc.textContent = '+99 ▾';
+      var lim = row.getBoundingClientRect().right - mc.offsetWidth - 8, hidden = 0, act = false;
+      ch.forEach(function (c) { if (hidden || c.getBoundingClientRect().right > lim) { c.classList.add('hid'); hidden++; if (c.classList.contains('on')) act = true; } });
+      if (act) { row.classList.add('open'); return fit(row); }
+      if (!hidden) { mc.hidden = true; return; }
+      mc.textContent = '+' + hidden + ' ▾';
+    }
+  }
+  var rT; addEventListener('resize', function () { clearTimeout(rT); rT = setTimeout(fitRows, 150); });
+
   function explore() {
     var st = { cat: Q.get('cat') || '', os: Q.get('os') || '', pret: Q.get('pret') || '' }, shown = 24;
     if (st.cat && !CAT[st.cat]) st.cat = '';
@@ -245,9 +268,10 @@
       $('#ex-c').textContent = plural(L.length, 'aplicație', 'aplicații');
       $('#ex-g').innerHTML = L.length ? grid(L.slice(0, shown), appCard) : '<div class="empty"><b>Nicio aplicație cu aceste filtre</b>Încearcă alt sistem sau altă categorie.</div>';
       $('#ex-m').hidden = L.length <= shown;
-      $$('.fbar .chip').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
+      $$('.fbar .chip[data-k]').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
       var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+      fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac și Linux, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate categoriile']].concat(D.cats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
@@ -255,7 +279,7 @@
       chipRow([['', 'Orice preț'], ['gratuite', 'Gratuite'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div><div class="more" id="ex-m"><button class="btn" type="button">Arată mai multe</button></div></div>');
     APP.addEventListener('click', function (e) {
-      var b = e.target.closest('.fbar .chip'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
+      var b = e.target.closest('.fbar .chip[data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
       if (e.target.closest('#ex-m button')) { shown += 24; draw(); }
     });
     draw();
@@ -274,16 +298,17 @@
       $('#ex-h').textContent = t;
       $('#ex-c').textContent = plural(L.length, 'unealtă', 'unelte');
       $('#ex-g').innerHTML = L.length ? grid(L, aiCard) : '<div class="empty"><b>Nicio unealtă cu aceste filtre</b>Încearcă altă combinație.</div>';
-      $$('.fbar .chip').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
+      $$('.fbar .chip[data-k]').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
       var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+      fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Unelte AI</h1><p>Cele mai bune aplicații cu inteligență artificială, explicate pe scurt: ce fac, cât costă și dacă știu română.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate']].concat(D.aicats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
       chipRow([['', 'Pentru oricine'], ['s', '🎓 Studenți'], ['c', '🎥 Creatori'], ['a', '💼 Afaceri']], st.pentru, 'pentru') +
       chipRow([['', 'Orice preț'], ['gratuite', 'Gratuite sau freemium']], st.pret, 'pret') + chipRow([['', 'Orice limbă'], ['1', 'Știu română']], st.ro, 'ro') + '</div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div></div>');
-    APP.addEventListener('click', function (e) { var b = e.target.closest('.fbar .chip'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); draw(); } });
+    APP.addEventListener('click', function (e) { var b = e.target.closest('.fbar .chip[data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); draw(); } });
     draw();
   }
   function aiTool(a) {
