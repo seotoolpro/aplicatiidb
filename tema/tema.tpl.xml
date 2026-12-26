@@ -41,8 +41,9 @@ if(/\/p\/(aplicatie|exploreaza|ai|alternative)\.html$/.test(location.pathname))r
 <link as='style' href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap' onload='this.onload=null;this.rel=&quot;stylesheet&quot;' rel='preload'/>
 <noscript><link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap' rel='stylesheet'/></noscript>
 <link href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%2232%22 y2=%2232%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%230d9488%22/%3E%3Cstop offset=%221%22 stop-color=%22%236366f1%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2232%22 height=%2232%22 rx=%229%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2216%22 y=%2222.5%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2218%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EA%3C/text%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
-<link as='script' href='@@CDN@@adb.js' rel='preload'/>
-<link href='@@CDN@@adb.css' onerror='this.onerror=null;this.href=this.href.replace(&quot;//cdn.&quot;,&quot;//fastly.&quot;)' rel='stylesheet'/>
+<script>//<![CDATA[
+/*@@HEADCDN@@*/
+//]]></script>
 <b:skin><![CDATA[
 /*@@CSS@@*/
 ]]></b:skin>

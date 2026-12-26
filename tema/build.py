@@ -31,16 +31,22 @@ open(f'{R}/cdn/adb.css', 'w').write(esb(css, 'css'))
 # CSS de bază în temă: variabile, fundal, antet, meniu, căutare (până la „butoane”)
 crit = esb(css[:css.index('/* butoane, etichete */')], 'css')
 
+def headcdn(base):
+    # versiune zilnică: browserul ia fișierele noi cel mult o dată pe zi
+    return esb("""(function(){var d=new Date(),q='?d='+d.getUTCFullYear()+('0'+(d.getUTCMonth()+1)).slice(-2)+('0'+d.getUTCDate()).slice(-2),b=%s;window.__ADBQ=q;
+var l=document.createElement('link');l.rel='preload';l.as='script';l.href=b+'adb.js'+q;document.head.appendChild(l);
+document.write('<link rel="stylesheet" href="'+b+'adb.css'+q+'" onerror="this.onerror=null;this.href=this.href.replace(\\'//cdn.\\',\\'//fastly.\\')">');})();""" % ('"' + base + '"'), 'js')
+
 def loader(bases):
     return esb("""(function(){var B=%s,i=0,t,ok=0;
 function fail(){var a=document.getElementById('app');if(a)a.innerHTML='<div class="wrap" style="padding:60px 0;text-align:center"><h1 style="font-size:24px">Pagina nu s-a încărcat complet</h1><p style="margin:12px 0 20px">Verifică conexiunea la internet și încearcă din nou.</p><button class="btn p" onclick="location.reload()">Reîncarcă pagina</button></div>';}
 function next(){clearTimeout(t);if(ok)return;if(++i<B.length)go();else fail();}
-function go(){var s=document.createElement('script'),me=i;s.src=B[i]+'adb.js';s.onload=function(){if(window.__ADB){ok=1;clearTimeout(t);}else if(me===i)next();};s.onerror=function(){if(me===i)next();};t=setTimeout(function(){if(me===i)next();},4000);document.body.appendChild(s);}
+function go(){var s=document.createElement('script'),me=i;s.src=B[i]+'adb.js'+(window.__ADBQ||'');s.onload=function(){if(window.__ADB){ok=1;clearTimeout(t);}else if(me===i)next();};s.onerror=function(){if(me===i)next();};t=setTimeout(function(){if(me===i)next();},4000);document.body.appendChild(s);}
 go();})();""" % bases, 'js')
 
-for x in (crit, bundle): assert ']]>' not in x
+for x in (crit, bundle, headcdn(CDN)): assert ']]>' not in x
 L = loader(repr([CDN, CDN.replace('//cdn.', '//fastly.')]).replace("'", '"'))
-xml = tpl.replace('/*@@CSS@@*/', crit).replace('/*@@LOADER@@*/', L).replace('@@CDN@@', CDN)
+xml = tpl.replace('/*@@HEADCDN@@*/', headcdn(CDN)).replace('/*@@CSS@@*/', crit).replace('/*@@LOADER@@*/', L).replace('@@CDN@@', CDN)
 xml = re.sub(r'<!--@@/?(HEADER|FOOTER)@@-->\n', '', xml)
 os.makedirs(f'{B}/dist', exist_ok=True)
 open(f'{B}/dist/aplicatiidb-tema.xml', 'w').write(xml)
@@ -59,7 +65,7 @@ headjs = re.search(r'<script>//<!\[CDATA\[(.*?)//\]\]></script>', tpl, re.S).gro
 font = "<link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap' rel='stylesheet'>"
 def page(path, cls, main):
     h = (f"<!DOCTYPE html><html lang='ro' class='{cls}' data-home='/'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
-         f"<title>AplicatiiDB</title><script>{headjs}</script>{font}<link rel='preload' as='script' href='/cdn/adb.js'><link rel='stylesheet' href='/cdn/adb.css'><style>{crit}</style></head>"
+         f"<title>AplicatiiDB</title><script>{headjs}</script>{font}<script>{headcdn('/cdn/')}</script><style>{crit}</style></head>"
          f"<body>{hdr}<div id='app'></div><main>{main}</main><div id='app2'></div>{ftr}<script>document.getElementById('y').textContent=new Date().getFullYear();{TL}</script></body></html>")
     fp = f'{T}{path}'; os.makedirs(os.path.dirname(fp), exist_ok=True); open(fp, 'w').write(h)
 news = "<section class='wrap home-news'><div class='list-h'><div><h2>Articole și ghiduri</h2><p>Tutoriale și recomandări de aplicații</p></div></div><div class='news'>" + ''.join(f"<a class='nc' href='#'><div class='im'></div><div class='b'><h3>Articol de test {i}</h3><p>Rezumat scurt.</p><time>26 decembrie 2026</time></div></a>" for i in range(1, 4)) + "</div></section>"
