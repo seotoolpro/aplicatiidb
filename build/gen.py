@@ -16,7 +16,7 @@ def rows(fn,n):
 CATS=[('comunicare','Comunicare','💬','#14b8a6'),('birou','Birou și notițe','📝','#6366f1'),
 ('foto','Foto și design','🎨','#8b5cf6'),('video','Video și audio','🎬','#f43f5e'),('multimedia','Playere și muzică','🎵','#f59e0b'),
 ('internet','Internet și browsere','🌐','#0ea5e9'),('cloud','Cloud și sincronizare','☁️','#06b6d4'),('securitate','Securitate și parole','🔒','#22c55e'),
-('utilitare','Utilitare de sistem','🛠️','#64748b'),('dezvoltare','Programare','💻','#0f766e'),('jocuri','Jocuri','🎮','#a855f7'),('educatie','Educație','🎓','#eab308')]
+('utilitare','Utilitare de sistem','🛠️','#f97316'),('dezvoltare','Programare','💻','#2563eb'),('jocuri','Jocuri','🎮','#a855f7'),('educatie','Educație','🎓','#eab308')]
 AICATS=[('chat','Chat și text','💬','#14b8a6'),('imagini','Imagini','🎨','#8b5cf6'),('video','Video','🎬','#f43f5e'),('voce','Voce și muzică','🎵','#f59e0b'),
 ('cod','Cod','⌨️','#3b82f6'),('studiu','Studiu','🎓','#eab308'),('productivitate','Productivitate','⚡','#22c55e'),('afaceri','Afaceri','💼','#f97316')]
 cat_ids={c[0] for c in CATS}
