@@ -123,20 +123,18 @@
 
   /* ---------- prima pagină ---------- */
   function home() {
-    var nW = 0, nM = 0, nL = 0, nG = 0;
-    D.apps.forEach(function (a) { if (a.o.indexOf('W') > -1) nW++; if (a.o.indexOf('m') > -1) nM++; if (a.o.indexOf('l') > -1) nL++; if (free(a)) nG++; });
+    var nG = D.apps.filter(free).length;
     var cnt = {}; D.apps.forEach(function (a) { cnt[a.c] = (cnt[a.c] || 0) + 1; });
     var chips = [['🖼️ Editez poze', exUrl({ cat: 'foto' })], ['📄 Office gratuit', altUrl('office')], ['🎬 Editez video', exUrl({ cat: 'video' })], ['🔒 Parole sigure', exUrl({ cat: 'securitate' })], ['🤖 Unelte AI', aiListUrl()], ['🎮 Jocuri pe PC', exUrl({ cat: 'jocuri' })]];
     var altTop = ['photoshop', 'office', 'teamviewer', 'winrar', 'premiere', 'lightroom', '1password', 'illustrator', 'notion'].map(function (i) { return BYID[i]; }).filter(Boolean);
     render(
-      '<section class="hero"><div class="wrap"><span class="kick"><em>NOU</em> Catalog actualizat ' + esc(fmtDate(D.v)) + '</span>' +
-      '<h1>Găsește <span class="grad">aplicația potrivită</span> pentru orice vrei să faci</h1>' +
-      '<p>' + D.apps.length + ' de programe pentru Windows, Mac și Linux și ' + D.ai.length + ' de unelte AI, explicate în română, cu alternative gratuite și link direct spre site-ul oficial.</p>' +
+      '<section class="hero"><div class="wrap">' +
+      '<h1>Găsește <span class="grad">aplicația potrivită</span></h1>' +
+      '<p>Programe pentru Windows, Mac și Linux și unelte AI, explicate în română.</p>' +
       '<button class="hs js-search" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Ce vrei să faci? ex: program de editat poze</span><span class="btn p s" style="flex:none">Caută</span></button>' +
       '<div class="chips">' + chips.map(function (c) { return '<a class="chip" href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div>' +
-      '<div class="oss-row"><a class="osb" href="' + exUrl({ os: 'windows' }) + '">' + SVG.W + 'Windows <small>' + nW + '</small></a><a class="osb" href="' + exUrl({ os: 'mac' }) + '">' + SVG.m + 'Mac <small>' + nM + '</small></a><a class="osb" href="' + exUrl({ os: 'linux' }) + '">' + SVG.l + 'Linux <small>' + nL + '</small></a><a class="osb" href="' + aiListUrl() + '">✨ Unelte AI <small>' + D.ai.length + '</small></a></div>' +
-      '<div class="stats"><span><b>' + D.apps.length + '</b> aplicații</span><span><b>' + nG + '</b> gratuite</span><span><b>' + D.ai.length + '</b> unelte AI</span></div></div></section>' +
-      '<section class="wrap sec" style="margin-top:20px"><div class="cats">' + D.cats.map(function (c) { return '<a class="cat" style="--c:' + c[3] + '" href="' + exUrl({ cat: c[0] }) + '"><i>' + c[2] + '</i><b>' + esc(c[1]) + '</b><small>' + plural(cnt[c[0]] || 0, 'aplicație', 'aplicații') + '</small></a>'; }).join('') + '</div></section>' +
+      '<div class="stats"><span><b>' + D.apps.length + '</b> aplicații</span><span><b>' + nG + '</b> gratuite</span><span><b>' + D.ai.length + '</b> unelte AI</span><span>actualizat ' + esc(fmtDate(D.v)) + '</span></div></div></section>' +
+      '<section class="wrap sec" style="margin-top:8px"><div class="cats">' + D.cats.map(function (c) { return '<a class="cat" style="--c:' + c[3] + '" href="' + exUrl({ cat: c[0] }) + '"><i>' + c[2] + '</i><b>' + esc(c[1]) + '</b><small>' + plural(cnt[c[0]] || 0, 'aplicație', 'aplicații') + '</small></a>'; }).join('') + '</div></section>' +
       sec('🔥 Cele mai populare aplicații', 'Programele folosite de cei mai mulți oameni', ['Vezi toate', exUrl({})], grid(APPS.slice(0, 8), appCard, true)) +
       adHtml('home') +
       sec('✨ Unelte AI populare', 'Asistenți, imagini, video și voce, cu inteligență artificială', ['Toate uneltele AI', aiListUrl()], grid(D.ai.slice(0, 8), aiCard, true)) +

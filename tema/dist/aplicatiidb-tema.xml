@@ -124,21 +124,21 @@ kbd{font:700 11px Manrope,sans-serif;padding:2px 6px;border-radius:6px;border:1p
 .lg.xl{width:84px;height:84px;border-radius:22px;font-size:34px}.lg.xl img{padding:12px}
 
 /* acasă: hero */
-.hero{position:relative;padding:60px 0 30px;text-align:center;overflow:hidden;isolation:isolate}
+.hero{position:relative;padding:34px 0 18px;text-align:center;overflow:hidden;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:-45% -10% auto;height:560px;background:radial-gradient(closest-side,color-mix(in srgb,var(--ac2) 22%,transparent),transparent),radial-gradient(closest-side at 70% 60%,color-mix(in srgb,var(--ac) 18%,transparent),transparent);z-index:-1}
 .kick{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--bd);font-size:13px;font-weight:700;color:var(--tx2)}
 .kick em{font-style:normal;color:#fff;background:var(--hot);padding:1px 7px;border-radius:99px;font-size:11px}
-.hero h1{font-size:clamp(32px,5.2vw,58px);line-height:1.05;margin:18px auto 14px;max-width:840px}
-.hero p{color:var(--tx2);font-size:17px;max-width:640px;margin:0 auto 26px}
-.hs{max-width:680px;margin:0 auto;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:8px 8px 8px 18px;box-shadow:var(--sh);cursor:text}
+.hero h1{font-size:clamp(26px,3.6vw,42px);line-height:1.1;margin:0 auto 8px;max-width:840px}
+.hero p{color:var(--tx2);font-size:15px;max-width:640px;margin:0 auto 18px}
+.hs{max-width:680px;width:100%;margin:0 auto;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:8px 8px 8px 18px;box-shadow:var(--sh);cursor:text}
 .hs svg{width:20px;height:20px;color:var(--mu);flex:none}
-.hs span{flex:1;text-align:left;color:var(--mu);font-weight:600;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.hs span{flex:1;min-width:0;text-align:left;color:var(--mu);font-weight:600;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}.hero .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.hero .chips::-webkit-scrollbar{display:none}
 .chip{padding:7px 13px;border-radius:99px;background:var(--bg2);border:1px solid var(--bd);font-size:13px;font-weight:700;color:var(--tx2);transition:.15s;white-space:nowrap}
 .chip:hover{color:var(--tx);border-color:var(--ac)}
 .chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
-.stats{display:flex;gap:28px;justify-content:center;margin-top:24px;color:var(--mu);font-size:13px;font-weight:700;flex-wrap:wrap}
-.stats b{color:var(--tx);font-size:15px}
+.stats{display:flex;gap:22px;justify-content:center;margin-top:14px;color:var(--mu);font-size:12px;font-weight:700;flex-wrap:wrap}
+.stats b{color:var(--tx);font-size:13px}
 .oss-row{display:flex;gap:12px;justify-content:center;margin-top:22px;flex-wrap:wrap}
 .osb{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:var(--card);border:1px solid var(--bd);font-weight:800;font-size:14px;transition:.15s}
 .osb:hover{border-color:var(--ac);transform:translateY(-2px)}
@@ -230,7 +230,7 @@ kbd{font:700 11px Manrope,sans-serif;padding:2px 6px;border-radius:6px;border:1p
 .osl{display:flex;gap:8px;flex-wrap:wrap}
 .osl span{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:9px;background:var(--bg2);font-size:13px;font-weight:700}
 .osl svg{width:15px;height:15px}
-@media(max-width:560px){.box{padding:18px;border-radius:18px}.tt{align-items:flex-start}.tt h1{font-size:28px}.lg.xl{width:64px;height:64px;border-radius:17px}.cmd span{display:none}.hero{padding-top:38px}.stats{gap:16px}}
+@media(max-width:560px){.box{padding:18px;border-radius:18px}.tt{align-items:flex-start}.tt h1{font-size:28px}.lg.xl{width:64px;height:64px;border-radius:17px}.cmd span{display:none}.hero{padding:22px 0 12px}.hero p{font-size:14px;margin-bottom:14px}.hero .chips{justify-content:flex-start;margin:12px -20px 0;padding:0 20px;-webkit-mask:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 24px),transparent)}.hs{padding:6px 6px 6px 14px;border-radius:15px}.hs span{font-size:14px}.stats{gap:12px;margin-top:12px}.stats span:last-child{display:none}}
 
 /* explorare */
 .ph{padding:30px 0 8px}
@@ -581,20 +581,18 @@ window.ADB={"v":"2026-12-26","cats":[["comunicare","Comunicare","💬","#14b8a6"
 
   /* ---------- prima pagină ---------- */
   function home() {
-    var nW = 0, nM = 0, nL = 0, nG = 0;
-    D.apps.forEach(function (a) { if (a.o.indexOf('W') > -1) nW++; if (a.o.indexOf('m') > -1) nM++; if (a.o.indexOf('l') > -1) nL++; if (free(a)) nG++; });
+    var nG = D.apps.filter(free).length;
     var cnt = {}; D.apps.forEach(function (a) { cnt[a.c] = (cnt[a.c] || 0) + 1; });
     var chips = [['🖼️ Editez poze', exUrl({ cat: 'foto' })], ['📄 Office gratuit', altUrl('office')], ['🎬 Editez video', exUrl({ cat: 'video' })], ['🔒 Parole sigure', exUrl({ cat: 'securitate' })], ['🤖 Unelte AI', aiListUrl()], ['🎮 Jocuri pe PC', exUrl({ cat: 'jocuri' })]];
     var altTop = ['photoshop', 'office', 'teamviewer', 'winrar', 'premiere', 'lightroom', '1password', 'illustrator', 'notion'].map(function (i) { return BYID[i]; }).filter(Boolean);
     render(
-      '<section class="hero"><div class="wrap"><span class="kick"><em>NOU</em> Catalog actualizat ' + esc(fmtDate(D.v)) + '</span>' +
-      '<h1>Găsește <span class="grad">aplicația potrivită</span> pentru orice vrei să faci</h1>' +
-      '<p>' + D.apps.length + ' de programe pentru Windows, Mac și Linux și ' + D.ai.length + ' de unelte AI, explicate în română, cu alternative gratuite și link direct spre site-ul oficial.</p>' +
+      '<section class="hero"><div class="wrap">' +
+      '<h1>Găsește <span class="grad">aplicația potrivită</span></h1>' +
+      '<p>Programe pentru Windows, Mac și Linux și unelte AI, explicate în română.</p>' +
       '<button class="hs js-search" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Ce vrei să faci? ex: program de editat poze</span><span class="btn p s" style="flex:none">Caută</span></button>' +
       '<div class="chips">' + chips.map(function (c) { return '<a class="chip" href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div>' +
-      '<div class="oss-row"><a class="osb" href="' + exUrl({ os: 'windows' }) + '">' + SVG.W + 'Windows <small>' + nW + '</small></a><a class="osb" href="' + exUrl({ os: 'mac' }) + '">' + SVG.m + 'Mac <small>' + nM + '</small></a><a class="osb" href="' + exUrl({ os: 'linux' }) + '">' + SVG.l + 'Linux <small>' + nL + '</small></a><a class="osb" href="' + aiListUrl() + '">✨ Unelte AI <small>' + D.ai.length + '</small></a></div>' +
-      '<div class="stats"><span><b>' + D.apps.length + '</b> aplicații</span><span><b>' + nG + '</b> gratuite</span><span><b>' + D.ai.length + '</b> unelte AI</span></div></div></section>' +
-      '<section class="wrap sec" style="margin-top:20px"><div class="cats">' + D.cats.map(function (c) { return '<a class="cat" style="--c:' + c[3] + '" href="' + exUrl({ cat: c[0] }) + '"><i>' + c[2] + '</i><b>' + esc(c[1]) + '</b><small>' + plural(cnt[c[0]] || 0, 'aplicație', 'aplicații') + '</small></a>'; }).join('') + '</div></section>' +
+      '<div class="stats"><span><b>' + D.apps.length + '</b> aplicații</span><span><b>' + nG + '</b> gratuite</span><span><b>' + D.ai.length + '</b> unelte AI</span><span>actualizat ' + esc(fmtDate(D.v)) + '</span></div></div></section>' +
+      '<section class="wrap sec" style="margin-top:8px"><div class="cats">' + D.cats.map(function (c) { return '<a class="cat" style="--c:' + c[3] + '" href="' + exUrl({ cat: c[0] }) + '"><i>' + c[2] + '</i><b>' + esc(c[1]) + '</b><small>' + plural(cnt[c[0]] || 0, 'aplicație', 'aplicații') + '</small></a>'; }).join('') + '</div></section>' +
       sec('🔥 Cele mai populare aplicații', 'Programele folosite de cei mai mulți oameni', ['Vezi toate', exUrl({})], grid(APPS.slice(0, 8), appCard, true)) +
       adHtml('home') +
       sec('✨ Unelte AI populare', 'Asistenți, imagini, video și voce, cu inteligență artificială', ['Toate uneltele AI', aiListUrl()], grid(D.ai.slice(0, 8), aiCard, true)) +
