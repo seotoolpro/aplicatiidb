@@ -174,5 +174,124 @@
    "Funcționează pe mai multe platforme, având cerințe relativ reduse de sistem."
   ],
   "dezavantaje": []
+ },
+ "brave": {
+  "despre": "Brave este un browser web gratuit și open source, dezvoltat de compania Brave Software și construit pe baza proiectului Chromium. Aplicația rezolvă problema reclamelor intruzive și a urmăririi activității online, oferind mecanisme integrate care blochează reclamele și scripturile de urmărire încă din momentul instalării. Astfel, paginile web se încarcă mai repede, iar intimitatea utilizatorului este protejată pe parcursul navigării.\n\nUtilizarea programului este simplă și similară cu cea a altor browsere cunoscute, fiind disponibil pe Windows, Mac, Linux, Android și iPhone sau iPad. În plus față de navigarea obișnuită, Brave include un mod privat cu integrare a rețelei Tor, măsuri de protecție împotriva tehnicilor de fingerprinting și un sistem opțional de recompense bazat pe criptomonede. Utilizatorii pot alege să vadă anumite reclame dedicate pentru a câștiga jetoane Basic Attention Tokens sau pot naviga fără activarea acestui modul.",
+  "functii": [
+   "Blochează reclamele și modulele de urmărire din start.",
+   "Include un mod de navigare privată integrat cu rețeaua Tor.",
+   "Oferă protecție împotriva tehnicilor de identificare prin browser fingerprinting.",
+   "Permite obținerea de recompense în criptomoneda Basic Attention Tokens.",
+   "Funcționează pe sisteme de operare pentru calculatoare și dispozitive mobile."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii care doresc navigare web mai rapidă, fără reclame și cu protecție sporită a vieții private.",
+  "avantaje": [
+   "Este complet gratuită și open source.",
+   "Blochează automat reclamele și elementele de urmărire.",
+   "Disponibilă pe calculatoare și dispozitive mobile."
+  ],
+  "dezavantaje": [
+   "A întâmpinat critici privind modul de gestionare a linkurilor afiliate.",
+   "Modul de navigare privată a înregistrat vulnerabilități de confidențialitate în trecut."
+  ]
+ },
+ "edge": {
+  "despre": "Microsoft Edge este un browser web cross-platform dezvoltat de Microsoft Corporation, bazat pe proiectul open source Chromium. Aplicația oferă o modalitate eficientă și organizată de a naviga pe internet, adresându-se utilizatorilor care au nevoie de o experiență uniformă pe diverse sisteme de operare. Prin intermediul funcțiilor de sincronizare, istoricul și datele de navigare pot fi accesate fără probleme atât pe calculatoare, cât și pe telefoane mobile sau tablete.\n\nBrowserul include asistentul Copilot integrat și pune la dispoziție instrumente dedicate pentru productivitate și protejarea vieții private. Utilizatorii pot naviga în modul InPrivate, pot preveni urmărirea activității online și au la îndemână opțiuni pentru economisirea memoriei în timpul utilizării intense. De asemenea, Microsoft Edge oferă o funcție practică de citire cu voce a paginilor web, simplificând parcurgerea articolelor și gestionarea conținutului pe parcursul întregii zile.",
+  "functii": [
+   "Integrează asistentul Copilot direct în fereastra de navigare pe internet.",
+   "Reduce consumul de resurse prin modul integrat de economisire a memoriei.",
+   "Permite citirea cu voce tare a articolelor și paginilor web deschise.",
+   "Asigură protecția confidențialității prin prevenirea urmăririi și navigarea discretă în modul InPrivate.",
+   "Sincronizează datele de navigare între calculatoare, telefoane și alte dispozitive conectate.",
+   "Include suport pentru blocarea reclamelor nedorite prin intermediul AdBlock Plus."
+  ],
+  "pentru": "Microsoft Edge este potrivit pentru utilizatorii care doresc un browser modern pe computer sau telefon. Se adresează atât celor orientați spre productivitate, cât și celor preocupați de confidențialitatea online.",
+  "avantaje": [
+   "Este o aplicație gratuită disponibilă pe multiple sisteme de operare.",
+   "Include funcții utile precum Copilot, economisirea memoriei și citirea vocală.",
+   "Oferă opțiuni avansate de confidențialitate, precum prevenirea urmăririi și modul InPrivate."
+  ],
+  "dezavantaje": [
+   "Aplicația are o licență proprietară, nefiind complet open source.",
+   "Nu mai oferă suport pentru sistemele mai vechi Windows 7 și 8."
+  ]
+ },
+ "zoom": {
+  "despre": "Zoom este o aplicație de comunicare dedicată ședințelor video, conferințelor online și colaborării la distanță. Aceasta rezolvă nevoia de a organiza discuții clare și eficiente între echipe sau grupuri mari de persoane, indiferent de locul în care se află participanții. Programul combină apelurile video și audio cu mesageria de grup, funcția de telefon și organizarea de evenimente online sau webinarii, facilitând o comunicare stabilă și fără întreruperi pentru activitățile profesionale sau personale.\n\nUtilizarea aplicației este accesibilă pe multiple platforme, fiind disponibilă direct din browser sau prin intermediul programului instalat pe calculator și telefon. Utilizatorii pot iniția sau programa întâlniri rapide, la care ceilalți se conectează simplu. În timpul sesiunilor, participanții pot colabora prin partajarea conținutului de pe ecran, pot discuta în fereastra de chat integrată și pot înregistra conversațiile pentru a le consulta ulterior. Zoom asigură desfășurarea webinariilor și a apelurilor cu sute de participanți, oferind instrumente clare pentru moderarea și gestionarea fiecărei discuții interactive.",
+  "functii": [
+   "Permite organizarea de ședințe video și apeluri audio individuale sau de grup.",
+   "Oferă partajarea facilă a ecranului în timpul conferințelor și al prezentărilor.",
+   "Include funcția de înregistrare a întâlnirilor pentru revizuirea ulterioară a discuțiilor.",
+   "Pune la dispoziție instrumente dedicate pentru organizarea de webinarii și evenimente online.",
+   "Facilitează colaborarea în echipă prin mesagerie text integrată și apeluri telefonice."
+  ],
+  "pentru": "Zoom se potrivește echipelor de lucru, cadrelor didactice și oricărei persoane care are nevoie de conferințe video sau colaborare la distanță.",
+  "avantaje": [
+   "Funcționează pe o gamă largă de sisteme de operare și direct în browser.",
+   "Include funcții utile de partajare a ecranului și înregistrare a sesiunilor.",
+   "Oferă o variantă gratuită pentru utilizare de bază."
+  ],
+  "dezavantaje": [
+   "Anumite funcții sunt disponibile exclusiv în versiunile plătite.",
+   "Aplicația este proprietară și nu oferă codul sursă deschis."
+  ]
+ },
+ "telegram": {
+  "despre": "Telegram este o aplicație gratuită și open source de mesagerie rapidă bazată pe cloud, dezvoltată de Telegram FZ-LLC. Serviciul rezolvă nevoia de comunicare instantanee și partajare eficientă de fișiere între utilizatori individuali sau comunități extinse. Mesajele și istoricul conversațiilor se sincronizează automat pe toate dispozitivele tale, funcționând independent pe calculatoare, telefoane sau tablete fără a depinde de menținerea telefonului conectat la internet.\n\nAplicația se folosește ușor pentru discuții directe, apeluri de voce sau video și transmisiuni în direct. Utilizatorii pot crea grupuri mari, pot urmări canale publice cu audiență nelimitată și pot trimite documente sau clipuri video de până la 2 GB fiecare. De asemenea, Telegram include instrumente pentru editare foto și video, boți automatizați pentru sarcini dedicate și teme vizuale complet personalizabile pentru adaptarea interfeței la preferințele fiecărui utilizator.",
+  "functii": [
+   "Permite trimiterea de fișiere de orice tip de până la 2 GB.",
+   "Suportă grupuri de discuții cu până la 200.000 de membri.",
+   "Oferă canale publice pentru transmiterea de noutăți către audiențe nelimitate.",
+   "Sincronizează mesajele în mod independent pe toate dispozitivele utilizatorului.",
+   "Permite apeluri de voce și video cu criptare end-to-end.",
+   "Include boți configurabili pentru automatizarea unor sarcini specifice."
+  ],
+  "pentru": "Telegram se potrivește persoanelor care caută o mesagerie rapidă sincronizată pe mai multe dispozitive, dar și comunităților sau echipelor care au nevoie de grupuri mari și transfer de fișiere voluminoase.",
+  "avantaje": [
+   "Sincronizare independentă pe dispozitive fără a necesita menținerea telefonului conectat",
+   "Trimitere de fișiere mari de până la 2 GB fiecare",
+   "Suport pentru grupuri extinse de până la 200.000 de membri"
+  ],
+  "dezavantaje": [
+   "Înregistrarea contului necesită un număr de telefon sau anumite NFT-uri",
+   "Criptarea end-to-end pentru conversații este opțională și limitată la dispozitive mobile"
+  ]
+ },
+ "slack": {
+  "despre": "Slack este o platformă cloud dedicată comunicării și colaborării de echipă, fiind concepută atât pentru afaceri mici, cât și pentru companii mari. Aceasta rezolvă problema dispersării conversațiilor de la locul de muncă, oferind un spațiu centralizat în care se poartă discuțiile și se iau deciziile importante. Prin adunarea la un loc a oamenilor, a informațiilor și a uneltelor de lucru, Slack ajută la avansarea proiectelor și la o conectare mult mai eficientă a colegilor.\n\nÎn practică, comunicarea se structurează pe canale tematice dedicate proiectelor sau departamentelor specifice dintr-o organizație. Utilizatorii pot trimite mesaje prin chat și pot conecta sute de alte aplicații externe pentru a reuni toate resursele necesare. Serviciul poate fi accesat atât de la birou, cât și din mers, funcționând direct în browserul web sau prin aplicații dedicate pentru calculatoare și telefoane mobile.",
+  "functii": [
+   "Organizarea discuțiilor de lucru pe canale dedicate.",
+   "Comunicare rapidă prin mesagerie de tip chat.",
+   "Integrarea a sute de alte aplicații și unelte externe.",
+   "Acces sincronizat pe calculatoare, telefoane mobile și în browser.",
+   "Centralizarea deciziilor și a informațiilor esențiale pentru echipă."
+  ],
+  "pentru": "Slack se potrivește echipelor și companiilor de orice mărime care au nevoie de un spațiu comun pentru comunicare și colaborare profesională.",
+  "avantaje": [
+   "Disponibilitate pe numeroase sisteme de operare și în browser.",
+   "Posibilitatea de integrare cu sute de aplicații de lucru.",
+   "Existența unei versiuni gratuite de utilizare."
+  ],
+  "dezavantaje": [
+   "Anumite funcționalități avansate sunt rezervate planurilor plătite.",
+   "Varianta dedicată pentru Linux se află încă în stadiul beta."
+  ]
+ },
+ "tor": {
+  "despre": "Tor Browser este un navigator web gratuit și open-source, dezvoltat de Tor Project pentru a oferi securitate și confidențialitate ridicată. Aplicația rezolvă problemele legate de monitorizarea conexiunii, supravegherea online și cenzura impusă pe internet. Aceasta funcționează pe baza rețelei Tor, care direcționează traficul prin căi aleatorii printr-o rețea globală formată din peste șapte mii de relee administrate de voluntari, folosind tehnica onion routing.\n\nPentru utilizator, navigarea se desfășoară similar cu a oricărui alt browser, însă traficul este protejat împotriva analizei și urmăririi. Sistemul împiedică persoanele care monitorizează conexiunea să vadă site-urile accesate și ascunde locația fizică reală față de paginile vizitate pe internet. De asemenea, Tor Browser permite accesarea site-urilor web care sunt blocate în anumite rețele, oferind utilizatorilor posibilitatea de a comunica liber și confidențial de pe computere sau dispozitive mobile compatibile.",
+  "functii": [
+   "Direcționează traficul prin relee globale operate de voluntari.",
+   "Ascunde locația fizică a utilizatorului față de site-urile vizitate.",
+   "Blochează monitorizarea conexiunii și urmărirea istoricului de navigare.",
+   "Permite accesul securizat la pagini web restricționate sau cenzurate.",
+   "Protejează comunicarea împotriva analizei traficului prin tehnica onion routing."
+  ],
+  "pentru": "Aplicația este potrivită pentru oricine dorește să își protejeze confidențialitatea online, să prevină urmărirea și să evite cenzura pe internet.",
+  "avantaje": [
+   "Este o aplicație complet gratuită și open-source.",
+   "Protejează anonimitatea prin rutarea traficului prin mii de relee.",
+   "Este disponibilă pe Windows, Mac, Linux și Android."
+  ],
+  "dezavantaje": []
  }
 }
