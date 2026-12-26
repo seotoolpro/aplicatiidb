@@ -196,6 +196,17 @@ kbd{font:700 11px Manrope,sans-serif;padding:2px 6px;border-radius:6px;border:1p
 .frow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .frow::-webkit-scrollbar{display:none}
 .frow .chip{flex:none;cursor:pointer}
+.segs{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.seg{display:flex;align-items:center;gap:10px;min-width:0}
+.seg-l{font-size:12px;font-weight:800;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+.seg-b{display:flex;gap:2px;padding:3px;border-radius:12px;background:var(--bg2);border:1px solid var(--bd);overflow-x:auto;scrollbar-width:none}
+.seg-b::-webkit-scrollbar{display:none}
+.sg{display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:7px 12px;border-radius:9px;font-size:13px;font-weight:700;color:var(--tx2);white-space:nowrap;transition:.15s}
+.sg svg{width:14px;height:14px}
+.sg:hover{color:var(--tx)}
+.sg.on{background:var(--card);color:var(--tx);box-shadow:0 1px 2px rgba(0,0,0,.12),0 2px 8px rgba(0,0,0,.08)}
+:root[data-theme=dark] .sg.on{background:#252b3d}
+@media(max-width:640px){.segs{flex-direction:column;align-items:stretch}.seg{justify-content:space-between}.seg-l{width:58px;flex:none}.seg-b{flex:1}.sg{flex:1;justify-content:center;padding:7px 8px}}
 .cnt{color:var(--mu);font-weight:700;font-size:14px;margin:0 0 12px}
 .empty{padding:50px 20px;text-align:center;color:var(--mu);background:var(--card);border:1px dashed var(--bd);border-radius:18px}
 .empty b{display:block;color:var(--tx);font-size:17px;margin-bottom:4px}

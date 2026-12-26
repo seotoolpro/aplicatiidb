@@ -246,6 +246,9 @@
   }
   var rT; addEventListener('resize', function () { clearTimeout(rT); rT = setTimeout(fitRows, 150); });
 
+  function segRow(label, items, cur, key) {
+    return '<div class="seg"><span class="seg-l">' + label + '</span><div class="seg-b" role="group" aria-label="' + label + '">' + items.map(function (x) { return '<button type="button" class="sg' + ((cur || '') === x[0] ? ' on' : '') + '" data-k="' + key + '" data-v="' + x[0] + '" aria-pressed="' + ((cur || '') === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div></div>';
+  }
   function explore() {
     var st = { cat: Q.get('cat') || '', os: Q.get('os') || '', pret: Q.get('pret') || '' }, shown = 24;
     if (st.cat && !CAT[st.cat]) st.cat = '';
@@ -268,18 +271,18 @@
       $('#ex-c').textContent = plural(L.length, 'aplicație', 'aplicații');
       $('#ex-g').innerHTML = L.length ? grid(L.slice(0, shown), appCard) : '<div class="empty"><b>Nicio aplicație cu aceste filtre</b>Încearcă alt sistem sau altă categorie.</div>';
       $('#ex-m').hidden = L.length <= shown;
-      $$('.fbar .chip[data-k]').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
+      $$('.fbar [data-k]').forEach(function (b) { var on = (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v'); b.classList.toggle('on', on); if (b.classList.contains('sg')) b.setAttribute('aria-pressed', on); });
       var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
       fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac și Linux, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate categoriile']].concat(D.cats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
-      chipRow([['', 'Orice sistem'], ['windows', 'Windows'], ['mac', 'Mac'], ['linux', 'Linux']], st.os, 'os') +
-      chipRow([['', 'Orice preț'], ['gratuite', 'Gratuite'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div>' +
+      '<div class="segs">' + segRow('Sistem', [['', 'Toate'], ['windows', SVG.W + 'Windows'], ['mac', SVG.m + 'Mac'], ['linux', SVG.l + 'Linux']], st.os, 'os') +
+      segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div></div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div><div class="more" id="ex-m"><button class="btn" type="button">Arată mai multe</button></div></div>');
     APP.addEventListener('click', function (e) {
-      var b = e.target.closest('.fbar .chip[data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
+      var b = e.target.closest('.fbar [data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
       if (e.target.closest('#ex-m button')) { shown += 24; draw(); }
     });
     draw();
@@ -298,17 +301,17 @@
       $('#ex-h').textContent = t;
       $('#ex-c').textContent = plural(L.length, 'unealtă', 'unelte');
       $('#ex-g').innerHTML = L.length ? grid(L, aiCard) : '<div class="empty"><b>Nicio unealtă cu aceste filtre</b>Încearcă altă combinație.</div>';
-      $$('.fbar .chip[data-k]').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
+      $$('.fbar [data-k]').forEach(function (b) { var on = (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v'); b.classList.toggle('on', on); if (b.classList.contains('sg')) b.setAttribute('aria-pressed', on); });
       var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
       fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Unelte AI</h1><p>Cele mai bune aplicații cu inteligență artificială, explicate pe scurt: ce fac, cât costă și dacă știu română.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate']].concat(D.aicats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
-      chipRow([['', 'Pentru oricine'], ['s', '🎓 Studenți'], ['c', '🎥 Creatori'], ['a', '💼 Afaceri']], st.pentru, 'pentru') +
-      chipRow([['', 'Orice preț'], ['gratuite', 'Gratuite sau freemium']], st.pret, 'pret') + chipRow([['', 'Orice limbă'], ['1', 'Știu română']], st.ro, 'ro') + '</div>' +
+      '<div class="segs">' + segRow('Pentru', [['', 'Oricine'], ['s', '🎓 Studenți'], ['c', '🎥 Creatori'], ['a', '💼 Afaceri']], st.pentru, 'pentru') +
+      segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite / freemium']], st.pret, 'pret') + segRow('Limbă', [['', 'Toate'], ['1', 'Știu română']], st.ro, 'ro') + '</div></div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div></div>');
-    APP.addEventListener('click', function (e) { var b = e.target.closest('.fbar .chip[data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); draw(); } });
+    APP.addEventListener('click', function (e) { var b = e.target.closest('.fbar [data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); draw(); } });
     draw();
   }
   function aiTool(a) {

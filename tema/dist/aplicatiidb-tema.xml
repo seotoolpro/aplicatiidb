@@ -240,6 +240,17 @@ kbd{font:700 11px Manrope,sans-serif;padding:2px 6px;border-radius:6px;border:1p
 .frow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .frow::-webkit-scrollbar{display:none}
 .frow .chip{flex:none;cursor:pointer}
+.segs{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.seg{display:flex;align-items:center;gap:10px;min-width:0}
+.seg-l{font-size:12px;font-weight:800;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+.seg-b{display:flex;gap:2px;padding:3px;border-radius:12px;background:var(--bg2);border:1px solid var(--bd);overflow-x:auto;scrollbar-width:none}
+.seg-b::-webkit-scrollbar{display:none}
+.sg{display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:7px 12px;border-radius:9px;font-size:13px;font-weight:700;color:var(--tx2);white-space:nowrap;transition:.15s}
+.sg svg{width:14px;height:14px}
+.sg:hover{color:var(--tx)}
+.sg.on{background:var(--card);color:var(--tx);box-shadow:0 1px 2px rgba(0,0,0,.12),0 2px 8px rgba(0,0,0,.08)}
+:root[data-theme=dark] .sg.on{background:#252b3d}
+@media(max-width:640px){.segs{flex-direction:column;align-items:stretch}.seg{justify-content:space-between}.seg-l{width:58px;flex:none}.seg-b{flex:1}.sg{flex:1;justify-content:center;padding:7px 8px}}
 .cnt{color:var(--mu);font-weight:700;font-size:14px;margin:0 0 12px}
 .empty{padding:50px 20px;text-align:center;color:var(--mu);background:var(--card);border:1px dashed var(--bd);border-radius:18px}
 .empty b{display:block;color:var(--tx);font-size:17px;margin-bottom:4px}
@@ -693,6 +704,9 @@ window.ADB={"v":"2026-12-26","cats":[["browsere","Browsere","🌐","#3b82f6"],["
   }
   var rT; addEventListener('resize', function () { clearTimeout(rT); rT = setTimeout(fitRows, 150); });
 
+  function segRow(label, items, cur, key) {
+    return '<div class="seg"><span class="seg-l">' + label + '</span><div class="seg-b" role="group" aria-label="' + label + '">' + items.map(function (x) { return '<button type="button" class="sg' + ((cur || '') === x[0] ? ' on' : '') + '" data-k="' + key + '" data-v="' + x[0] + '" aria-pressed="' + ((cur || '') === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div></div>';
+  }
   function explore() {
     var st = { cat: Q.get('cat') || '', os: Q.get('os') || '', pret: Q.get('pret') || '' }, shown = 24;
     if (st.cat && !CAT[st.cat]) st.cat = '';
@@ -715,18 +729,18 @@ window.ADB={"v":"2026-12-26","cats":[["browsere","Browsere","🌐","#3b82f6"],["
       $('#ex-c').textContent = plural(L.length, 'aplicație', 'aplicații');
       $('#ex-g').innerHTML = L.length ? grid(L.slice(0, shown), appCard) : '<div class="empty"><b>Nicio aplicație cu aceste filtre</b>Încearcă alt sistem sau altă categorie.</div>';
       $('#ex-m').hidden = L.length <= shown;
-      $$('.fbar .chip[data-k]').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
+      $$('.fbar [data-k]').forEach(function (b) { var on = (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v'); b.classList.toggle('on', on); if (b.classList.contains('sg')) b.setAttribute('aria-pressed', on); });
       var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
       fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac și Linux, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate categoriile']].concat(D.cats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
-      chipRow([['', 'Orice sistem'], ['windows', 'Windows'], ['mac', 'Mac'], ['linux', 'Linux']], st.os, 'os') +
-      chipRow([['', 'Orice preț'], ['gratuite', 'Gratuite'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div>' +
+      '<div class="segs">' + segRow('Sistem', [['', 'Toate'], ['windows', SVG.W + 'Windows'], ['mac', SVG.m + 'Mac'], ['linux', SVG.l + 'Linux']], st.os, 'os') +
+      segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div></div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div><div class="more" id="ex-m"><button class="btn" type="button">Arată mai multe</button></div></div>');
     APP.addEventListener('click', function (e) {
-      var b = e.target.closest('.fbar .chip[data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
+      var b = e.target.closest('.fbar [data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); shown = 24; draw(); return; }
       if (e.target.closest('#ex-m button')) { shown += 24; draw(); }
     });
     draw();
@@ -745,17 +759,17 @@ window.ADB={"v":"2026-12-26","cats":[["browsere","Browsere","🌐","#3b82f6"],["
       $('#ex-h').textContent = t;
       $('#ex-c').textContent = plural(L.length, 'unealtă', 'unelte');
       $('#ex-g').innerHTML = L.length ? grid(L, aiCard) : '<div class="empty"><b>Nicio unealtă cu aceste filtre</b>Încearcă altă combinație.</div>';
-      $$('.fbar .chip[data-k]').forEach(function (b) { b.classList.toggle('on', (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v')); });
+      $$('.fbar [data-k]').forEach(function (b) { var on = (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v'); b.classList.toggle('on', on); if (b.classList.contains('sg')) b.setAttribute('aria-pressed', on); });
       var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
       fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Unelte AI</h1><p>Cele mai bune aplicații cu inteligență artificială, explicate pe scurt: ce fac, cât costă și dacă știu română.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate']].concat(D.aicats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
-      chipRow([['', 'Pentru oricine'], ['s', '🎓 Studenți'], ['c', '🎥 Creatori'], ['a', '💼 Afaceri']], st.pentru, 'pentru') +
-      chipRow([['', 'Orice preț'], ['gratuite', 'Gratuite sau freemium']], st.pret, 'pret') + chipRow([['', 'Orice limbă'], ['1', 'Știu română']], st.ro, 'ro') + '</div>' +
+      '<div class="segs">' + segRow('Pentru', [['', 'Oricine'], ['s', '🎓 Studenți'], ['c', '🎥 Creatori'], ['a', '💼 Afaceri']], st.pentru, 'pentru') +
+      segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite / freemium']], st.pret, 'pret') + segRow('Limbă', [['', 'Toate'], ['1', 'Știu română']], st.ro, 'ro') + '</div></div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div></div>');
-    APP.addEventListener('click', function (e) { var b = e.target.closest('.fbar .chip[data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); draw(); } });
+    APP.addEventListener('click', function (e) { var b = e.target.closest('.fbar [data-k]'); if (b) { st[b.getAttribute('data-k')] = b.getAttribute('data-v'); draw(); } });
     draw();
   }
   function aiTool(a) {
