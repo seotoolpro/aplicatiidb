@@ -23,6 +23,7 @@ os.makedirs(SITE)
 tmp = tempfile.mkdtemp()
 shutil.copytree(R, f'{tmp}/r', ignore=shutil.ignore_patterns('node_modules', '.git'))
 if os.path.isdir(f'{R}/node_modules'): os.symlink(f'{R}/node_modules', f'{tmp}/r/node_modules')
+open(f'{tmp}/r/build/gen.py', 'w').write('')   # catalogul e deja generat (build/date.js); nu-l refacem
 cwd = os.getcwd(); os.chdir(f'{tmp}/r')
 sys.argv = ['build.py']
 G = runpy.run_path('tema/build.py', run_name='__main__')
