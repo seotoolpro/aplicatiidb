@@ -2,3 +2,4 @@ data/raw/
 __pycache__/
 tema/test/
 node_modules/
+articole/DE-PUBLICAT-*.html
