@@ -10,3 +10,11 @@ Domeniu propus: www.aplicatiidb.ro (de confirmat la cumpărare).
    actualizat automat; legat în robots.txt; trimis o dată în Search Console.
 3. Ordine: worker testat pe workers.dev → domeniu în Cloudflare → domeniu la Blogger
    → ruta worker-ului → scoatem noindex → Search Console.
+
+## Stare (27 dec. 2026)
+- Domeniul www.aplicatiidb.ro e legat (Blogger + Cloudflare, www pe Proxied, SSL Full).
+- Worker-ul `aplicatiidb` (worker/aplicatiidb.js) e activ pe ruta www.aplicatiidb.ro/*:
+  adrese curate, sitemap-aplicatii.xml, robots.txt, canonică spre adresa curată pentru ?id=,
+  linkurile vechi din articole rescrise automat. Fără redirecționări (site nepublicat).
+- Rămas pentru lansare: scoatem noindex din temă, pornim „Vizibil pentru motoarele de căutare” în Blogger,
+  regula pentru roboții AI (cu facebookexternalhit permis), Search Console + sitemap.

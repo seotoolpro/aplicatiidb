@@ -1,11 +1,11 @@
 (function () {
   'use strict';
   var D = window.ADB; if (!D) return;
-  var root = document.documentElement, PATH = location.pathname;
+  var root = document.documentElement, PATH = window.ADB_PATH || location.pathname;
   var HOME = (root.getAttribute('data-home') || '/').replace(/^https?:\/\/[^/]+/, '') || '/';
   if (HOME.slice(-1) !== '/') HOME += '/';
   var APP = document.getElementById('app'), APP2 = document.getElementById('app2');
-  var Q = new URLSearchParams(location.search);
+  var Q = new URLSearchParams(window.ADB_QS || location.search), SSR = !!window.ADB_SSR;
 
   /* ---------- utilitare ---------- */
   function $(s, c) { return (c || document).querySelector(s); }
@@ -44,11 +44,13 @@
   var GREL = { 'player-video': ['media-center'], 'media-center': ['player-video'], 'player-audio': ['muzica'], muzica: ['player-audio'], 'editor-foto': ['raw', 'desen'], raw: ['editor-foto'], desen: ['editor-foto', 'vectorial'], vectorial: ['desen', 'ui-design'], 'editor-text': ['editor-cod'], 'editor-cod': ['editor-text', 'ide'], captura: ['inregistrare'], inregistrare: ['captura'], 'chat-echipe': ['video-call'], 'video-call': ['chat-echipe'], descarcari: ['torrent', 'descarcare-video'], torrent: ['descarcari'] };
   /* sinonime pentru căutare */
   var SYN = { poze: ['foto', 'imagin', 'poza'], poza: ['foto', 'imagin'], imagini: ['foto', 'poz'], film: ['video', 'player'], filme: ['video', 'player'], muzica: ['audio', 'melodi'], cantece: ['audio', 'melodi'], parola: ['parole'], arhiva: ['arhiv', 'zip', 'rar'], dezarhivare: ['arhiv', 'zip', 'rar'], desen: ['pictur', 'ilustr'], programare: ['cod'], cod: ['programare'], screenshot: ['captur'], antivirus: ['malware'], virus: ['antivirus', 'malware'], descarc: ['descarc', 'torrent'], word: ['office', 'documente'], excel: ['office', 'tabele'], mail: ['e mail'], email: ['e mail'], chat: ['mesagerie', 'chat'], youtube: ['youtube', 'video'], jocuri: ['joc', 'gaming'], tabele: ['excel', 'office'] };
-  function appUrl(i) { return HOME + 'p/aplicatie.html?id=' + encodeURIComponent(i); }
-  function aiUrl(i) { return HOME + 'p/ai.html?id=' + encodeURIComponent(i); }
-  function altUrl(i) { return HOME + 'p/alternative.html?id=' + encodeURIComponent(i); }
-  function exUrl(o) { var p = new URLSearchParams(); for (var k in o) if (o[k]) p.set(k, o[k]); var s = p.toString(); return HOME + 'p/exploreaza.html' + (s ? '?' + s : ''); }
-  function aiListUrl(o) { var p = new URLSearchParams(); for (var k in o || {}) if (o[k]) p.set(k, o[k]); var s = p.toString(); return HOME + 'p/ai.html' + (s ? '?' + s : ''); }
+  /* adrese curate (servite de worker-ul de pe www.aplicatiidb.ro) */
+  function appUrl(i) { return HOME + 'aplicatie/' + encodeURIComponent(i); }
+  function aiUrl(i) { return HOME + 'ai/' + encodeURIComponent(i); }
+  function altUrl(i) { return HOME + 'alternative/' + encodeURIComponent(i); }
+  function listUrl(pag, cur, o) { var p = new URLSearchParams(), c = ''; for (var k in o || {}) if (o[k]) { if (k === 'cat') c = o[k]; else p.set(k, o[k]); } var s = p.toString(); return HOME + (c ? cur + '/' + encodeURIComponent(c) : pag) + (s ? '?' + s : ''); }
+  function exUrl(o) { return listUrl('p/exploreaza.html', 'categorie', o); }
+  function aiListUrl(o) { return listUrl('p/ai.html', 'categorie-ai', o); }
   function free(a) { return a.p !== 'p'; }
 
   /* ---------- pictograme ---------- */
@@ -209,8 +211,7 @@
       '</aside></div></div>' +
       sec('Alternative la ' + esc(a.n), 'Programe asemănătoare' + (rel.some(free) ? ', cele gratuite primele' : ''), ['Toate alternativele', altUrl(a.i)], grid(rel, appCard))
     );
-    ld({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.n, description: a.d, applicationCategory: c.n, operatingSystem: osn.join(', '), url: location.href, sameAs: a.s, offers: { '@type': 'Offer', price: a.p === 'g' ? '0' : undefined, priceCurrency: 'EUR' } });
-    if (a.p !== 'g') delete document.head.lastChild;
+    if (!SSR) ld({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.n, description: a.d, applicationCategory: c.n, operatingSystem: osn.join(', '), url: location.href, sameAs: a.s, offers: { '@type': 'Offer', price: a.p === 'g' ? '0' : undefined, priceCurrency: 'EUR' } });
     faqLd(a, cm, dom, rel);
     loadMedia(a.i, a.n);
   }
@@ -321,7 +322,7 @@
       '<div class="ph"><h1>Alternative la ' + esc(a.n) + '</h1><p>' + esc(a.n) + ': ' + esc(a.d) + ' Dacă vrei altceva' + (a.p !== 'g' ? ' sau o variantă gratuită' : '') + ', iată ' + plural(rel.length, 'program asemănător', 'programe asemănătoare') + (nf ? ', dintre care ' + plural(nf, 'gratuit', 'gratuite') : '') + '.</p>' +
       '<div class="acts"><a class="btn s" href="' + appUrl(a.i) + '">Despre ' + esc(a.n) + '</a></div></div>' + adHtml('lista') +
       '<p class="cnt">' + plural(rel.length, 'alternativă', 'alternative') + '</p>' + grid(rel, appCard) + '</div>');
-    ld({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Alternative la ' + a.n, itemListElement: rel.map(function (x, k) { return { '@type': 'ListItem', position: k + 1, name: x.n, url: location.origin + appUrl(x.i) }; }) });
+    if (!SSR) ld({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Alternative la ' + a.n, itemListElement: rel.map(function (x, k) { return { '@type': 'ListItem', position: k + 1, name: x.n, url: location.origin + appUrl(x.i) }; }) });
   }
 
   /* ---------- explorare ---------- */
@@ -377,8 +378,7 @@
       $('#ex-g').innerHTML = L.length ? grid(L.slice(0, shown), appCard) : '<div class="empty"><b>Nicio aplicație cu aceste filtre</b>Încearcă alt sistem sau altă categorie.</div>';
       $('#ex-m').hidden = L.length <= shown;
       $$('.fbar [data-k]').forEach(function (b) { var on = (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v'); b.classList.toggle('on', on); if (b.classList.contains('sg')) b.setAttribute('aria-pressed', on); });
-      var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
-      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+      history.replaceState(null, '', exUrl(st));
       fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac și Linux, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
@@ -407,8 +407,7 @@
       $('#ex-c').textContent = plural(L.length, 'unealtă', 'unelte');
       $('#ex-g').innerHTML = L.length ? grid(L, aiCard) : '<div class="empty"><b>Nicio unealtă cu aceste filtre</b>Încearcă altă combinație.</div>';
       $$('.fbar [data-k]').forEach(function (b) { var on = (st[b.getAttribute('data-k')] || '') === b.getAttribute('data-v'); b.classList.toggle('on', on); if (b.classList.contains('sg')) b.setAttribute('aria-pressed', on); });
-      var p = new URLSearchParams(); for (var k in st) if (st[k]) p.set(k, st[k]);
-      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+      history.replaceState(null, '', aiListUrl(st));
       fitRows();
     }
     render('<div class="wrap"><div class="ph"><h1 id="ex-h">Unelte AI</h1><p>Cele mai bune aplicații cu inteligență artificială, explicate pe scurt: ce fac, cât costă și dacă știu română.</p></div>' +
