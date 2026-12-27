@@ -96,6 +96,15 @@ for k,((i,n,c,g,p,x,br,fl,wi,site,d),cur) in enumerate(rowsall):
 ids=[a['i'] for a in apps]; assert len(ids)==len(set(ids))
 ai=[{'i':i,'n':n,'f':f,'c':c,'p':p,'ro':int(ro),'s':s,'u':u,'d':d,'dm':urlparse(s).netloc} for i,n,f,c,p,ro,s,u,d in rows('ai.txt',9)]
 mac=[{'i':i,'n':n,'u':'https://www.seotoolpro.ro/p/'+pg+'.html','d':d} for i,n,pg,d in rows('mac-proprii.txt',4)]
+# linkuri corectate automat de robotul lunar (build/linkuri.py); se aplică doar cât timp linkul din listă e cel vechi
+_LF=B+'/linkuri-auto.json'
+if os.path.exists(_LF):
+    _L=json.load(open(_LF))
+    for x in apps+ai:
+        o=_L.get(x['i'])
+        if o and x.get('s')==o['de']:
+            x['s']=o['la']
+            if 'dm' in x: x['dm']=urlparse(o['la']).netloc
 import datetime
 out={'v':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d'),'cats':CATS,'aicats':AICATS,'apps':apps,'ai':ai,'mac':mac}
 js='window.ADB='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';'

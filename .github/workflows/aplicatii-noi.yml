@@ -1,4 +1,4 @@
-name: Aplicații noi (lunar, automat)
+name: Aplicații noi și linkuri (lunar, automat)
 
 on:
   schedule:
@@ -47,6 +47,13 @@ jobs:
         run: python3 build/noi_auto.py --max 30
 
       - name: Construiește catalogul
+        run: python3 tema/build.py > /dev/null
+
+      - name: Verifică linkurile oficiale
+        continue-on-error: true
+        run: python3 build/linkuri.py
+
+      - name: Construiește catalogul (cu linkurile corectate)
         run: python3 tema/build.py
 
       - name: Verificare de siguranță
@@ -63,7 +70,7 @@ jobs:
 
       - name: Publică
         run: |
-          for f in build/noi-auto.txt build/respinse-auto.txt; do [ -f "$f" ] && git add "$f"; done; true
+          for f in build/noi-auto.txt build/respinse-auto.txt build/linkuri-auto.json build/raport-linkuri.txt; do [ -f "$f" ] && git add "$f"; done; true
           if git diff --quiet HEAD -- build/ cdn/ data/winget-ids.txt tema/dist/; then echo "Nicio schimbare."; exit 0; fi
           git config user.name "seotoolpro"
           git config user.email "seotoolpro@users.noreply.github.com"
