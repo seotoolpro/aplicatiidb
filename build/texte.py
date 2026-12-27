@@ -131,7 +131,8 @@ def main():
     token = os.environ.get('GEMINI_KEY')
     if not token:
         sys.exit('lipsește secretul GEMINI_KEY')
-    MODELS = list(gem_models(token)) + (GH_MODELS if os.environ.get('GITHUB_TOKEN') else [])
+    # GitHub Models răspunde acum doar „OK” (serviciul nu mai e disponibil pentru tokenul automat), deci rămânem pe Gemini
+    MODELS = list(gem_models(token)) + (GH_MODELS if os.environ.get('TEXTE_GH_MODELS') else [])
     print('modele în total:', len(MODELS), flush=True)
     F = json.load(open(args.fapte, encoding='utf-8'))
     out = json.load(open(args.out, encoding='utf-8')) if os.path.exists(args.out) else {}
