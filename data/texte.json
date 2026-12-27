@@ -26609,5 +26609,26 @@
    "Accesul nelimitat la scanări și soluții necesită un abonament plătit",
    "Funcționalitatea este limitată pentru utilizatorii care nu optează pentru varianta premium"
   ]
+ },
+ "degoo": {
+  "despre": "Degoo este o soluție de stocare în cloud concepută pentru a păstra în siguranță fotografiile, videoclipurile și documentele utilizatorilor. Aplicația oferă un spațiu gratuit de 20 GB, fiind utilă pentru cei care doresc să își elibereze memoria dispozitivelor mobile sau să aibă o copie de rezervă accesibilă de oriunde. Aceasta funcționează prin stocarea fișierelor pe serverele online, asigurând astfel protecția datelor împotriva pierderii sau deteriorării dispozitivelor fizice.\n\nUtilizarea aplicației este simplă și intuitivă, fiind disponibilă pe Android, iPhone, iPad și prin intermediul browserelor web. După instalare, Degoo poate detecta automat fișierele noi, precum fotografiile proaspăt realizate, și le încarcă direct în cloud fără a necesita intervenția constantă a utilizatorului. Fișierele pot fi accesate ulterior de pe orice computer sau dispozitiv conectat la internet, oferind flexibilitate în gestionarea conținutului personal. Pentru utilizatorii care au nevoie de un spațiu de stocare mai generos decât cel oferit inițial, aplicația pune la dispoziție opțiuni de upgrade către conturi premium contra cost.",
+  "functii": [
+   "Oferă 20 GB de stocare gratuită în cloud pentru fotografii și videoclipuri.",
+   "Realizează copii de rezervă automate pentru fișierele noi de pe dispozitiv.",
+   "Utilizează criptare de nivel militar pentru securizarea tuturor fișierelor stocate.",
+   "Păstrează trei copii ale fiecărui fișier pentru o fiabilitate sporită.",
+   "Permite accesul la fișiere de pe orice computer sau dispozitiv mobil.",
+   "Facilitează restaurarea datelor din cloud în orice moment dorit."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor care doresc o metodă simplă și sigură de a-și stoca fotografiile și documentele în cloud. Este ideală pentru utilizatorii care caută o soluție de backup automat pentru dispozitivele lor mobile.",
+  "avantaje": [
+   "Spațiu gratuit generos de 20 GB.",
+   "Backup automat pentru fișiere.",
+   "Securitate ridicată prin criptare."
+  ],
+  "dezavantaje": [
+   "Spațiul suplimentar necesită un abonament plătit.",
+   "Nu este o aplicație open source."
+  ]
  }
 }
