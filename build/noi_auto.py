@@ -67,11 +67,18 @@ for h in sorted(fh, key=lambda h: -int(h.get('installs_last_month') or 0)):
         if 'Linux' not in cand[k]['platforme']: cand[k]['platforme'].append('Linux')
         cand[k]['pop'] += pop
     else:
-        cand[k] = {'nume': h['name'], 'despre': h.get('summary') or '', 'site': '', 'platforme': ['Linux'], 'pop': pop,
+        cand[k] = {'nume': h['name'], 'despre': h.get('summary') or '', 'site': '', 'fh': h['app_id'], 'platforme': ['Linux'], 'pop': pop,
                    'dezvoltator': h.get('developer_name') or ''}
         nf += 1
     if nf >= A.candidati // 2: break
 C = sorted(cand.values(), key=lambda c: -c['pop'])[:A.candidati]
+for c in C:                                                  # site oficial pentru cele de pe Flathub (din appstream)
+    if not c['site'] and c.get('fh') and not A.dry:
+        try:
+            u = json.loads(urllib.request.urlopen(f"https://flathub.org/api/v2/appstream/{c['fh']}", timeout=30).read()).get('urls') or {}
+            c['site'] = u.get('homepage') or u.get('vcs_browser') or ''
+        except Exception:
+            pass
 print(f'candidați: {len(C)}', flush=True)
 if A.dry:
     for c in C: print(f"  {c['pop']:.1f} {c['nume']} {c['platforme']} — {c['despre'][:60]}")
@@ -88,7 +95,10 @@ ADĂUGĂM doar programe pe care le-ar căuta un om obișnuit sau un profesionist
 muzică, securitate, utilitare, programare (editoare, IDE-uri, unelte cu interfață), jocuri și lansatoare, educație.
 RESPINGEM: drivere, biblioteci, pluginuri, fonturi, unelte de linie de comandă, componente de sistem, programe de nișă
 extremă, versiuni duplicate (beta, nightly, ediții vechi) ale unor programe deja cunoscute, jocuri individuale obscure,
-aplicații de sistem cu nume generic (Calculator, Camera, Image Viewer, Text Editor), extensii pentru GNOME/KDE, orice nu e sigur sau legal (piraterie, cheaturi), programe fără un site oficial clar.
+aplicații de sistem cu nume generic (Calculator, Camera, Image Viewer, Text Editor), extensii pentru GNOME/KDE, orice nu e sigur sau legal (piraterie, cheaturi).
+La programare și AI fii strict: doar unelte larg cunoscute (de exemplu un IDE sau un client de baze de date folosit de mulți);
+respinge utilitarele mici pentru agenți AI, managerii de configurare, aplicațiile de bară de meniu pentru programatori,
+proiectele de câteva luni fără notorietate. Întreabă-te: l-ar căuta un român pe Google? Dacă nu, respinge.
 
 Pentru cele adăugate:
 - cat: una dintre {CATS}
@@ -97,7 +107,7 @@ Pentru cele adăugate:
 - pret: g = gratuit complet, f = freemium (gratuit cu plan plătit), p = plătit (doar cu probă)
 - os: literele platformelor pe care există oficial, în ordinea Wmlaiw (W=Windows, m=Mac, l=Linux, a=Android, i=iPhone, w=Web).
   Include obligatoriu platformele primite în date.
-- site: adresa oficială (https://…), nu GitHub dacă proiectul are site propriu
+- site: adresa oficială (https://…); dacă datele au deja un site, folosește-l exact
 - descriere: o singură propoziție în română corectă, cu diacritice, 60–140 de caractere, concretă, fără reclamă și fără „cel mai bun”.
 
 Exemple din catalog (nume|cat|grup|pret|os|site|descriere):
@@ -106,7 +116,7 @@ FMT = 'Răspunde DOAR cu JSON: {"aplicatii":[{"nume":"exact ca în listă","ok":
 
 def ask(model, batch):
     body = {'systemInstruction': {'parts': [{'text': SYS}]},
-            'contents': [{'role': 'user', 'parts': [{'text': 'PROGRAME:\n' + json.dumps([{k: v for k, v in c.items() if k != 'pop'} for c in batch], ensure_ascii=False) + '\n\n' + FMT}]}],
+            'contents': [{'role': 'user', 'parts': [{'text': 'PROGRAME:\n' + json.dumps([{k: v for k, v in c.items() if k not in ('pop', 'fh')} for c in batch], ensure_ascii=False) + '\n\n' + FMT}]}],
             'generationConfig': {'temperature': 0.2, 'responseMimeType': 'application/json', 'maxOutputTokens': 8192}}
     rq = urllib.request.Request(texte.GAPI + model + ':generateContent', data=json.dumps(body).encode(), method='POST',
                                 headers={'x-goog-api-key': KEY, 'Content-Type': 'application/json'})
@@ -143,7 +153,7 @@ for c in C:
         rej.append(f"{c['nume']}|{(r.get('motiv') or '')[:80]}"); continue
     cat, grp, pret = r.get('cat'), re.sub(r'[^a-z0-9-]', '', (r.get('grup') or '').lower())[:24], r.get('pret')
     os_ = ''.join(ch for ch in 'Wmlaiw' if ch in (r.get('os') or '') or (ch == 'm' and 'Mac' in c['platforme']) or (ch == 'l' and 'Linux' in c['platforme']))
-    site, d = (r.get('site') or c['site']).strip(), re.sub(r'\s+', ' ', r.get('descriere') or '').strip()
+    site, d = (c['site'] or r.get('site') or '').strip(), re.sub(r'\s+', ' ', r.get('descriere') or '').strip()
     bad = (cat not in CATS or not grp or pret not in ('g', 'f', 'p') or not os_ or not re.match(r'https?://[^\s|]+$', site)
            or not 40 <= len(d) <= 170 or '|' in d or not re.search(r'[ăâîșțĂÂÎȘȚ]', d))
     if bad:
