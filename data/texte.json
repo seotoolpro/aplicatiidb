@@ -26630,5 +26630,1926 @@
    "Spațiul suplimentar necesită un abonament plătit.",
    "Nu este o aplicație open source."
   ]
+ },
+ "apple-notes": {
+  "despre": "Apple Notes este aplicația de notițe creată de Apple, inclusă gratuit pe Mac, iPhone și iPad. Rezolvă o problemă simplă, dar frecventă: ai nevoie de un loc rapid unde să notezi idei, liste de cumpărături, parole de Wi-Fi sau pași dintr-o rețetă, iar notițele trebuie să fie disponibile pe toate dispozitivele tale.\n\nNotițele se sincronizează prin iCloud, așa că ce scrii pe telefon apare imediat și pe Mac. Poți crea dosare, liste cu bife, tabele, poți atașa poze și documente scanate cu camera telefonului și poți desena de mână pe iPad. Aplicația vine preinstalată, nu are nevoie de cont separat și se folosește la fel de simplu ca o foaie de hârtie, doar că rămâne mereu ordonată și ușor de căutat.",
+  "functii": [
+   "Sincronizează notițele prin iCloud pe Mac, iPhone și iPad.",
+   "Organizează notițele în dosare și le găsește rapid prin căutare.",
+   "Creează liste cu bife pentru cumpărături sau sarcini.",
+   "Scanează documente cu camera telefonului direct într-o notiță.",
+   "Permite atașarea de poze, tabele și desene de mână."
+  ],
+  "pentru": "Se potrivește oricui folosește dispozitive Apple și vrea un loc simplu și gratuit pentru notițe zilnice, fără să instaleze altceva.",
+  "avantaje": [
+   "Gratuită și preinstalată pe dispozitivele Apple",
+   "Sincronizare automată prin iCloud",
+   "Interfață foarte simplă"
+  ],
+  "dezavantaje": [
+   "Nu există pentru Windows sau Android",
+   "Spațiul pentru atașamente depinde de stocarea iCloud"
+  ]
+ },
+ "fgo": {
+  "despre": "FGO este un program românesc de facturare online, gândit pentru firme mici, PFA-uri și antreprenori care vor să emită facturi corecte fără un program complicat instalat pe calculator. Totul se face din browser, așa că poți lucra de pe orice dispozitiv conectat la internet.\n\nAplicația te ajută să creezi facturi, proforme și chitanțe, să ții evidența clienților și a produselor și să trimiți facturile în sistemul e-Factura, obligatoriu în România. Pe lângă facturare, FGO oferă și funcții de gestiune, astfel încât să vezi ce ai încasat și ce mai ai de primit. Există o variantă gratuită pentru început, iar funcțiile suplimentare sunt disponibile în abonamentele plătite.",
+  "functii": [
+   "Emite facturi, proforme și chitanțe direct din browser.",
+   "Trimite facturile în sistemul e-Factura din România.",
+   "Păstrează evidența clienților și a produselor.",
+   "Oferă funcții de gestiune pentru încasări și stocuri.",
+   "Funcționează de pe orice dispozitiv, fără instalare."
+  ],
+  "pentru": "Este potrivit pentru firme mici, PFA-uri și freelanceri din România care au nevoie de facturare simplă și conformă cu e-Factura.",
+  "avantaje": [
+   "Program românesc, adaptat legislației locale",
+   "Integrare cu e-Factura",
+   "Funcționează din browser, fără instalare"
+  ],
+  "dezavantaje": [
+   "Unele funcții sunt disponibile doar în abonamentele plătite",
+   "Necesită conexiune la internet"
+  ]
+ },
+ "tuxmath": {
+  "despre": "TuxMath este un joc educativ gratuit care îi ajută pe copii să exerseze calculul matematic într-un mod distractiv. Personajul principal este Tux, pinguinul cunoscut din lumea Linux, care trebuie să apere orașele de comete ce cad din cer.\n\nPe fiecare cometă apare un exercițiu, iar copilul trebuie să scrie rapid rezultatul corect pentru a o distruge. Jocul acoperă adunări, scăderi, înmulțiri și împărțiri, cu niveluri tot mai grele pe măsură ce copilul avansează. Astfel, exercițiile repetitive devin un joc în care viteza și atenția contează. TuxMath merge pe Windows, Mac și Linux, este ușor de instalat și poate fi folosit atât acasă, cât și la școală.",
+  "functii": [
+   "Transformă exercițiile de matematică într-un joc cu comete.",
+   "Exersează adunarea, scăderea, înmulțirea și împărțirea.",
+   "Crește dificultatea treptat, pe niveluri.",
+   "Antrenează viteza de calcul și atenția copiilor.",
+   "Rulează pe Windows, Mac și Linux."
+  ],
+  "pentru": "Se potrivește copiilor de vârstă școlară mică și părinților sau profesorilor care vor să facă exercițiile de calcul mai atractive.",
+  "avantaje": [
+   "Complet gratuit",
+   "Face matematica distractivă",
+   "Disponibil pe Windows, Mac și Linux"
+  ],
+  "dezavantaje": [
+   "Nu are versiune pentru telefon sau tabletă",
+   "Grafica este simplă, în stil clasic"
+  ]
+ },
+ "radio-browser": {
+  "despre": "Radio Browser este o bază de date gratuită și deschisă cu peste 40.000 de posturi de radio online din toată lumea. Rezolvă o problemă cunoscută de pasionații de radio: găsirea rapidă a unui post, fie el local, din altă țară sau de un anumit gen muzical, fără să cauți pe zeci de site-uri diferite.\n\nPe site poți căuta posturile după nume, țară, limbă sau etichete precum jazz, știri ori muzică clasică și le poți asculta direct din browser. Lista este întreținută de comunitate, iar datele sunt folosite și de multe aplicații de radio pentru telefon și calculator. Nu ai nevoie de cont și nu plătești nimic, deschizi pagina și începi să asculți.",
+  "functii": [
+   "Oferă o bază de date cu peste 40.000 de posturi radio.",
+   "Caută posturile după nume, țară, limbă sau gen.",
+   "Redă posturile direct în browser.",
+   "Funcționează fără cont și fără instalare.",
+   "Pune datele la dispoziția altor aplicații de radio."
+  ],
+  "pentru": "Este potrivit pentru cei care ascultă radio online și vor să descopere posturi din România sau din alte țări, gratuit.",
+  "avantaje": [
+   "Gratuit și fără cont",
+   "Colecție foarte mare de posturi",
+   "Căutare după țară și gen muzical"
+  ],
+  "dezavantaje": [
+   "Funcționează doar în browser",
+   "Calitatea depinde de fluxul fiecărui post"
+  ]
+ },
+ "hypnotix": {
+  "despre": "Hypnotix este o aplicație IPTV gratuită dezvoltată de echipa Linux Mint. Ea îți permite să urmărești canale TV, filme și seriale prin liste IPTV, direct pe calculatorul cu Linux, într-o interfață simplă și curată.\n\nAplicația nu oferă conținut propriu, ci redă listele de canale pe care le adaugi tu, de exemplu de la furnizorul tău de IPTV sau liste publice cu posturi gratuite. După ce adaugi o listă, canalele sunt grupate pe categorii, iar filmele și serialele apar separat, ca într-o bibliotecă. Hypnotix vine preinstalat în Linux Mint, dar poate fi folosit și pe alte distribuții Linux, fiind o variantă comodă pentru cei care vor să vadă televizor pe calculator.",
+  "functii": [
+   "Redă canale TV din liste IPTV adăugate de utilizator.",
+   "Grupează canalele pe categorii pentru navigare ușoară.",
+   "Afișează separat filmele și serialele din listă.",
+   "Vine preinstalat în Linux Mint.",
+   "Oferă o interfață simplă, potrivită pentru începători."
+  ],
+  "pentru": "Se potrivește utilizatorilor de Linux care au un abonament IPTV sau folosesc liste publice și vor să urmărească televizor pe calculator.",
+  "avantaje": [
+   "Gratuit",
+   "Interfață simplă și curată",
+   "Integrat în Linux Mint"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Linux",
+   "Nu oferă canale proprii, ai nevoie de o listă IPTV"
+  ]
+ },
+ "tivimate": {
+  "despre": "TiviMate este un player IPTV pentru Android TV, apreciat pentru interfața care seamănă cu cea a unui receptor TV clasic. Aplicația îți permite să urmărești canalele din abonamentul tău IPTV cu un ghid de programe clar, ușor de folosit cu telecomanda.\n\nDupă ce adaugi lista primită de la furnizor, canalele apar organizate pe grupe, iar ghidul de programe îți arată ce rulează acum și ce urmează. TiviMate nu oferă canale proprii, ci doar redă listele adăugate de tine. Varianta gratuită acoperă funcțiile de bază, iar în varianta plătită primești opțiuni suplimentare, precum mai multe liste, canale favorite și înregistrări. Este o alegere populară pentru televizoare inteligente și boxe Android TV.",
+  "functii": [
+   "Redă canale din liste IPTV pe Android TV.",
+   "Afișează un ghid de programe clar, ca la televizor.",
+   "Organizează canalele pe grupe și favorite.",
+   "Se folosește comod cu telecomanda.",
+   "Oferă funcții suplimentare în varianta plătită."
+  ],
+  "pentru": "Este potrivit pentru cei care au un abonament IPTV și vor să-l urmărească pe un televizor sau o boxă cu Android TV.",
+  "avantaje": [
+   "Interfață asemănătoare unui receptor TV",
+   "Ghid de programe ușor de citit",
+   "Optimizat pentru telecomandă"
+  ],
+  "dezavantaje": [
+   "Funcțiile avansate sunt doar în varianta plătită",
+   "Disponibil doar pe Android"
+  ]
+ },
+ "hetzner-storage-box": {
+  "despre": "Hetzner Storage Box este un serviciu de stocare online oferit de compania germană Hetzner, cunoscută pentru serverele sale la prețuri accesibile. Serviciul îți oferă un spațiu de stocare pe care îl poți folosi pentru backup, arhive sau fișiere pe care vrei să le ai în siguranță, în afara calculatorului tău.\n\nSpre deosebire de serviciile de cloud pentru publicul larg, Storage Box este gândit mai ales pentru utilizatori cu cunoștințe tehnice. Te conectezi la el prin protocoale standard, iar spațiul poate fi folosit de programe de backup sau montat ca un disc în rețea. Datele sunt păstrate în centrele de date din Europa, iar serviciul se plătește lunar, în funcție de mărimea spațiului ales.",
+  "functii": [
+   "Oferă spațiu de stocare online pentru backup și arhive.",
+   "Se conectează prin protocoale standard de transfer.",
+   "Poate fi folosit de programe de backup automat.",
+   "Păstrează datele în centre de date din Europa.",
+   "Permite alegerea mărimii spațiului în funcție de nevoi."
+  ],
+  "pentru": "Se potrivește utilizatorilor tehnici și firmelor mici care vor un spațiu de backup ieftin, cu date păstrate în Europa.",
+  "avantaje": [
+   "Preț accesibil pentru spațiu mare",
+   "Date păstrate în Europa",
+   "Compatibil cu multe programe de backup"
+  ],
+  "dezavantaje": [
+   "Este un serviciu cu plată",
+   "Configurarea cere cunoștințe tehnice"
+  ]
+ },
+ "backblaze-b2": {
+  "despre": "Backblaze B2 este un serviciu de stocare de fișiere în cloud oferit de Backblaze, o companie americană fondată în 2007 și specializată în stocare și backup. B2 este gândit pentru cei care au de păstrat cantități mari de date, cum ar fi backup-uri, arhive foto și video sau fișierele unui site.\n\nServiciul este compatibil S3, adică funcționează cu multe programe și unelte create inițial pentru Amazon S3. Astfel poți conecta programe de backup, aplicații de sincronizare sau servere fără modificări mari. Plătești în funcție de spațiul folosit, iar prețul este cunoscut ca fiind printre cele accesibile. Gestionarea fișierelor se face dintr-o interfață web sau prin aplicații compatibile.",
+  "functii": [
+   "Stochează volume mari de fișiere în cloud.",
+   "Este compatibil cu programele create pentru Amazon S3.",
+   "Se conectează la programe de backup și sincronizare.",
+   "Oferă o interfață web pentru gestionarea fișierelor.",
+   "Se plătește în funcție de spațiul folosit."
+  ],
+  "pentru": "Este potrivit pentru firme, fotografi, creatori de conținut și utilizatori tehnici care au nevoie de stocare ieftină pentru backup.",
+  "avantaje": [
+   "Preț accesibil",
+   "Compatibil S3",
+   "Funcționează cu multe programe de backup"
+  ],
+  "dezavantaje": [
+   "Este un serviciu cu plată",
+   "Configurarea este mai potrivită pentru utilizatori tehnici"
+  ]
+ },
+ "trakt": {
+  "despre": "Trakt este o comunitate și o aplicație pentru iubitorii de filme și seriale, care te ajută să ții evidența a tot ce ai văzut. În loc să încerci să-ți amintești la ce episod ai rămas, Trakt păstrează istoricul tău și îți arată ce urmează.\n\nPoți marca filmele și episoadele vizionate, poți nota și comenta, iar aplicația îți face recomandări pe baza gusturilor tale și îți arată ce este popular acum și unde poți urmări. Trakt funcționează pe web, pe Android și pe iPhone sau iPad și se poate conecta cu multe aplicații media, care marchează automat ce ai văzut. Înscrierea este gratuită, iar funcțiile suplimentare sunt disponibile în varianta plătită.",
+  "functii": [
+   "Ține evidența filmelor și episoadelor vizionate.",
+   "Arată la ce episod ai rămas în fiecare serial.",
+   "Oferă recomandări pe baza gusturilor tale.",
+   "Permite note, comentarii și liste personale.",
+   "Se conectează cu aplicații media pentru marcare automată."
+  ],
+  "pentru": "Se potrivește celor care urmăresc multe seriale și filme și vor să nu mai piardă șirul episoadelor.",
+  "avantaje": [
+   "Înscriere gratuită",
+   "Recomandări personalizate",
+   "Disponibil pe web și pe telefon"
+  ],
+  "dezavantaje": [
+   "Unele funcții sunt doar în varianta plătită",
+   "Interfața este în limba engleză"
+  ]
+ },
+ "wasabi": {
+  "despre": "Wasabi este un serviciu de stocare în cloud oferit de Wasabi Technologies, o companie americană din Boston fondată în 2015. Serviciul de stocare a fost lansat în 2017 și se adresează celor care au nevoie de spațiu mare pentru backup, arhive și fișiere media.\n\nWasabi este compatibil S3, deci funcționează cu programele și aplicațiile create pentru Amazon S3, de la soluții de backup la unelte de sincronizare. Modelul de preț este simplu: plătești un preț fix pentru spațiul folosit, fără taxe separate pentru descărcarea fișierelor, ceea ce face costurile ușor de estimat. Gestionarea se face dintr-o consolă web sau prin programe compatibile.",
+  "functii": [
+   "Oferă stocare în cloud pentru backup și arhive.",
+   "Este compatibil cu programele pentru Amazon S3.",
+   "Folosește un preț fix pentru spațiul ocupat.",
+   "Permite gestionarea fișierelor dintr-o consolă web.",
+   "Se integrează cu soluții de backup existente."
+  ],
+  "pentru": "Este potrivit pentru firme și utilizatori tehnici care stochează volume mari de date și vor costuri previzibile.",
+  "avantaje": [
+   "Preț fix, ușor de estimat",
+   "Compatibil S3",
+   "Potrivit pentru volume mari de date"
+  ],
+  "dezavantaje": [
+   "Este un serviciu cu plată",
+   "Se adresează mai ales utilizatorilor tehnici"
+  ]
+ },
+ "cloudflare-r2": {
+  "despre": "Cloudflare R2 este serviciul de stocare de fișiere în cloud oferit de Cloudflare, compania cunoscută pentru rețeaua sa care accelerează și protejează site-uri. R2 este gândit pentru a păstra fișiere precum imagini, video, backup-uri sau resursele unui site și aplicații.\n\nAvantajul principal este că nu plătești taxe de trafic atunci când fișierele sunt descărcate, ceea ce poate reduce mult costurile pentru site-urile cu mulți vizitatori. Serviciul are un plan gratuit pentru început, iar peste limitele acestuia plătești în funcție de folosire. Este compatibil cu programele create pentru Amazon S3 și se gestionează din panoul Cloudflare, unde poți crea spații de stocare și încărca fișiere.",
+  "functii": [
+   "Stochează fișiere în cloud pentru site-uri și aplicații.",
+   "Nu percepe taxe pentru traficul de descărcare.",
+   "Oferă un plan gratuit pentru început.",
+   "Este compatibil cu programele pentru Amazon S3.",
+   "Se gestionează din panoul Cloudflare."
+  ],
+  "pentru": "Se potrivește dezvoltatorilor și proprietarilor de site-uri care servesc multe fișiere și vor să evite costurile de trafic.",
+  "avantaje": [
+   "Fără taxe de trafic",
+   "Are plan gratuit",
+   "Compatibil S3"
+  ],
+  "dezavantaje": [
+   "Peste limitele gratuite se plătește",
+   "Se adresează mai ales utilizatorilor tehnici"
+  ]
+ },
+ "s3-browser": {
+  "despre": "S3 Browser este un program pentru Windows care îți permite să gestionezi fișierele din Amazon S3 și Amazon CloudFront la fel de ușor ca într-un explorator de fișiere. În loc să folosești comenzi sau consola web, vezi spațiile de stocare și fișierele într-o fereastră obișnuită.\n\nPoți încărca și descărca fișiere, crea dosare, muta sau șterge conținut și modifica permisiunile de acces. Programul este gratuit pentru uz personal, iar pentru funcții suplimentare și folosire în firme există o versiune plătită. Este util pentru cei care lucrează des cu stocarea Amazon și vor o interfață vizuală rapidă, fără să învețe linia de comandă.",
+  "functii": [
+   "Afișează fișierele din Amazon S3 ca într-un explorator.",
+   "Încarcă și descarcă fișiere cu ușurință.",
+   "Permite crearea de dosare și mutarea fișierelor.",
+   "Modifică permisiunile de acces la fișiere.",
+   "Lucrează și cu Amazon CloudFront."
+  ],
+  "pentru": "Este potrivit pentru dezvoltatori și administratori care folosesc Amazon S3 pe Windows și vor o interfață vizuală.",
+  "avantaje": [
+   "Interfață simplă, ca un explorator",
+   "Gratuit pentru uz personal",
+   "Nu necesită linia de comandă"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Windows",
+   "Funcțiile avansate sunt în versiunea plătită"
+  ]
+ },
+ "urbackup": {
+  "despre": "UrBackup este un sistem gratuit de backup care salvează automat datele de pe mai multe calculatoare dintr-o casă sau dintr-o firmă mică. Funcționează pe principiul server și client: instalezi serverul pe un calculator sau pe un NAS, iar pe celelalte calculatoare instalezi clientul.\n\nDupă configurare, backup-urile se fac singure, la intervale stabilite, fără să întrerupă lucrul obișnuit. UrBackup poate salva atât fișiere și dosare alese, cât și imagini complete ale discului, utile pentru restaurarea întregului sistem după o defecțiune. Totul se urmărește dintr-o interfață web, unde vezi ce calculatoare au fost salvate și când. Funcționează pe Windows și Linux. Este o soluție bună pentru cine vrea liniște, fără să mai copieze manual fișierele importante.",
+  "functii": [
+   "Face backup automat pentru mai multe calculatoare.",
+   "Salvează fișiere alese sau imagini complete ale discului.",
+   "Rulează backup-urile fără să întrerupă lucrul.",
+   "Se administrează dintr-o interfață web.",
+   "Funcționează pe Windows și Linux."
+  ],
+  "pentru": "Se potrivește familiilor și firmelor mici care vor backup automat pentru toate calculatoarele, fără costuri de licență.",
+  "avantaje": [
+   "Gratuit",
+   "Backup automat și centralizat",
+   "Poate salva imagini complete ale discului"
+  ],
+  "dezavantaje": [
+   "Necesită un calculator sau NAS pentru server",
+   "Configurarea inițială cere puțină experiență"
+  ]
+ },
+ "backuppc": {
+  "despre": "BackupPC este un pachet gratuit de backup de pe disc pe disc, cu interfață web, creat pentru rețele mici. Serverul rulează pe Linux și poate salva datele de pe calculatoare cu Linux, Windows sau Mac din aceeași rețea, fără să fie nevoie să instalezi un program pe fiecare dintre ele.\n\nUn avantaj important este că fișierele identice sunt păstrate o singură dată, chiar dacă apar pe mai multe calculatoare, ceea ce economisește mult spațiu pe disc. Backup-urile se programează automat, iar restaurarea unui fișier se face din interfața web, în câteva clicuri. BackupPC este potrivit pentru administratori care vor o soluție stabilă, centralizată și fără costuri de licență.",
+  "functii": [
+   "Face backup centralizat pentru calculatoarele din rețea.",
+   "Păstrează o singură dată fișierele identice.",
+   "Programează backup-urile automat.",
+   "Restaurează fișiere dintr-o interfață web.",
+   "Nu necesită program instalat pe fiecare calculator."
+  ],
+  "pentru": "Este potrivit pentru administratorii de rețele mici și pentru utilizatorii Linux avansați care vor backup centralizat.",
+  "avantaje": [
+   "Gratuit",
+   "Economisește spațiu prin eliminarea duplicatelor",
+   "Administrare prin interfață web"
+  ],
+  "dezavantaje": [
+   "Serverul rulează doar pe Linux",
+   "Configurarea este destinată utilizatorilor tehnici"
+  ]
+ },
+ "areca-backup": {
+  "despre": "Areca Backup este un program gratuit de backup personal pentru fișiere, scris în Java și disponibil pentru Windows și Linux. Scopul lui este să îți salveze documentele, pozele și alte fișiere importante într-o altă locație, astfel încât să le poți recupera dacă ceva se strică.\n\nProgramul păstrează mai multe versiuni ale fișierelor, deci poți reveni la o variantă mai veche a unui document, nu doar la ultima. Poți alege ce dosare salvezi, unde se păstrează copiile și dacă acestea sunt comprimate. Areca nu mai este dezvoltat activ, dar rămâne o soluție simplă pentru backup local. Interfața este clasică și se configurează destul de ușor.",
+  "functii": [
+   "Salvează fișierele și dosarele alese într-o altă locație.",
+   "Păstrează mai multe versiuni ale fiecărui fișier.",
+   "Permite comprimarea copiilor de siguranță.",
+   "Restaurează fișierele la o versiune anterioară.",
+   "Funcționează pe Windows și Linux."
+  ],
+  "pentru": "Se potrivește utilizatorilor care vor un program simplu și gratuit pentru backup local, cu versiuni ale fișierelor.",
+  "avantaje": [
+   "Gratuit",
+   "Păstrează versiuni ale fișierelor",
+   "Configurare destul de simplă"
+  ],
+  "dezavantaje": [
+   "Nu mai este dezvoltat activ",
+   "Nu există pentru Mac"
+  ]
+ },
+ "paragon-backup-recovery": {
+  "despre": "Paragon Backup & Recovery este un program gratuit pentru Windows care te ajută să faci copii de siguranță ale calculatorului și să le restaurezi atunci când apare o problemă. Poate salva un întreg disc, o partiție sau doar anumite fișiere și dosare.\n\nCopiile se pot programa să ruleze automat, astfel încât să ai mereu un backup recent fără să-ți amintești de el. Dacă Windows nu mai pornește sau un disc se defectează, poți restaura sistemul din copia salvată. Programul oferă și unelte pentru crearea unui mediu de recuperare, util atunci când calculatorul nu mai pornește normal. Interfața este organizată pe pași, astfel încât și utilizatorii mai puțin tehnici să se descurce.",
+  "functii": [
+   "Face backup pentru disc, partiție sau fișiere alese.",
+   "Programează copiile de siguranță automat.",
+   "Restaurează sistemul după defecțiuni.",
+   "Creează un mediu de recuperare pentru pornirea calculatorului.",
+   "Ghidează utilizatorul prin pași simpli."
+  ],
+  "pentru": "Este potrivit pentru utilizatorii de Windows care vor să își protejeze sistemul și fișierele cu un program gratuit.",
+  "avantaje": [
+   "Gratuit",
+   "Poate salva întregul disc",
+   "Backup programat automat"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Windows",
+   "Opțiunile avansate pot părea complicate la început"
+  ]
+ },
+ "nextcloud-desktop": {
+  "despre": "Nextcloud Desktop este programul oficial care sincronizează fișierele de pe calculatorul tău cu un server Nextcloud. Nextcloud este o alternativă la Google Drive sau Dropbox pe care o poți găzdui singur sau la un furnizor ales de tine, astfel încât datele rămân sub controlul tău.\n\nDupă ce te conectezi la server, alegi ce dosare vrei să sincronizezi, iar programul păstrează automat aceeași versiune a fișierelor pe calculator și pe server. Modificările făcute pe un dispozitiv apar și pe celelalte. Poți folosi și fișiere virtuale, care apar în explorator, dar se descarcă doar când le deschizi, economisind spațiu. Programul este gratuit și open source și funcționează pe Windows, Mac și Linux.",
+  "functii": [
+   "Sincronizează dosarele alese cu serverul Nextcloud.",
+   "Păstrează aceleași fișiere pe toate calculatoarele.",
+   "Oferă fișiere virtuale care se descarcă la deschidere.",
+   "Permite partajarea fișierelor direct din explorator.",
+   "Funcționează pe Windows, Mac și Linux."
+  ],
+  "pentru": "Se potrivește celor care folosesc un server Nextcloud, acasă sau la firmă, și vor fișierele sincronizate pe calculator.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Datele rămân pe serverul ales de tine",
+   "Disponibil pe toate sistemele desktop"
+  ],
+  "dezavantaje": [
+   "Ai nevoie de un server Nextcloud",
+   "Viteza depinde de serverul folosit"
+  ]
+ },
+ "seafile-drive": {
+  "despre": "Seafile Drive este clientul care îți permite să accesezi bibliotecile dintr-un server Seafile ca pe un disc virtual, direct din exploratorul de fișiere de pe Windows sau Mac. Seafile este un sistem open source de găzduire a fișierelor, în care datele sunt păstrate pe un server central, iar utilizatorii le accesează de pe mai multe dispozitive.\n\nAvantajul discului virtual este că vezi toate fișierele fără să le descarci pe toate. Un fișier se descarcă doar când îl deschizi, iar modificările se trimit automat pe server. Astfel poți lucra cu biblioteci foarte mari chiar și pe un laptop cu spațiu limitat. Programul este gratuit și se folosește împreună cu un server Seafile.",
+  "functii": [
+   "Afișează bibliotecile Seafile ca un disc virtual.",
+   "Descarcă fișierele doar când le deschizi.",
+   "Trimite automat modificările pe server.",
+   "Economisește spațiu pe calculator.",
+   "Funcționează pe Windows și Mac."
+  ],
+  "pentru": "Este potrivit pentru echipele și utilizatorii care au un server Seafile și lucrează cu multe fișiere.",
+  "avantaje": [
+   "Gratuit",
+   "Nu ocupă spațiu pentru toate fișierele",
+   "Se folosește din exploratorul obișnuit"
+  ],
+  "dezavantaje": [
+   "Ai nevoie de un server Seafile",
+   "Nu există pentru Linux"
+  ]
+ },
+ "photoprism": {
+  "despre": "PhotoPrism este o galerie foto pe care o găzduiești singur, pe un server sau pe un NAS, și o accesezi din browser. Este o alternativă la Google Photos pentru cei care vor să-și păstreze pozele acasă, fără să le încarce în cloud-ul altor companii.\n\nAplicația organizează automat colecția: recunoaște obiecte și scene cu ajutorul inteligenței artificiale, poate grupa fețele și afișează pozele pe hartă, după locul în care au fost făcute. Poți căuta după cuvinte precum plajă sau câine și găsești rapid imaginile potrivite. Există o variantă gratuită, iar funcțiile suplimentare sunt disponibile prin abonament, care susține și dezvoltarea proiectului.",
+  "functii": [
+   "Organizează pozele într-o galerie accesibilă din browser.",
+   "Recunoaște obiecte și scene cu inteligență artificială.",
+   "Grupează pozele după fețe.",
+   "Afișează imaginile pe hartă, după locație.",
+   "Permite căutarea pozelor după cuvinte."
+  ],
+  "pentru": "Se potrivește celor care au un server sau un NAS acasă și vor o alternativă privată la Google Photos.",
+  "avantaje": [
+   "Pozele rămân pe serverul tău",
+   "Organizare automată cu AI",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Necesită un server sau NAS",
+   "Unele funcții sunt disponibile doar prin abonament"
+  ]
+ },
+ "piwigo": {
+  "despre": "Piwigo este o galerie foto online gratuită și open source, creată inițial de Pierrick Le Gall. O instalezi pe propriul server sau pe un găzduitor web și obții un site complet pentru pozele tale, pe care îl controlezi în totalitate.\n\nPozele se organizează în albume și pe etichete, iar tu decizi cine vede fiecare album, prin conturi și permisiuni. Piwigo este folosit de fotografi, familii, asociații și instituții care vor să publice colecții mari de imagini. Funcțiile pot fi extinse cu numeroase pluginuri și teme. Există și aplicații pentru Android și iPhone sau iPad, din care poți încărca poze direct de pe telefon.",
+  "functii": [
+   "Creează o galerie foto pe propriul server.",
+   "Organizează pozele în albume și pe etichete.",
+   "Controlează cine vede fiecare album.",
+   "Se extinde cu pluginuri și teme.",
+   "Permite încărcarea pozelor din aplicațiile de telefon."
+  ],
+  "pentru": "Este potrivit pentru fotografi, familii și organizații care vor o galerie foto proprie, fără abonamente.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Control total asupra pozelor",
+   "Multe pluginuri și teme"
+  ],
+  "dezavantaje": [
+   "Necesită un server sau un găzduitor web",
+   "Instalarea cere puțină experiență tehnică"
+  ]
+ },
+ "pairdrop": {
+  "despre": "PairDrop este o aplicație web gratuită care îți permite să trimiți fișiere între dispozitive direct din browser, într-un mod asemănător cu AirDrop de la Apple. Funcționează între telefoane, tablete și calculatoare, indiferent dacă folosesc Android, iPhone, Windows, Mac sau Linux.\n\nDeschizi pagina PairDrop pe ambele dispozitive, iar acestea se văd automat dacă sunt în aceeași rețea Wi-Fi. Apoi alegi dispozitivul și trimiți poze, documente sau text. Dispozitivele din rețele diferite pot fi asociate o singură dată, printr-un cod. Fișierele se transferă direct între dispozitive, fără să fie urcate într-un cloud. Nu ai nevoie de cont și nici de instalare. Este o soluție practică atunci când AirDrop nu este disponibil, de exemplu între un iPhone și un calculator cu Windows.",
+  "functii": [
+   "Trimite fișiere între dispozitive direct din browser.",
+   "Găsește automat dispozitivele din aceeași rețea Wi-Fi.",
+   "Asociază dispozitive din rețele diferite printr-un cod.",
+   "Permite trimiterea de text și mesaje scurte.",
+   "Funcționează fără cont și fără instalare."
+  ],
+  "pentru": "Se potrivește oricui vrea să mute rapid poze sau fișiere între telefon și calculator, mai ales între sisteme diferite.",
+  "avantaje": [
+   "Gratuit și fără cont",
+   "Funcționează pe orice sistem cu browser",
+   "Transfer direct, fără cloud"
+  ],
+  "dezavantaje": [
+   "Ambele dispozitive trebuie să aibă pagina deschisă",
+   "Transferul depinde de calitatea conexiunii"
+  ]
+ },
+ "google-one": {
+  "despre": "Google One este abonamentul Google care îți oferă spațiu de stocare suplimentar, împărțit între Google Drive, Gmail și Google Foto. Când spațiul gratuit din contul Google se umple, nu mai poți primi e-mailuri sau salva poze, iar Google One rezolvă această problemă.\n\nAlegi planul cu spațiul de care ai nevoie și îl poți împărți cu membrii familiei, fiecare păstrându-și fișierele private. Pe lângă spațiu, abonamentul include și alte beneficii, în funcție de plan, precum funcții suplimentare de editare în Google Foto sau acces la funcții AI. Abonamentul se gestionează din aplicațiile pentru Android și iPhone sau iPad ori de pe site.",
+  "functii": [
+   "Mărește spațiul pentru Drive, Gmail și Google Foto.",
+   "Permite împărțirea spațiului cu familia.",
+   "Păstrează fișierele fiecărui membru private.",
+   "Include beneficii suplimentare în funcție de plan.",
+   "Se gestionează din aplicație sau de pe site."
+  ],
+  "pentru": "Este potrivit pentru cei care și-au umplut spațiul gratuit din contul Google și vor să păstreze toate pozele și e-mailurile.",
+  "avantaje": [
+   "Spațiu comun pentru toate serviciile Google",
+   "Poate fi împărțit cu familia",
+   "Se activează rapid"
+  ],
+  "dezavantaje": [
+   "Este un abonament cu plată",
+   "Beneficiile diferă în funcție de plan"
+  ]
+ },
+ "mentimeter": {
+  "despre": "Mentimeter este o platformă web, dezvoltată de o companie din Stockholm, care face prezentările și orele mai interactive. În loc ca publicul doar să asculte, participanții pot răspunde la sondaje, întrebări și chestionare direct de pe telefon, în timp real.\n\nCreezi prezentarea în browser, adaugi întrebări cu variante de răspuns, nori de cuvinte sau scale de evaluare, iar participanții intră pe site cu un cod afișat pe ecran. Rezultatele apar instant, sub formă de grafice. Mentimeter este folosit de profesori, traineri și companii, la cursuri, ședințe sau conferințe. Există un plan gratuit, cu limite, iar funcțiile complete sunt disponibile în abonamentele plătite.",
+  "functii": [
+   "Creează sondaje și întrebări live pentru prezentări.",
+   "Permite participanților să răspundă de pe telefon.",
+   "Afișează rezultatele instant, sub formă de grafice.",
+   "Oferă nori de cuvinte și chestionare de tip quiz.",
+   "Participanții intră cu un cod, fără cont."
+  ],
+  "pentru": "Se potrivește profesorilor, trainerilor și celor care țin prezentări și vor să implice publicul.",
+  "avantaje": [
+   "Face prezentările interactive",
+   "Participanții nu au nevoie de cont",
+   "Are plan gratuit"
+  ],
+  "dezavantaje": [
+   "Planul gratuit are limite",
+   "Funcțiile complete sunt doar în abonamentele plătite"
+  ]
+ },
+ "rufus": {
+  "despre": "Rufus este un utilitar gratuit și open source pentru Windows care formatează stick-uri USB și creează stick-uri bootabile. Este folosit mai ales atunci când vrei să instalezi Windows sau o distribuție Linux pe un calculator, pornind de pe stick.\n\nAlegi stick-ul, selectezi fișierul ISO al sistemului de operare, iar Rufus pregătește totul pentru pornire. Programul alege automat setările potrivite, dar îți permite și să le modifici, de exemplu tipul de partiție sau sistemul de fișiere. Este apreciat pentru viteză și pentru faptul că nu are nevoie de instalare: îl descarci și îl rulezi. Rufus este util și pentru tehnicieni care reinstalează des sisteme.",
+  "functii": [
+   "Creează stick-uri USB bootabile din fișiere ISO.",
+   "Pregătește stick-uri pentru instalarea Windows sau Linux.",
+   "Formatează stick-uri USB rapid.",
+   "Alege automat setările potrivite pentru pornire.",
+   "Rulează fără instalare."
+  ],
+  "pentru": "Este potrivit pentru oricine vrea să instaleze sau să reinstaleze un sistem de operare de pe stick USB.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Rapid și ușor de folosit",
+   "Nu necesită instalare"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Windows",
+   "Ștergerea datelor de pe stick este obligatorie la creare"
+  ]
+ },
+ "ventoy": {
+  "despre": "Ventoy este un instrument gratuit și open source care transformă un singur stick USB într-un stick bootabil pentru mai multe sisteme de operare. Spre deosebire de alte programe, nu trebuie să rescrii stick-ul de fiecare dată când vrei alt sistem.\n\nInstalezi Ventoy o singură dată pe stick, apoi doar copiezi fișierele ISO pe el, la fel ca pe orice alt fișier. Când pornești calculatorul de pe stick, apare un meniu din care alegi ce sistem vrei să pornești: Windows, diferite distribuții Linux sau unelte de recuperare. Poți adăuga sau șterge oricând fișiere ISO. Restul spațiului de pe stick poate fi folosit în continuare pentru fișiere obișnuite.",
+  "functii": [
+   "Pornește mai multe sisteme de operare de pe un stick.",
+   "Funcționează doar prin copierea fișierelor ISO.",
+   "Afișează un meniu de alegere la pornire.",
+   "Permite adăugarea și ștergerea ISO-urilor oricând.",
+   "Lasă spațiu liber pentru fișiere obișnuite."
+  ],
+  "pentru": "Se potrivește tehnicienilor și pasionaților care testează sau instalează des sisteme de operare diferite.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Un singur stick pentru mai multe sisteme",
+   "Nu rescrii stick-ul la fiecare ISO"
+  ],
+  "dezavantaje": [
+   "Programul de instalare este doar pentru Windows în catalog",
+   "Unele calculatoare pot cere setări speciale la pornire"
+  ]
+ },
+ "vmware": {
+  "despre": "VMware Workstation este un program profesional pentru mașini virtuale, care îți permite să rulezi alte sisteme de operare în ferestre separate, pe același calculator. De exemplu, poți folosi Linux pe un calculator cu Windows sau poți testa o versiune nouă de Windows fără să-ți afectezi sistemul principal.\n\nCreezi o mașină virtuală, îi aloci memorie, procesor și spațiu pe disc, apoi instalezi sistemul dorit dintr-un fișier ISO. Poți salva stări ale mașinii și reveni la ele oricând, ceea ce este foarte util pentru teste. Programul este acum gratuit pentru uz personal și funcționează pe Windows și Linux. Este folosit de programatori, administratori și studenți.",
+  "functii": [
+   "Rulează alte sisteme de operare în mașini virtuale.",
+   "Permite alocarea de memorie, procesor și disc.",
+   "Salvează stări ale mașinii pentru revenire rapidă.",
+   "Instalează sisteme din fișiere ISO.",
+   "Funcționează pe Windows și Linux."
+  ],
+  "pentru": "Este potrivit pentru programatori, administratori, studenți și oricine vrea să testeze sisteme fără risc.",
+  "avantaje": [
+   "Gratuit pentru uz personal",
+   "Funcții profesionale",
+   "Permite salvarea stărilor mașinii"
+  ],
+  "dezavantaje": [
+   "Nu există pentru Mac",
+   "Are nevoie de un calculator cu resurse suficiente"
+  ]
+ },
+ "notepad-plus": {
+  "despre": "Notepad++ este un editor de text și cod sursă gratuit pentru Windows, folosit de milioane de programatori și utilizatori obișnuiți. Este mult mai capabil decât Notepad-ul din Windows, dar rămâne rapid și ușor, pornind în câteva secunde chiar și pe calculatoare mai vechi.\n\nEditorul colorează codul pentru zeci de limbaje de programare, ceea ce îl face mult mai ușor de citit. Poți lucra cu mai multe fișiere deschise în file, poți căuta și înlocui text în mai multe fișiere deodată și poți compara documente. Funcțiile se pot extinde cu pluginuri. Este util atât pentru programare, cât și pentru editarea rapidă a fișierelor de configurare.",
+  "functii": [
+   "Colorează codul pentru zeci de limbaje de programare.",
+   "Deschide mai multe fișiere în file separate.",
+   "Caută și înlocuiește text în mai multe fișiere.",
+   "Se extinde cu pluginuri.",
+   "Pornește rapid chiar și pe calculatoare vechi."
+  ],
+  "pentru": "Se potrivește programatorilor, administratorilor și oricui editează des fișiere text pe Windows.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Foarte rapid și ușor",
+   "Multe pluginuri disponibile"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Windows",
+   "Interfața are un aspect clasic"
+  ]
+ },
+ "synology-photos": {
+  "despre": "Synology Photos este aplicația care îți permite să păstrezi și să organizezi pozele pe un NAS Synology, la tine acasă, ca o alternativă privată la Google Photos. Pentru a o folosi, ai nevoie de un NAS Synology cu serviciul Synology Photos activat.\n\nAplicația de telefon poate face backup automat la pozele și clipurile tale, imediat ce le faci. Pozele se organizează în albume, pe date și pe locuri, iar fețele pot fi recunoscute și grupate automat. Poți partaja albume cu familia sau prietenii, printr-un link. Synology Photos este gratuită și există pentru Windows, Android și iPhone sau iPad, iar pozele rămân pe dispozitivul tău, nu într-un cloud străin.",
+  "functii": [
+   "Face backup automat la pozele de pe telefon.",
+   "Organizează pozele în albume, pe date și locuri.",
+   "Recunoaște și grupează fețele automat.",
+   "Partajează albume cu familia printr-un link.",
+   "Păstrează pozele pe NAS-ul tău Synology."
+  ],
+  "pentru": "Este potrivită pentru cei care au un NAS Synology și vor să-și păstreze pozele acasă, nu în cloud.",
+  "avantaje": [
+   "Gratuită",
+   "Pozele rămân pe NAS-ul tău",
+   "Backup automat de pe telefon"
+  ],
+  "dezavantaje": [
+   "Necesită un NAS Synology",
+   "Nu funcționează fără serviciul Synology Photos activat"
+  ]
+ },
+ "putty": {
+  "despre": "PuTTY este un client SSH și Telnet gratuit, creat de Simon Tatham, folosit de foarte mult timp pentru conectarea la servere. Este programul clasic pe care administratorii și programatorii îl folosesc pe Windows pentru a lucra în linia de comandă a unui server aflat la distanță.\n\nIntroduci adresa serverului, alegi tipul conexiunii și te conectezi într-o fereastră de terminal. Poți salva sesiunile, astfel încât să te conectezi rapid la serverele folosite des, și poți folosi chei SSH pentru autentificare mai sigură. Pachetul include și unelte suplimentare, de exemplu pentru generarea cheilor și pentru transferul de fișiere. PuTTY este mic, rapid și open source.",
+  "functii": [
+   "Se conectează la servere prin SSH și Telnet.",
+   "Salvează sesiunile pentru conectare rapidă.",
+   "Permite autentificarea cu chei SSH.",
+   "Include o unealtă pentru generarea cheilor.",
+   "Oferă unelte pentru transferul de fișiere."
+  ],
+  "pentru": "Se potrivește administratorilor de servere, programatorilor și studenților care lucrează cu servere la distanță.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Mic și rapid",
+   "Folosit pe scară largă, ușor de găsit ajutor"
+  ],
+  "dezavantaje": [
+   "În catalog este disponibil pentru Windows",
+   "Interfața de configurare este destul de veche"
+  ]
+ },
+ "windows-terminal": {
+  "despre": "Windows Terminal este terminalul modern dezvoltat de Microsoft pentru Windows, gratuit și open source. El adună într-un singur loc Command Prompt, PowerShell și liniile de comandă ale distribuțiilor Linux instalate prin WSL.\n\nPoți deschide mai multe file și panouri în aceeași fereastră, fiecare cu altă linie de comandă, ceea ce face lucrul mult mai comod. Aspectul se poate personaliza în detaliu: teme de culori, fonturi, fundaluri și scurtături de tastatură. Textul este afișat clar, inclusiv caracterele speciale și emoji. Windows Terminal vine preinstalat pe versiunile noi de Windows și poate fi instalat și pe cele mai vechi. Este o unealtă utilă atât pentru programatori, cât și pentru cei care rulează din când în când comenzi în Windows.",
+  "functii": [
+   "Adună Command Prompt, PowerShell și WSL într-o fereastră.",
+   "Deschide mai multe file și panouri.",
+   "Permite personalizarea temelor, fonturilor și fundalurilor.",
+   "Oferă scurtături de tastatură configurabile.",
+   "Afișează corect caracterele speciale."
+  ],
+  "pentru": "Este potrivit pentru programatori, administratori și oricine folosește linia de comandă pe Windows.",
+  "avantaje": [
+   "Gratuit și open source",
+   "File și panouri multiple",
+   "Foarte personalizabil"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Windows",
+   "Setările avansate pot părea complicate la început"
+  ]
+ },
+ "edpuzzle": {
+  "despre": "Edpuzzle este o platformă pentru profesori care transformă clipurile video în lecții interactive. Profesorul alege un video, de pe YouTube sau încărcat de el, și inserează întrebări în anumite momente ale clipului, la care elevii trebuie să răspundă pentru a continua.\n\nAstfel, profesorul vede cine a urmărit lecția și ce a înțeles fiecare elev, pe baza răspunsurilor. Poți tăia clipul, adăuga explicații audio sau note și poți trimite lecția claselor tale. Elevii o pot urmări acasă, în ritmul lor. Edpuzzle funcționează pe web, pe Android și pe iPhone sau iPad. Există o variantă gratuită, iar funcțiile suplimentare sunt disponibile în planurile plătite.",
+  "functii": [
+   "Inserează întrebări în clipurile video.",
+   "Arată profesorului răspunsurile fiecărui elev.",
+   "Permite tăierea clipurilor și adăugarea de note.",
+   "Trimite lecțiile direct claselor.",
+   "Funcționează pe web și pe telefon."
+  ],
+  "pentru": "Se potrivește profesorilor care folosesc materiale video și vor să verifice dacă elevii le-au înțeles.",
+  "avantaje": [
+   "Face lecțiile video interactive",
+   "Profesorul vede progresul elevilor",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Unele funcții sunt doar în planurile plătite",
+   "Interfața este în limba engleză"
+  ]
+ },
+ "xbox-app": {
+  "despre": "Xbox este aplicația oficială Microsoft pentru jucători, disponibilă pe Windows, Android și iPhone sau iPad. Pe calculator, ea este locul din care descarci și joci jocurile din Game Pass și cumperi jocuri din magazinul Xbox.\n\nAplicația îți arată biblioteca de jocuri, noutățile din Game Pass și ofertele din magazin. Poți vorbi cu prietenii de pe Xbox prin chat, poți vedea ce joacă și te poți alătura petrecerilor de voce. Pe telefon, aplicația te ajută să-ți gestionezi contul, să vezi capturile din jocuri și să pornești descărcări pe consolă de la distanță. Aplicația este gratuită, dar jocurile și abonamentele se plătesc separat.",
+  "functii": [
+   "Descarcă și pornește jocurile din Game Pass pe PC.",
+   "Oferă acces la magazinul de jocuri Xbox.",
+   "Permite chat și petreceri de voce cu prietenii.",
+   "Afișează capturile și clipurile din jocuri.",
+   "Pornește descărcări pe consolă de la distanță."
+  ],
+  "pentru": "Este potrivită pentru jucătorii care folosesc Game Pass pe PC sau au o consolă Xbox.",
+  "avantaje": [
+   "Aplicație gratuită",
+   "Acces la Game Pass pe PC",
+   "Legătură cu prietenii de pe Xbox"
+  ],
+  "dezavantaje": [
+   "Jocurile și abonamentele se plătesc separat",
+   "Nu există pentru Mac"
+  ]
+ },
+ "msi-afterburner": {
+  "despre": "MSI Afterburner este un program gratuit pentru Windows, folosit pentru monitorizarea și overclocking-ul plăcilor video. Deși este creat de MSI, funcționează și cu plăcile video ale altor producători, ceea ce îl face foarte popular printre jucători.\n\nProgramul îți arată în timp real temperatura plăcii video, încărcarea, frecvențele și viteza ventilatoarelor. În timpul jocurilor, poate afișa pe ecran FPS-ul și alte informații utile. Cei care vor mai multă performanță pot crește frecvențele plăcii, iar cei care vor liniște pot ajusta curba ventilatoarelor. Setările se salvează în profiluri, între care poți comuta rapid. Programul este folosit și pentru testarea stabilității după modificări, iar datele de monitorizare pot fi urmărite și în grafice detaliate.",
+  "functii": [
+   "Monitorizează temperatura și încărcarea plăcii video.",
+   "Afișează FPS-ul pe ecran în timpul jocurilor.",
+   "Permite overclocking-ul plăcii video.",
+   "Ajustează curba de viteză a ventilatoarelor.",
+   "Salvează setările în profiluri."
+  ],
+  "pentru": "Se potrivește jucătorilor și pasionaților de hardware care vor să-și urmărească sau să-și optimizeze placa video.",
+  "avantaje": [
+   "Gratuit",
+   "Funcționează cu plăci video de la mai mulți producători",
+   "Afișaj FPS în jocuri"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pe Windows",
+   "Overclocking-ul greșit poate face sistemul instabil"
+  ]
+ },
+ "nvidia-app": {
+  "despre": "NVIDIA App este aplicația oficială NVIDIA pentru calculatoarele cu plăci video GeForce, care înlocuiește vechiul GeForce Experience. Ea adună într-un singur loc driverele, setările pentru jocuri și uneltele de înregistrare.\n\nAplicația te anunță când apare un driver nou și îl instalează în câteva clicuri. Pentru jocuri, poate aplica automat setările optime, potrivite plăcii tale video, astfel încât să ai un echilibru bun între calitate și performanță. Funcția de înregistrare îți permite să salvezi momentele importante din jocuri sau să înregistrezi ecranul, cu impact mic asupra performanței. Aplicația este gratuită și funcționează pe Windows. Tot aici găsești și opțiuni pentru afișaj și pentru filtrele vizuale din jocuri, fără să mai cauți prin mai multe programe diferite.",
+  "functii": [
+   "Instalează și actualizează driverele plăcii video.",
+   "Aplică setări optime pentru jocuri.",
+   "Înregistrează jocurile și ecranul.",
+   "Salvează automat momentele importante din jocuri.",
+   "Adună setările plăcii video într-un singur loc."
+  ],
+  "pentru": "Este potrivită pentru jucătorii și creatorii care folosesc o placă video NVIDIA pe Windows.",
+  "avantaje": [
+   "Gratuită",
+   "Drivere actualizate ușor",
+   "Setări optime automate pentru jocuri"
+  ],
+  "dezavantaje": [
+   "Funcționează doar cu plăci video NVIDIA",
+   "Disponibilă doar pe Windows"
+  ]
+ },
+ "ai:chatgpt": {
+  "despre": "ChatGPT este asistentul de inteligență artificială dezvoltat de OpenAI, folosit de foarte mulți oameni pentru scris, învățat și rezolvat probleme de zi cu zi. Îi scrii o întrebare sau o cerere în limba română, iar el îți răspunde ca într-o conversație, putând continua pe baza a ceea ce ați discutat deja.\n\nÎl poți folosi pentru a redacta e-mailuri și texte, pentru a primi explicații pe înțelesul tău, pentru traduceri, rezumate, idei sau ajutor la programare. ChatGPT poate analiza și fișiere sau poze încărcate de tine și poate genera imagini. Este disponibil pe web și are aplicații pentru telefon și calculator. Există o variantă gratuită, iar abonamentele plătite oferă modele mai capabile și limite mai mari.",
+  "functii": [
+   "Răspunde la întrebări în limba română, ca într-o conversație.",
+   "Redactează și corectează e-mailuri, texte și documente.",
+   "Traduce și rezumă texte lungi.",
+   "Analizează fișiere și poze încărcate.",
+   "Generează imagini din descrieri.",
+   "Ajută la scrierea și explicarea codului."
+  ],
+  "pentru": "Se potrivește oricui are nevoie de ajutor rapid la scris, învățat, muncă sau proiecte personale.",
+  "avantaje": [
+   "Are variantă gratuită",
+   "Înțelege și scrie bine în română",
+   "Disponibil pe web și în aplicații"
+  ],
+  "dezavantaje": [
+   "Funcțiile avansate cer abonament",
+   "Poate greși, deci informațiile importante trebuie verificate"
+  ]
+ },
+ "ai:claude": {
+  "despre": "Claude este asistentul de inteligență artificială dezvoltat de Anthropic, apreciat mai ales pentru textele lungi, analiza documentelor și programare. Poți purta cu el conversații în limba română, iar răspunsurile sunt de obicei clare, bine structurate și atente la detalii.\n\nPoți încărca documente mari, precum contracte, rapoarte sau cărți, iar Claude le rezumă, extrage informațiile importante și răspunde la întrebări despre ele. Este folosit des pentru scriere, redactare de materiale profesionale și pentru scrierea sau explicarea codului. Claude este disponibil pe web și are aplicații pentru telefon și calculator. Există o variantă gratuită, iar abonamentele plătite oferă limite mai mari și acces la cele mai noi modele.",
+  "functii": [
+   "Analizează și rezumă documente lungi.",
+   "Răspunde la întrebări despre fișierele încărcate.",
+   "Redactează texte clare și bine structurate.",
+   "Scrie, explică și corectează cod.",
+   "Poartă conversații în limba română."
+  ],
+  "pentru": "Este potrivit pentru cei care lucrează cu documente lungi, pentru redactori, studenți și programatori.",
+  "avantaje": [
+   "Foarte bun la texte și documente lungi",
+   "Răspunsuri clare și structurate",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Limitele din varianta gratuită se ating destul de repede",
+   "Ca orice AI, poate greși"
+  ]
+ },
+ "ai:gemini": {
+  "despre": "Gemini este asistentul de inteligență artificială de la Google, legat direct de serviciile pe care probabil le folosești deja, precum Gmail, Google Drive și YouTube. Îi poți scrie în limba română și primești răspunsuri, explicații, idei sau texte, la fel ca într-o conversație.\n\nAvantajul principal este integrarea cu ecosistemul Google: Gemini poate căuta informații în e-mailurile sau documentele tale, la cererea ta, poate rezuma un clip de pe YouTube și poate ajuta la scrierea textelor în Gmail sau Docs. De asemenea, poate genera imagini și analiza poze. Planul gratuit este generos, iar abonamentul plătit oferă modele mai puternice și funcții suplimentare.",
+  "functii": [
+   "Răspunde la întrebări și scrie texte în română.",
+   "Caută informații în Gmail și Drive, la cererea ta.",
+   "Rezumă clipuri de pe YouTube.",
+   "Generează imagini și analizează poze.",
+   "Ajută la scris direct în Gmail și Docs."
+  ],
+  "pentru": "Se potrivește celor care folosesc zilnic serviciile Google și vor un asistent AI legat de ele.",
+  "avantaje": [
+   "Plan gratuit generos",
+   "Integrare cu Gmail, Drive și YouTube",
+   "Disponibil pe web și pe telefon"
+  ],
+  "dezavantaje": [
+   "Funcțiile avansate cer abonament",
+   "Răspunsurile trebuie verificate la subiecte importante"
+  ]
+ },
+ "ai:copilot": {
+  "despre": "Microsoft Copilot este asistentul de inteligență artificială de la Microsoft, integrat în Windows, în browserul Edge și în aplicațiile Microsoft 365. Îl poți folosi gratuit pentru întrebări, explicații, idei și texte, în limba română, direct din locurile pe care le folosești deja.\n\nÎn Edge, Copilot poate rezuma pagina pe care o citești, iar în Windows îl deschizi rapid pentru întrebări sau sarcini. Poate genera imagini din descrieri și poate căuta informații actuale pe internet, oferind și surse. Pentru cei care au un abonament Microsoft 365, Copilot poate ajuta și în Word, Excel sau Outlook. Există și aplicații pentru telefon, iar varianta plătită oferă funcții suplimentare.",
+  "functii": [
+   "Răspunde la întrebări și scrie texte în română.",
+   "Rezumă paginile web direct în Edge.",
+   "Caută informații actuale pe internet, cu surse.",
+   "Generează imagini din descrieri.",
+   "Ajută în aplicațiile Microsoft 365, cu abonament."
+  ],
+  "pentru": "Este potrivit pentru utilizatorii de Windows și Edge care vor un asistent AI gratuit, mereu la îndemână.",
+  "avantaje": [
+   "Gratuit pentru folosirea de bază",
+   "Integrat în Windows și Edge",
+   "Oferă surse pentru informații"
+  ],
+  "dezavantaje": [
+   "Integrarea în Word și Excel cere abonament",
+   "Poate greși la subiecte complexe"
+  ]
+ },
+ "ai:perplexity": {
+  "despre": "Perplexity este un motor de căutare cu inteligență artificială care, în loc să-ți arate doar o listă de linkuri, îți oferă un răspuns scris, cu surse citate pentru fiecare informație. Astfel poți verifica ușor de unde provine fiecare afirmație.\n\nScrii întrebarea în limba română, iar Perplexity caută pe internet, citește mai multe pagini și îți prezintă un rezumat clar. Poți continua cu întrebări suplimentare, ca într-o conversație. Este util pentru documentare, comparații de produse, știri sau teme de școală, acolo unde contează să știi sursa. Există o variantă gratuită, iar abonamentul plătit oferă mai multe căutări avansate și modele mai puternice. Perplexity are și aplicații pentru telefon și calculator.",
+  "functii": [
+   "Răspunde la întrebări cu surse citate.",
+   "Caută și rezumă informații din mai multe pagini.",
+   "Permite întrebări suplimentare, ca într-o conversație.",
+   "Ajută la documentare și comparații.",
+   "Funcționează în limba română."
+  ],
+  "pentru": "Se potrivește celor care se documentează des și vor răspunsuri rapide, dar verificabile.",
+  "avantaje": [
+   "Surse citate pentru fiecare informație",
+   "Rezumate rapide din mai multe pagini",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Căutările avansate sunt limitate în varianta gratuită",
+   "Calitatea depinde de sursele găsite"
+  ]
+ },
+ "ai:deepseek": {
+  "despre": "DeepSeek este un chatbot de inteligență artificială gratuit, dezvoltat de compania chineză cu același nume. A devenit cunoscut pentru rezultatele foarte bune la matematică, logică și programare, oferite fără abonament.\n\nÎi poți scrie întrebări în limba română și primești răspunsuri detaliate. Pentru problemele mai grele, poți activa modul de raționament, în care DeepSeek își arată pașii de gândire înainte de răspunsul final, ceea ce te ajută să înțelegi soluția. Este util pentru exerciții de matematică, explicarea codului, scrierea de programe sau analiza unor probleme logice. Poate fi folosit pe web și are aplicații pentru telefon. Pentru date sensibile, merită citită politica de confidențialitate înainte de folosire.",
+  "functii": [
+   "Rezolvă probleme de matematică și logică.",
+   "Scrie și explică cod în mai multe limbaje.",
+   "Arată pașii de raționament pentru problemele grele.",
+   "Răspunde la întrebări în limba română.",
+   "Este disponibil gratuit pe web."
+  ],
+  "pentru": "Este potrivit pentru elevi, studenți și programatori care vor un asistent AI gratuit și puternic la logică.",
+  "avantaje": [
+   "Gratuit",
+   "Foarte bun la matematică și programare",
+   "Arată pașii de gândire"
+  ],
+  "dezavantaje": [
+   "Poate fi aglomerat în orele de vârf",
+   "Datele sunt procesate de o companie din China"
+  ]
+ },
+ "ai:grok": {
+  "despre": "Grok este asistentul de inteligență artificială dezvoltat de xAI, compania lui Elon Musk, și integrat în rețeaua socială X. Particularitatea lui este accesul la postările de pe X, ceea ce îl face util pentru a afla rapid ce se discută acum despre un subiect.\n\nÎi poți pune întrebări în limba română, îi poți cere texte, explicații sau rezumate, iar Grok poate genera și imagini din descrieri. Îl folosești direct în X sau pe site și în aplicațiile dedicate. Tonul răspunsurilor este adesea mai relaxat decât la alți asistenți. Există o variantă gratuită, cu limite, iar abonamentele plătite oferă mai multe mesaje și funcții avansate.",
+  "functii": [
+   "Răspunde la întrebări și scrie texte în română.",
+   "Folosește postările de pe X pentru subiecte actuale.",
+   "Generează imagini din descrieri.",
+   "Rezumă discuții și știri recente.",
+   "Este disponibil în X și în aplicații proprii."
+  ],
+  "pentru": "Se potrivește utilizatorilor rețelei X care vor un asistent AI legat de discuțiile actuale.",
+  "avantaje": [
+   "Acces la postările actuale de pe X",
+   "Generare de imagini",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are limite",
+   "Informațiile din postări pot fi neverificate"
+  ]
+ },
+ "ai:mistral": {
+  "despre": "Le Chat este asistentul de inteligență artificială dezvoltat de compania franceză Mistral AI, o alternativă europeană la marii asistenți americani. Este cunoscut pentru viteza mare a răspunsurilor și pentru funcțiile utile la muncă, precum căutarea pe internet și analiza documentelor.\n\nÎi poți scrie în limba română pentru întrebări, texte, rezumate sau traduceri. Poți încărca documente și imagini, iar asistentul le analizează și răspunde la întrebări despre ele. Căutarea web îi permite să ofere informații actuale. Fiind dezvoltat în Europa, este preferat de unii utilizatori și firme atenți la protecția datelor. Există o variantă gratuită, iar abonamentul plătit oferă limite mai mari.",
+  "functii": [
+   "Răspunde rapid la întrebări în limba română.",
+   "Caută informații actuale pe internet.",
+   "Analizează documente și imagini încărcate.",
+   "Redactează, rezumă și traduce texte.",
+   "Oferă o alternativă europeană la asistenții americani."
+  ],
+  "pentru": "Este potrivit pentru cei care vor un asistent AI rapid, dezvoltat în Europa.",
+  "avantaje": [
+   "Răspunsuri foarte rapide",
+   "Dezvoltat în Europa",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Funcțiile avansate cer abonament",
+   "Este mai puțin cunoscut decât rivalii americani"
+  ]
+ },
+ "ai:meta-ai": {
+  "despre": "Meta AI este asistentul de inteligență artificială al companiei Meta, integrat în WhatsApp, Instagram și Messenger. Îl poți folosi gratuit direct în aplicațiile pe care probabil le ai deja pe telefon, fără să instalezi nimic în plus.\n\nÎi poți pune întrebări, poți cere idei, explicații sau texte scurte și poți genera imagini din descrieri, chiar în conversație. În grupurile de pe WhatsApp, Meta AI poate fi chemat pentru a răspunde la o întrebare a grupului. Există și un site și o aplicație separată. Este o variantă la îndemână pentru cei care vor să încerce un asistent AI fără cont nou. Conversațiile cu Meta AI sunt separate de mesajele tale personale criptate.",
+  "functii": [
+   "Răspunde la întrebări direct în WhatsApp și Messenger.",
+   "Generează imagini din descrieri în conversație.",
+   "Oferă idei și explicații rapide.",
+   "Poate fi folosit și în grupurile de chat.",
+   "Este disponibil și pe web."
+  ],
+  "pentru": "Se potrivește celor care folosesc zilnic WhatsApp sau Instagram și vor un asistent AI gratuit, fără aplicații noi.",
+  "avantaje": [
+   "Gratuit",
+   "Integrat în aplicațiile Meta",
+   "Nu necesită cont nou"
+  ],
+  "dezavantaje": [
+   "Răspunsurile sunt mai simple decât la asistenții specializați",
+   "Funcțiile pot diferi în funcție de țară"
+  ]
+ },
+ "onedrive-personal-vault": {
+  "despre": "OneDrive Personal Vault este un seif securizat inclus în OneDrive, serviciul de stocare în cloud de la Microsoft. Este gândit pentru documentele cele mai importante, precum actele de identitate, contractele, documentele medicale sau financiare, care au nevoie de o protecție suplimentară.\n\nPentru a deschide seiful, trebuie să confirmi identitatea printr-o metodă suplimentară, de exemplu un cod primit pe telefon, amprenta sau recunoașterea feței. După o perioadă de inactivitate, seiful se blochează automat. Poți scana documente direct cu telefonul în seif. Personal Vault este disponibil pe Windows, Mac, Android, iPhone sau iPad și pe web. În planul gratuit poți păstra un număr limitat de fișiere, iar abonamentul Microsoft 365 elimină această limită.",
+  "functii": [
+   "Păstrează documentele importante într-un seif separat.",
+   "Cere verificare suplimentară a identității la deschidere.",
+   "Se blochează automat după o perioadă de inactivitate.",
+   "Permite scanarea documentelor direct în seif.",
+   "Funcționează pe calculator, telefon și web."
+  ],
+  "pentru": "Este potrivit pentru cei care vor să păstreze actele și documentele importante în siguranță, în cloud.",
+  "avantaje": [
+   "Protecție suplimentară pentru documente",
+   "Blocare automată",
+   "Disponibil pe toate dispozitivele"
+  ],
+  "dezavantaje": [
+   "Planul gratuit permite puține fișiere",
+   "Fără abonament Microsoft 365 spațiul este limitat"
+  ]
+ },
+ "ai:dalle": {
+  "despre": "ChatGPT Imagini este funcția de generare și editare de imagini integrată în ChatGPT, asistentul de inteligență artificială de la OpenAI. Nu ai nevoie de altă aplicație: descrii în conversație ce imagine vrei, iar ChatGPT o creează în câteva secunde.\n\nPoți cere ilustrații, afișe, logo-uri, desene pentru copii sau imagini realiste, iar apoi le poți modifica tot prin mesaje, de exemplu schimbând culorile, fundalul sau stilul. Poți încărca și o poză proprie pentru a o transforma. Avantajul este că discuți natural, în limba română, fără să înveți comenzi speciale. Funcția este disponibilă și în varianta gratuită, cu limite, iar abonamentele plătite permit mai multe imagini.",
+  "functii": [
+   "Creează imagini din descrieri scrise în conversație.",
+   "Modifică imaginile prin mesaje simple.",
+   "Transformă pozele încărcate de tine.",
+   "Generează afișe, ilustrații și logo-uri.",
+   "Funcționează în limba română."
+  ],
+  "pentru": "Se potrivește celor care vor imagini rapide pentru postări, prezentări sau proiecte personale, fără programe de grafică.",
+  "avantaje": [
+   "Integrată direct în ChatGPT",
+   "Editare prin conversație",
+   "Disponibilă și în varianta gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are puține imagini pe zi",
+   "Detaliile fine nu ies mereu perfect"
+  ]
+ },
+ "ai:poe": {
+  "despre": "Poe este o platformă care îți oferă acces la mai multe modele de inteligență artificială dintr-un singur loc, inclusiv modele GPT, Claude și Gemini. În loc să ai conturi separate la fiecare serviciu, poți alege din aceeași aplicație modelul potrivit pentru fiecare sarcină.\n\nPoți compara ușor răspunsurile mai multor modele la aceeași întrebare și poți folosi și roboți creați de comunitate, specializați pe anumite subiecte. Pe lângă text, platforma oferă și modele pentru imagini și alte tipuri de conținut. Poe funcționează pe web și are aplicații pentru telefon și calculator. Există o variantă gratuită, cu un număr limitat de mesaje, iar abonamentul plătit oferă mai multe credite pentru modelele avansate.",
+  "functii": [
+   "Oferă acces la mai multe modele AI dintr-un loc.",
+   "Permite compararea răspunsurilor între modele.",
+   "Include roboți creați de comunitate.",
+   "Oferă și modele pentru generarea de imagini.",
+   "Funcționează pe web și pe telefon."
+  ],
+  "pentru": "Este potrivit pentru cei care vor să încerce mai multe modele AI fără conturi separate.",
+  "avantaje": [
+   "Mai multe modele într-o singură aplicație",
+   "Ușor de comparat răspunsurile",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Mesajele gratuite sunt limitate",
+   "Modelele avansate consumă repede creditele"
+  ]
+ },
+ "ai:midjourney": {
+  "despre": "Midjourney este un serviciu de inteligență artificială care creează imagini artistice din descrieri în cuvinte. Este cunoscut pentru calitatea estetică deosebită a imaginilor, fiind folosit de designeri, ilustratori și creatori de conținut pentru concepte, afișe și ilustrații.\n\nScrii ce imagine vrei, alegi raportul și stilul, iar Midjourney îți propune mai multe variante, dintre care o poți alege pe cea preferată pentru a o mări sau modifica. Poți folosi și imagini proprii ca referință pentru stil sau compoziție. Serviciul se folosește pe site-ul propriu, iar la început a funcționat doar prin Discord. Midjourney este un serviciu cu plată, cu mai multe planuri de abonament.",
+  "functii": [
+   "Creează imagini artistice din descrieri.",
+   "Propune mai multe variante pentru fiecare cerere.",
+   "Permite mărirea și modificarea variantei alese.",
+   "Folosește imagini proprii ca referință.",
+   "Oferă control asupra stilului și formatului."
+  ],
+  "pentru": "Se potrivește designerilor, ilustratorilor și creatorilor care vor imagini cu impact vizual puternic.",
+  "avantaje": [
+   "Calitate artistică foarte bună",
+   "Multe variante pentru fiecare cerere",
+   "Control bun asupra stilului"
+  ],
+  "dezavantaje": [
+   "Este un serviciu cu plată",
+   "Descrierile funcționează cel mai bine în engleză"
+  ]
+ },
+ "ai:ideogram": {
+  "despre": "Ideogram este un generator de imagini cu inteligență artificială remarcat prin faptul că scrie corect textul în imagini. Multe instrumente AI deformează literele, dar Ideogram poate crea afișe, logo-uri, invitații sau coperți cu text lizibil, ceea ce îl face foarte util pentru design grafic.\n\nDescrii imaginea dorită, inclusiv textul care trebuie să apară, iar Ideogram generează mai multe variante în diferite stiluri. Poți alege stilul, raportul imaginii și poți edita ulterior anumite zone. Este folosit pentru materiale de marketing, postări pe rețele sociale și idei de branding. Există o variantă gratuită, cu un număr limitat de generări, iar abonamentele plătite oferă mai multe imagini și opțiuni avansate.",
+  "functii": [
+   "Generează imagini cu text scris corect.",
+   "Creează afișe, logo-uri și invitații.",
+   "Propune mai multe variante în stiluri diferite.",
+   "Permite editarea anumitor zone din imagine.",
+   "Oferă control asupra raportului imaginii."
+  ],
+  "pentru": "Este potrivit pentru cei care au nevoie de materiale grafice cu text, precum afișe, postări sau logo-uri.",
+  "avantaje": [
+   "Text lizibil în imagini",
+   "Potrivit pentru design grafic",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Generările gratuite sunt limitate",
+   "Diacriticele românești nu ies mereu corect"
+  ]
+ },
+ "ai:leonardo": {
+  "despre": "Leonardo AI este o platformă de generare de imagini și video cu inteligență artificială, folosită mai ales pentru jocuri, design de produs și marketing. Oferă mai multe modele și stiluri, de la imagini realiste la ilustrații și grafică pentru jocuri.\n\nPoți genera imagini din descrieri, poți folosi imagini de referință pentru a păstra un anumit stil sau personaj și poți edita rezultatele direct pe platformă, de exemplu extinzând imaginea sau înlocuind anumite zone. Leonardo oferă și transformarea imaginilor în clipuri scurte. Este util pentru cei care au nevoie de multe materiale vizuale consecvente. Există o variantă gratuită, cu un număr de credite zilnice, iar abonamentele plătite oferă mai multe credite și funcții.",
+  "functii": [
+   "Generează imagini în mai multe stiluri.",
+   "Păstrează stilul sau personajul cu imagini de referință.",
+   "Permite editarea și extinderea imaginilor.",
+   "Transformă imaginile în clipuri scurte.",
+   "Oferă modele potrivite pentru jocuri și produse."
+  ],
+  "pentru": "Se potrivește creatorilor de jocuri, designerilor și echipelor de marketing care au nevoie de multe imagini.",
+  "avantaje": [
+   "Multe modele și stiluri",
+   "Unelte de editare incluse",
+   "Credite gratuite zilnice"
+  ],
+  "dezavantaje": [
+   "Creditele gratuite se consumă repede",
+   "Interfața are multe opțiuni pentru începători"
+  ]
+ },
+ "ai:firefly": {
+  "despre": "Adobe Firefly este setul de instrumente de inteligență artificială generativă de la Adobe, disponibil ca aplicație web și integrat în programe precum Photoshop. Particularitatea lui este că modelele sunt antrenate pe conținut pentru care Adobe are drepturi, astfel încât imaginile sunt considerate sigure pentru uz comercial.\n\nPoți genera imagini din descrieri, poți înlocui sau adăuga obiecte într-o poză existentă, poți extinde fundalul unei imagini și poți crea efecte de text. În Photoshop, funcțiile Firefly apar direct în instrumentele de editare. Este folosit de designeri și firme care vor să evite problemele legate de drepturile de autor. Există o variantă gratuită, cu credite limitate, iar abonamentele Adobe includ mai multe credite.",
+  "functii": [
+   "Generează imagini din descrieri.",
+   "Adaugă sau înlocuiește obiecte în poze existente.",
+   "Extinde fundalul imaginilor.",
+   "Creează efecte speciale pentru text.",
+   "Este integrat în Photoshop și alte programe Adobe."
+  ],
+  "pentru": "Este potrivit pentru designeri și firme care folosesc imagini AI în materiale comerciale.",
+  "avantaje": [
+   "Sigur pentru uz comercial",
+   "Integrat în Photoshop",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Creditele gratuite sunt limitate",
+   "Funcțiile complete cer abonament Adobe"
+  ]
+ },
+ "ai:krea": {
+  "despre": "Krea este o platformă de inteligență artificială pentru imagini, cunoscută pentru generarea în timp real și pentru mărirea rezoluției imaginilor. În modul în timp real, imaginea se schimbă pe ecran chiar în timp ce scrii descrierea sau desenezi forme simple, astfel încât vezi imediat efectul fiecărei modificări.\n\nFuncția de mărire a rezoluției poate transforma o imagine mică sau neclară într-una mai mare și mai detaliată, utilă pentru imprimare sau pentru imagini generate de alte instrumente. Krea oferă acces și la mai multe modele de imagine și video dintr-un singur loc. Este folosită de designeri și creatori care vor să experimenteze rapid cu idei vizuale. Există o variantă gratuită, cu limite zilnice, iar abonamentele plătite oferă mai multe generări.",
+  "functii": [
+   "Generează imagini în timp real, pe măsură ce scrii.",
+   "Transformă schițele simple în imagini detaliate.",
+   "Mărește rezoluția imaginilor cu AI.",
+   "Oferă acces la mai multe modele de imagine și video.",
+   "Permite experimentarea rapidă cu idei vizuale."
+  ],
+  "pentru": "Se potrivește designerilor și creatorilor care vor să vadă instant cum arată o idee sau să îmbunătățească imagini mici.",
+  "avantaje": [
+   "Rezultate în timp real",
+   "Mărire de rezoluție de calitate",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Limitele gratuite se ating repede",
+   "Interfața este în limba engleză"
+  ]
+ },
+ "ai:flux": {
+  "despre": "Flux este o familie de modele de inteligență artificială care generează imagini din text, dezvoltată de Black Forest Labs. Este cunoscut pentru imaginile foarte realiste, pentru redarea corectă a mâinilor și a textului din imagini și pentru faptul că urmează fidel descrierea primită.\n\nFlux este folosit în multe aplicații și site-uri de generare de imagini, așa că poți da peste el chiar fără să știi. Îl poți încerca pe site-ul oficial sau prin platforme care îl integrează, unde scrii descrierea și primești imaginea în câteva secunde. Unele variante ale modelului pot fi descărcate și rulate pe propriul calculator, de cei cu plăci video puternice. Există opțiuni gratuite, iar folosirea intensivă se plătește.",
+  "functii": [
+   "Generează imagini foarte realiste din text.",
+   "Redă corect mâinile și textul din imagini.",
+   "Urmează fidel descrierea primită.",
+   "Este integrat în multe aplicații de imagini.",
+   "Unele variante pot rula pe propriul calculator."
+  ],
+  "pentru": "Este potrivit pentru creatori și dezvoltatori care vor imagini realiste sau vor să integreze un model de imagini în propriile aplicații.",
+  "avantaje": [
+   "Realism foarte bun",
+   "Text lizibil în imagini",
+   "Variante care pot rula local"
+  ],
+  "dezavantaje": [
+   "Folosirea intensivă se plătește",
+   "Rularea locală cere o placă video puternică"
+  ]
+ },
+ "ai:remove-bg": {
+  "despre": "remove.bg este un serviciu online care scoate automat fundalul dintr-o poză, în doar câteva secunde. Încarci imaginea, iar inteligența artificială recunoaște persoana, produsul sau obiectul principal și elimină tot restul, fără să fie nevoie să decupezi manual.\n\nPoza rezultată poate fi descărcată cu fundal transparent sau poți alege un fundal nou, o culoare simplă ori altă imagine. Serviciul este util pentru poze de profil, produse pentru magazine online, documente sau prezentări. Funcționează bine chiar și cu detalii dificile, precum firele de păr. Poți folosi gratuit varianta la rezoluție redusă, iar imaginile la rezoluție mare și procesarea mai multor poze deodată se plătesc prin credite.",
+  "functii": [
+   "Elimină automat fundalul din poze.",
+   "Recunoaște persoane, produse și obiecte.",
+   "Permite descărcarea cu fundal transparent.",
+   "Înlocuiește fundalul cu o culoare sau altă imagine.",
+   "Prelucrează bine detaliile fine, precum părul."
+  ],
+  "pentru": "Se potrivește vânzătorilor online, creatorilor de conținut și oricui are nevoie rapid de o poză fără fundal.",
+  "avantaje": [
+   "Foarte rapid",
+   "Nu cere cunoștințe de editare foto",
+   "Varianta de bază este gratuită"
+  ],
+  "dezavantaje": [
+   "Rezoluția mare se plătește",
+   "Funcționează doar online"
+  ]
+ },
+ "ai:canva-ai": {
+  "despre": "Canva AI reunește funcțiile de inteligență artificială din Canva, platforma de design folosită pentru postări pe rețele sociale, prezentări, afișe și multe alte materiale. Canva este o companie australiană, iar instrumentele AI sunt integrate direct în editorul pe care îl folosești deja.\n\nPoți genera imagini din descrieri, poți cere texte pentru postări sau prezentări, poți elimina fundalul unei poze, poți șterge obiecte nedorite și poți redimensiona automat un design pentru alte formate. Totul se face din browser sau din aplicații, fără cunoștințe de grafică. Unele funcții AI sunt disponibile gratuit, iar setul complet și mai multe utilizări sunt incluse în abonamentele plătite Canva.",
+  "functii": [
+   "Generează imagini și texte din descrieri.",
+   "Elimină fundalul din poze.",
+   "Șterge obiecte nedorite din imagini.",
+   "Redimensionează automat designurile pentru alte formate.",
+   "Creează rapid prezentări și postări."
+  ],
+  "pentru": "Este potrivit pentru antreprenori, profesori, elevi și creatori de conținut care vor materiale grafice rapide.",
+  "avantaje": [
+   "Integrat în editorul Canva",
+   "Ușor de folosit fără experiență",
+   "Are funcții gratuite"
+  ],
+  "dezavantaje": [
+   "Funcțiile complete cer abonament",
+   "Numărul de utilizări AI este limitat"
+  ]
+ },
+ "ai:runway": {
+  "despre": "Runway este o companie de inteligență artificială care oferă instrumente pentru generarea și editarea de video din text sau imagini. A devenit cunoscută printre creatori, regizori și agenții, fiind printre primele platforme care au adus generarea video cu AI la îndemâna publicului.\n\nPoți scrie o descriere și obții un clip scurt sau poți porni de la o imagine pe care Runway o pune în mișcare. Platforma include și unelte de editare, precum eliminarea fundalului din video, extinderea cadrelor sau controlul mișcării camerei. Totul se face din browser, fără programe de montaj complicate. Există o variantă gratuită, cu un număr limitat de credite, iar abonamentele plătite oferă mai multe generări și calitate mai mare.",
+  "functii": [
+   "Generează clipuri video din text.",
+   "Pune în mișcare imagini statice.",
+   "Elimină fundalul din clipurile video.",
+   "Permite controlul mișcării camerei.",
+   "Funcționează din browser."
+  ],
+  "pentru": "Se potrivește creatorilor video, agențiilor și celor care vor să experimenteze cu video generat de AI.",
+  "avantaje": [
+   "Unelte video avansate",
+   "Funcționează din browser",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Creditele gratuite sunt puține",
+   "Clipurile generate sunt scurte"
+  ]
+ },
+ "ai:photoroom": {
+  "despre": "Photoroom este o aplicație de editare foto cu inteligență artificială, gândită mai ales pentru pozele de produs folosite în magazine online. Cu ea, o poză făcută cu telefonul poate deveni o imagine profesională, cu fundal curat sau într-un decor potrivit produsului.\n\nAplicația elimină automat fundalul, adaugă umbre realiste și poate genera fundaluri noi din descrieri, de exemplu un produs așezat pe o masă de lemn. Poți prelucra mai multe poze deodată, ceea ce economisește mult timp când ai multe produse. Photoroom este folosită de vânzători de pe marketplace-uri, magazine online și mici afaceri. Există o variantă gratuită, iar abonamentul plătit elimină limitele și watermark-ul.",
+  "functii": [
+   "Elimină automat fundalul din pozele de produs.",
+   "Adaugă umbre realiste sub produse.",
+   "Generează fundaluri noi din descrieri.",
+   "Prelucrează mai multe poze deodată.",
+   "Pregătește imagini pentru magazine online."
+  ],
+  "pentru": "Este potrivită pentru vânzătorii online și micile afaceri care vor poze de produs profesionale fără fotograf.",
+  "avantaje": [
+   "Rezultate profesionale rapid",
+   "Prelucrare în serie",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are limite",
+   "Funcțiile complete cer abonament"
+  ]
+ },
+ "ai:kling": {
+  "despre": "Kling AI este un instrument de generare video cu inteligență artificială, dezvoltat de compania chineză Kuaishou. Este apreciat pentru calitatea clipurilor, pentru mișcările realiste ale oamenilor și obiectelor și pentru posibilitatea de a crea clipuri mai lungi decât la multe alte servicii similare.\n\nPoți genera video pornind de la o descriere în cuvinte sau de la o imagine pe care Kling o pune în mișcare. Ai control asupra mișcării camerei și poți prelungi clipurile generate. Instrumentul este folosit de creatori de conținut pentru rețele sociale, reclame sau proiecte artistice. Se folosește din browser și din aplicații. Există credite gratuite, iar abonamentele plătite oferă mai multe generări și calitate superioară.",
+  "functii": [
+   "Generează clipuri video din text.",
+   "Transformă imaginile în video.",
+   "Redă mișcări realiste ale oamenilor și obiectelor.",
+   "Permite prelungirea clipurilor generate.",
+   "Oferă control asupra mișcării camerei."
+  ],
+  "pentru": "Se potrivește creatorilor de conținut care vor clipuri AI realiste pentru rețele sociale sau reclame.",
+  "avantaje": [
+   "Mișcări realiste",
+   "Clipuri mai lungi",
+   "Credite gratuite pentru început"
+  ],
+  "dezavantaje": [
+   "Generarea poate dura mai mult la cerere mare",
+   "Funcțiile complete cer abonament"
+  ]
+ },
+ "ai:capcut-ai": {
+  "despre": "CapCut este un editor video foarte popular, dezvoltat de ByteDance, compania care deține și TikTok. Pe lângă unelte clasice de montaj, CapCut include multe funcții de inteligență artificială care fac editarea mult mai rapidă, chiar și pentru începători.\n\nPoți genera automat subtitrări din vorbire, poți elimina fundalul din video fără ecran verde, poți aplica efecte și filtre inteligente și poți transforma un text într-un clip cu voce. Șabloanele gata făcute te ajută să creezi rapid clipuri pentru TikTok, Instagram Reels sau YouTube Shorts. CapCut funcționează în browser și are aplicații pentru telefon și calculator. Majoritatea funcțiilor sunt gratuite, iar unele efecte și funcții avansate cer abonament.",
+  "functii": [
+   "Generează automat subtitrări din vorbire.",
+   "Elimină fundalul din video fără ecran verde.",
+   "Oferă șabloane pentru clipuri scurte.",
+   "Transformă textul în voce.",
+   "Aplică efecte și filtre inteligente."
+  ],
+  "pentru": "Este potrivit pentru creatorii de clipuri scurte și pentru oricine vrea să monteze rapid video pentru rețele sociale.",
+  "avantaje": [
+   "Multe funcții gratuite",
+   "Subtitrări automate",
+   "Ușor de folosit"
+  ],
+  "dezavantaje": [
+   "Unele efecte cer abonament",
+   "Funcțiile avansate pot fi limitate în browser"
+  ]
+ },
+ "ai:veo": {
+  "despre": "Google Veo este modelul de inteligență artificială de la Google care generează clipuri video din text. O particularitate importantă este că poate crea și sunetul potrivit clipului, de exemplu zgomote de fundal, efecte sau dialoguri, nu doar imaginea.\n\nVeo este disponibil în Gemini, asistentul AI de la Google, unde descrii scena dorită, iar modelul creează un clip scurt. Poate porni și de la o imagine, pe care o pune în mișcare. Clipurile generate au un nivel ridicat de realism și pot fi folosite pentru prezentări, idei de reclame sau conținut pentru rețele sociale. Accesul la Veo este inclus în abonamentele plătite Google cu funcții AI, cu un număr limitat de clipuri.",
+  "functii": [
+   "Generează clipuri video din descrieri.",
+   "Creează și sunetul potrivit clipului.",
+   "Pune în mișcare imagini statice.",
+   "Este disponibil direct în Gemini.",
+   "Oferă clipuri cu nivel ridicat de realism."
+  ],
+  "pentru": "Se potrivește creatorilor și celor care au abonament Google cu funcții AI și vor clipuri scurte cu sunet.",
+  "avantaje": [
+   "Video și sunet generate împreună",
+   "Realism ridicat",
+   "Integrat în Gemini"
+  ],
+  "dezavantaje": [
+   "Necesită abonament plătit",
+   "Numărul de clipuri este limitat"
+  ]
+ },
+ "duplicacy": {
+  "despre": "Duplicacy este un program de backup care salvează datele de pe mai multe calculatoare folosind deduplicarea. Asta înseamnă că fișierele sau bucățile de fișiere identice sunt păstrate o singură dată, chiar dacă apar pe mai multe calculatoare sau în mai multe backup-uri, ceea ce economisește mult spațiu.\n\nPoți salva copiile pe un disc local, pe un NAS sau în servicii de stocare în cloud, iar backup-urile pot fi criptate pentru siguranță. Programul funcționează pe Windows, Mac și Linux. Există o versiune în linie de comandă, gratuită pentru uz personal, și o versiune cu interfață web, mai ușor de folosit, care se plătește printr-o licență. Restaurarea se poate face pentru fișiere individuale sau pentru întregul backup.",
+  "functii": [
+   "Face backup cu deduplicare între calculatoare.",
+   "Salvează copiile local, pe NAS sau în cloud.",
+   "Criptează backup-urile pentru siguranță.",
+   "Permite restaurarea fișierelor individuale.",
+   "Funcționează pe Windows, Mac și Linux."
+  ],
+  "pentru": "Este potrivit pentru utilizatorii avansați și firmele mici care vor backup eficient pentru mai multe calculatoare.",
+  "avantaje": [
+   "Economisește spațiu prin deduplicare",
+   "Suport pentru multe servicii cloud",
+   "Backup criptat"
+  ],
+  "dezavantaje": [
+   "Interfața grafică necesită licență plătită",
+   "Versiunea gratuită se folosește din linia de comandă"
+  ]
+ },
+ "ai:heygen": {
+  "despre": "HeyGen este o platformă de inteligență artificială pentru crearea de video cu avatare care vorbesc. Scrii textul, alegi un avatar și o voce, iar HeyGen creează un clip în care o persoană virtuală prezintă mesajul, fără să fie nevoie de cameră, studio sau actori.\n\nO altă funcție foarte cunoscută este traducerea video: încarci un clip în care vorbești, iar HeyGen îl traduce în altă limbă, păstrând vocea ta și sincronizând mișcarea buzelor cu noul text. Poți crea și un avatar după propria înfățișare. Platforma este folosită pentru marketing, cursuri online și comunicare internă în firme. Există o variantă gratuită, cu limite, iar abonamentele plătite oferă mai multe minute și funcții.",
+  "functii": [
+   "Creează video cu avatare care vorbesc.",
+   "Transformă textul în clipuri prezentate de avatar.",
+   "Traduce video păstrând vocea vorbitorului.",
+   "Sincronizează mișcarea buzelor cu noul text.",
+   "Permite crearea unui avatar propriu."
+  ],
+  "pentru": "Se potrivește firmelor, profesorilor și creatorilor care vor video de prezentare fără filmare.",
+  "avantaje": [
+   "Video fără cameră sau studio",
+   "Traducere cu sincronizarea buzelor",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are puține minute",
+   "Avatarele pot părea artificiale în unele situații"
+  ]
+ },
+ "ai:synthesia": {
+  "despre": "Synthesia este o companie britanică de inteligență artificială care oferă o platformă pentru crearea de video de prezentare cu avatare AI. Este folosită mai ales de firme pentru training-uri, cursuri, comunicare internă și materiale de prezentare, fără costurile unei filmări clasice.\n\nScrii scenariul, alegi un avatar dintr-o listă largă sau creezi unul personalizat, iar Synthesia generează clipul cu prezentatorul care vorbește textul tău. Poți adăuga imagini, texte și elemente grafice, iar clipurile pot fi create în multe limbi. Actualizarea unui video este simplă: modifici textul și generezi din nou. Synthesia este un serviciu cu plată, cu planuri pentru persoane și pentru companii.",
+  "functii": [
+   "Creează video cu prezentatori AI din text.",
+   "Oferă o listă largă de avatare.",
+   "Generează clipuri în multe limbi.",
+   "Permite adăugarea de imagini și elemente grafice.",
+   "Actualizează ușor clipurile prin modificarea textului."
+  ],
+  "pentru": "Este potrivit pentru firmele care fac des video de training, prezentare sau comunicare internă.",
+  "avantaje": [
+   "Fără filmare sau studio",
+   "Clipuri în multe limbi",
+   "Actualizare rapidă a materialelor"
+  ],
+  "dezavantaje": [
+   "Este un serviciu cu plată",
+   "Avatarele nu înlocuiesc complet o prezentare reală"
+  ]
+ },
+ "ai:elevenlabs": {
+  "despre": "ElevenLabs este o companie de inteligență artificială specializată în voci sintetice foarte realiste. Platforma transformă textul în vorbire naturală, cu intonație și emoție, în multe limbi, inclusiv în limba română.\n\nPoți alege dintr-o bibliotecă de voci sau îți poți clona propria voce, din câteva înregistrări, pentru a citi texte noi. ElevenLabs este folosit pentru narațiuni video, audiobook-uri, podcasturi, reclame, jocuri și asistenți vocali. Platforma oferă și traducerea automată a clipurilor, păstrând vocea vorbitorului, și generarea de efecte sonore. Există o variantă gratuită, cu un număr limitat de caractere pe lună, iar abonamentele plătite oferă mai multe caractere și clonare de voce avansată.",
+  "functii": [
+   "Transformă textul în vorbire realistă.",
+   "Oferă voci în multe limbi, inclusiv română.",
+   "Permite clonarea propriei voci.",
+   "Traduce clipuri păstrând vocea vorbitorului.",
+   "Generează efecte sonore din descrieri."
+  ],
+  "pentru": "Se potrivește creatorilor video, autorilor de podcasturi și audiobook-uri și firmelor care au nevoie de voci naturale.",
+  "avantaje": [
+   "Voci foarte realiste",
+   "Funcționează și în română",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Caracterele gratuite sunt limitate",
+   "Clonarea avansată a vocii cere abonament"
+  ]
+ },
+ "ai:suno": {
+  "despre": "Suno este un serviciu de inteligență artificială care compune melodii complete, cu voce, instrumente și versuri, pornind de la o simplă descriere. Nu ai nevoie de cunoștințe muzicale: scrii ce fel de cântec vrei, de exemplu o melodie pop veselă despre vară, iar Suno creează piesa în câteva zeci de secunde.\n\nPoți scrie și propriile versuri, pe care Suno le transformă în cântec, și poți alege stilul muzical, de la rock și jazz la muzică electronică. Melodiile pot fi prelungite sau modificate. Suno este folosit pentru distracție, cadouri personalizate, idei muzicale sau fundaluri pentru clipuri. Există o variantă gratuită, cu un număr de credite zilnice, iar abonamentele plătite oferă mai multe melodii și drepturi de folosire comercială.",
+  "functii": [
+   "Compune melodii complete din descrieri.",
+   "Transformă versurile tale în cântece.",
+   "Generează voce, instrumente și versuri.",
+   "Permite alegerea stilului muzical.",
+   "Prelungește și modifică melodiile create."
+  ],
+  "pentru": "Este potrivit pentru oricine vrea să creeze muzică rapid, fără instrumente sau experiență muzicală.",
+  "avantaje": [
+   "Melodii complete cu voce",
+   "Foarte ușor de folosit",
+   "Credite gratuite zilnice"
+  ],
+  "dezavantaje": [
+   "Folosirea comercială cere abonament",
+   "Versurile în română nu ies mereu natural"
+  ]
+ },
+ "microsoft-365-basic": {
+  "despre": "Microsoft 365 Basic este cel mai simplu abonament Microsoft 365, gândit pentru cei care au nevoie mai ales de spațiu de stocare. Abonamentul oferă 100 GB în OneDrive pentru documente, poze și alte fișiere, precum și Outlook fără reclame.\n\nSpațiul suplimentar este util atunci când cei 5 GB gratuiți din OneDrive nu mai ajung, de exemplu pentru backup-ul pozelor de pe telefon. Fișierele sunt disponibile pe Windows, Mac, Android, iPhone sau iPad și pe web, iar în OneDrive poți păstra și istoricul versiunilor documentelor. Abonamentul nu include aplicațiile desktop Word, Excel și PowerPoint, care sunt disponibile în planurile mai mari. Se plătește lunar sau anual.",
+  "functii": [
+   "Oferă 100 GB de spațiu în OneDrive.",
+   "Elimină reclamele din Outlook.",
+   "Sincronizează fișierele pe toate dispozitivele.",
+   "Permite backup automat pentru pozele de pe telefon.",
+   "Păstrează istoricul versiunilor documentelor."
+  ],
+  "pentru": "Se potrivește celor care vor mai mult spațiu în OneDrive și un Outlook fără reclame, la un cost redus.",
+  "avantaje": [
+   "Spațiu suplimentar la preț mic",
+   "Outlook fără reclame",
+   "Disponibil pe toate dispozitivele"
+  ],
+  "dezavantaje": [
+   "Nu include aplicațiile desktop Office",
+   "Este un abonament cu plată"
+  ]
+ },
+ "ai:descript": {
+  "despre": "Descript este un program de editare video și audio care funcționează diferit față de editoarele clasice: în loc să tai clipul pe o linie a timpului, editezi transcrierea textului. Descript transcrie automat ce se spune în înregistrare, iar când ștergi o propoziție din text, aceasta dispare și din video sau audio.\n\nAstfel, montajul unui podcast, al unui interviu sau al unui tutorial devine la fel de simplu ca editarea unui document. Programul poate elimina automat cuvintele de umplutură și pauzele lungi, poate îmbunătăți calitatea sunetului și poate adăuga subtitrări. Descript funcționează în browser și are aplicații pentru calculator. Există o variantă gratuită, cu limite, iar abonamentele plătite oferă mai multe ore de transcriere și funcții AI.",
+  "functii": [
+   "Transcrie automat vorbirea din video și audio.",
+   "Permite editarea înregistrării prin modificarea textului.",
+   "Elimină cuvintele de umplutură și pauzele lungi.",
+   "Îmbunătățește calitatea sunetului.",
+   "Adaugă subtitrări automat."
+  ],
+  "pentru": "Se potrivește creatorilor de podcasturi, tutoriale și interviuri care vor montaj rapid fără editoare complicate.",
+  "avantaje": [
+   "Editare la fel de simplă ca un document",
+   "Curățare automată a înregistrării",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are limite de transcriere",
+   "Transcrierea în română poate avea greșeli"
+  ]
+ },
+ "ai:opus-clip": {
+  "despre": "OpusClip este un instrument de inteligență artificială care transformă un video lung în mai multe clipuri scurte, potrivite pentru TikTok, Instagram Reels și YouTube Shorts. Este util pentru cei care au podcasturi, interviuri, transmisiuni live sau prezentări și vor să le folosească pe rețelele sociale.\n\nÎncarci clipul sau lipești un link, iar OpusClip găsește automat momentele cele mai interesante, le decupează, le reîncadrează pe verticală astfel încât vorbitorul să rămână în cadru și adaugă subtitrări animate. Fiecare clip primește și o notă estimativă pentru potențialul de viralizare. Poți edita apoi rezultatele înainte de publicare. Există o variantă gratuită, cu minute limitate, iar abonamentele plătite oferă mai multe minute și elimină watermark-ul.",
+  "functii": [
+   "Extrage automat cele mai bune momente dintr-un video lung.",
+   "Reîncadrează clipurile pe verticală.",
+   "Adaugă subtitrări animate.",
+   "Estimează potențialul fiecărui clip.",
+   "Permite editarea clipurilor înainte de publicare."
+  ],
+  "pentru": "Este potrivit pentru creatorii de podcasturi, streameri și firme care vor să-și refolosească video-urile lungi pe rețele sociale.",
+  "avantaje": [
+   "Economisește mult timp de montaj",
+   "Subtitrări automate",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are watermark și minute limitate",
+   "Alegerea automată a momentelor nu este mereu perfectă"
+  ]
+ },
+ "ai:udio": {
+  "despre": "Udio este un model de inteligență artificială care creează muzică din descrieri în text. Scrii ce fel de piesă vrei, de exemplu un cântec acustic liniștit sau o piesă rock energică, iar Udio generează melodia, cu instrumente și voce, în câteva zeci de secunde.\n\nUdio este apreciat pentru calitatea sunetului și pentru varietatea stilurilor pe care le poate reda, de la muzică clasică la hip-hop. Poți folosi propriile versuri, poți prelungi piesele și poți crea variante ale aceleiași melodii. Este folosit pentru distracție, idei muzicale, fundaluri pentru clipuri sau cadouri personalizate. Există o variantă gratuită, cu un număr limitat de generări, iar abonamentele plătite oferă mai multe piese și opțiuni.",
+  "functii": [
+   "Creează muzică din descrieri în text.",
+   "Generează voce și instrumente.",
+   "Folosește versurile scrise de tine.",
+   "Prelungește piesele generate.",
+   "Redă o mare varietate de stiluri muzicale."
+  ],
+  "pentru": "Se potrivește celor care vor să creeze muzică rapid, fără instrumente sau studii muzicale.",
+  "avantaje": [
+   "Calitate bună a sunetului",
+   "Multe stiluri muzicale",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Generările gratuite sunt limitate",
+   "Versurile în română nu sună mereu natural"
+  ]
+ },
+ "ai:otter": {
+  "despre": "Otter.ai este un serviciu american de transcriere care transformă vorbirea în text, în timp real, cu ajutorul inteligenței artificiale. Este folosit mai ales pentru ședințe, cursuri și interviuri, unde notițele scrise de mână sunt greu de ținut.\n\nOtter se poate alătura automat ședințelor pe Zoom, Google Meet sau Microsoft Teams, înregistrează discuția și creează transcrierea, cu numele vorbitorilor. După întâlnire, primești un rezumat cu punctele principale și sarcinile stabilite. Poți căuta în transcrieri și poți partaja notițele cu colegii. Otter funcționează cel mai bine pentru limba engleză. Există o variantă gratuită, cu minute limitate, iar abonamentele plătite oferă mai mult timp de transcriere.",
+  "functii": [
+   "Transcrie vorbirea în text în timp real.",
+   "Se alătură automat ședințelor online.",
+   "Identifică vorbitorii în transcriere.",
+   "Creează rezumate și liste de sarcini.",
+   "Permite căutarea și partajarea notițelor."
+  ],
+  "pentru": "Este potrivit pentru studenți și profesioniști care participă la multe ședințe sau cursuri în limba engleză.",
+  "avantaje": [
+   "Transcriere în timp real",
+   "Rezumate automate după ședințe",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Funcționează cel mai bine în engleză",
+   "Minutele gratuite sunt limitate"
+  ]
+ },
+ "ai:github-copilot": {
+  "despre": "GitHub Copilot este asistentul de programare cu inteligență artificială dezvoltat de GitHub, care lucrează direct în editorul de cod. Pe măsură ce scrii, îți propune completări pentru linii întregi sau funcții, pe care le accepți cu o tastă.\n\nPe lângă completări, poți discuta cu Copilot în editor: îi ceri să explice o bucată de cod, să găsească o eroare, să scrie teste sau să modifice mai multe fișiere deodată. Funcționează în editoare populare precum Visual Studio Code, Visual Studio și cele de la JetBrains, precum și pe site-ul GitHub. Există un plan gratuit, cu un număr limitat de completări și mesaje, iar abonamentele plătite oferă limite mai mari și modele mai puternice. Studenții și profesorii pot primi acces gratuit.",
+  "functii": [
+   "Propune completări de cod pe măsură ce scrii.",
+   "Explică bucăți de cod în limbaj simplu.",
+   "Ajută la găsirea și repararea erorilor.",
+   "Scrie teste pentru cod.",
+   "Funcționează în editoare de cod populare."
+  ],
+  "pentru": "Se potrivește programatorilor de orice nivel care vor să scrie cod mai rapid.",
+  "avantaje": [
+   "Integrat direct în editor",
+   "Are plan gratuit",
+   "Acces gratuit pentru studenți"
+  ],
+  "dezavantaje": [
+   "Planul gratuit are limite",
+   "Codul propus trebuie verificat"
+  ]
+ },
+ "ai:lovable": {
+  "despre": "Lovable este o platformă de inteligență artificială care creează aplicații web complete doar din descrierea ta. Scrii ce aplicație vrei, de exemplu un site de rezervări sau un panou pentru gestionarea clienților, iar Lovable generează interfața, logica și legătura cu baza de date.\n\nPoți continua conversația pentru a schimba aspectul, a adăuga funcții sau a repara problemele, fără să scrii cod. Pentru cei care știu programare, codul generat poate fi văzut, modificat și exportat. Aplicația poate fi publicată direct de pe platformă, cu un link pe care îl poți trimite altora. Lovable este folosit de antreprenori, designeri și echipe care vor să testeze rapid o idee. Există o variantă gratuită, cu un număr limitat de mesaje, iar abonamentele plătite oferă mai multe.",
+  "functii": [
+   "Creează aplicații web din descrieri.",
+   "Generează interfața, logica și baza de date.",
+   "Permite modificări prin conversație.",
+   "Publică aplicația cu un link.",
+   "Permite exportul codului generat."
+  ],
+  "pentru": "Este potrivit pentru antreprenori și designeri care vor să-și transforme rapid ideile în aplicații funcționale.",
+  "avantaje": [
+   "Nu necesită cunoștințe de programare",
+   "Publicare rapidă",
+   "Codul poate fi exportat"
+  ],
+  "dezavantaje": [
+   "Mesajele gratuite sunt puține",
+   "Aplicațiile complexe cer multe corecturi"
+  ]
+ },
+ "ai:turboscribe": {
+  "despre": "TurboScribe este un serviciu online care transformă fișierele audio și video în text, cu ajutorul inteligenței artificiale. Este util pentru interviuri, cursuri înregistrate, podcasturi, ședințe sau mesaje vocale lungi, pe care vrei să le ai scrise.\n\nÎncarci fișierul, alegi limba, iar TurboScribe creează transcrierea în câteva minute. Serviciul funcționează cu multe limbi, inclusiv cu limba română. Transcrierea poate fi descărcată în diferite formate, de exemplu ca document text sau ca fișier de subtitrare pentru video. Poți folosi gratuit un număr limitat de transcrieri pe zi, cu o durată maximă pe fișier, iar abonamentul plătit permite fișiere mai lungi și transcrieri nelimitate.",
+  "functii": [
+   "Transformă fișierele audio și video în text.",
+   "Funcționează cu multe limbi, inclusiv româna.",
+   "Exportă transcrierile ca document text.",
+   "Creează fișiere de subtitrare pentru video.",
+   "Procesează fișierele în câteva minute."
+  ],
+  "pentru": "Se potrivește jurnaliștilor, studenților, creatorilor de conținut și oricui are de transcris înregistrări.",
+  "avantaje": [
+   "Funcționează și în română",
+   "Rapid",
+   "Transcrieri gratuite zilnice"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are limite de durată",
+   "Transcrierea poate avea greșeli la sunet slab"
+  ]
+ },
+ "ai:cursor-ai": {
+  "despre": "Cursor este un editor de cod construit în jurul inteligenței artificiale, care poate scrie, explica și repara programe întregi. Arată și funcționează asemănător cu Visual Studio Code, așa că programatorii se obișnuiesc ușor cu el, dar are funcții AI integrate în fiecare parte a lucrului.\n\nÎi poți cere în limbaj natural să creeze o funcție, să modifice mai multe fișiere deodată sau să găsească o eroare, iar Cursor înțelege contextul întregului proiect. În modul agent, poate executa singur pași mai complecși, precum rularea comenzilor și testarea modificărilor. Completările automate anticipează ce urmează să scrii. Există un plan gratuit, cu limite, iar abonamentele plătite oferă mai multe cereri către modelele avansate.",
+  "functii": [
+   "Scrie și modifică cod la cererea ta.",
+   "Înțelege contextul întregului proiect.",
+   "Repară erori și explică codul.",
+   "Execută sarcini complexe în modul agent.",
+   "Oferă completări automate inteligente."
+  ],
+  "pentru": "Este potrivit pentru programatorii care vor să lucreze mai rapid cu ajutorul AI.",
+  "avantaje": [
+   "AI integrat profund în editor",
+   "Asemănător cu Visual Studio Code",
+   "Are plan gratuit"
+  ],
+  "dezavantaje": [
+   "Planul gratuit are limite",
+   "Modificările făcute de AI trebuie verificate"
+  ]
+ },
+ "ai:claude-code": {
+  "despre": "Claude Code este un agent de programare dezvoltat de Anthropic, care lucrează direct în proiectul tău. Spre deosebire de un simplu chat, el poate citi fișierele proiectului, poate face modificări în mai multe locuri, poate rula comenzi și teste și îți explică ce a schimbat.\n\nÎi descrii în limbaj natural ce vrei, de exemplu o funcție nouă, repararea unei erori sau reorganizarea codului, iar Claude Code planifică pașii și îi execută, cerându-ți acordul pentru acțiunile importante. Îl poți folosi din terminal, din editoarele de cod, din aplicația desktop sau din browser. Este folosit de programatori și echipe pentru sarcini de zi cu zi și proiecte mari. Accesul este inclus în abonamentele plătite Claude sau se plătește în funcție de folosire.",
+  "functii": [
+   "Citește și înțelege fișierele proiectului.",
+   "Face modificări în mai multe fișiere.",
+   "Rulează comenzi și teste.",
+   "Explică modificările făcute.",
+   "Funcționează în terminal, editoare și browser."
+  ],
+  "pentru": "Se potrivește programatorilor și echipelor care vor un asistent capabil să lucreze direct în codul lor.",
+  "avantaje": [
+   "Lucrează direct în proiect",
+   "Poate rula teste și comenzi",
+   "Cere acordul pentru acțiuni importante"
+  ],
+  "dezavantaje": [
+   "Necesită abonament sau plată după folosire",
+   "Modificările mari trebuie verificate atent"
+  ]
+ },
+ "ai:replit": {
+  "despre": "Replit este o platformă de programare în browser, care îți permite să scrii, să rulezi și să publici aplicații fără să instalezi nimic pe calculator. Pe lângă editorul de cod, Replit oferă un agent de inteligență artificială care poate construi aplicația pentru tine, pornind de la o descriere.\n\nÎi spui agentului ce vrei să creezi, iar acesta scrie codul, instalează ce este necesar, configurează baza de date și publică aplicația, explicându-ți pașii. Poți interveni oricând în cod sau poți cere modificări în conversație. Replit este folosit atât de începători care învață programare, cât și de cei care vor să construiască rapid prototipuri. Există o variantă gratuită, cu limite, iar abonamentele plătite oferă mai multe resurse și acces la agent.",
+  "functii": [
+   "Permite programarea direct în browser.",
+   "Construiește aplicații cu ajutorul unui agent AI.",
+   "Configurează automat baza de date.",
+   "Publică aplicațiile online.",
+   "Funcționează fără instalare."
+  ],
+  "pentru": "Este potrivit pentru începători în programare și pentru cei care vor să creeze rapid aplicații web.",
+  "avantaje": [
+   "Totul în browser",
+   "Agent AI care construiește aplicații",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Resursele gratuite sunt limitate",
+   "Agentul AI este disponibil mai ales în planurile plătite"
+  ]
+ },
+ "ai:bolt": {
+  "despre": "Bolt.new este o platformă de inteligență artificială care construiește și publică site-uri și aplicații web direct din conversație. Descrii ce vrei să creezi, iar Bolt generează codul, îl rulează în browser și îți arată imediat rezultatul.\n\nPoți cere modificări în limbaj natural, de exemplu să schimbe culorile, să adauge o pagină nouă sau un formular de contact, iar aplicația se actualizează pe loc. Pentru cei cu experiență, codul poate fi văzut și editat direct. Când aplicația este gata, o poți publica online cu câteva clicuri. Bolt.new este folosit pentru prototipuri, site-uri de prezentare și aplicații simple. Există o variantă gratuită, cu un număr limitat de cereri, iar abonamentele plătite oferă mai multe.",
+  "functii": [
+   "Construiește site-uri și aplicații din conversație.",
+   "Rulează aplicația direct în browser.",
+   "Aplică modificările cerute în limbaj natural.",
+   "Permite editarea directă a codului.",
+   "Publică aplicația online rapid."
+  ],
+  "pentru": "Se potrivește antreprenorilor, designerilor și programatorilor care vor prototipuri rapide.",
+  "avantaje": [
+   "Rezultat vizibil imediat",
+   "Publicare rapidă",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Cererile gratuite sunt limitate",
+   "Proiectele mari devin greu de controlat"
+  ]
+ },
+ "ai:quizlet": {
+  "despre": "Quizlet este o platformă americană de învățare care te ajută să memorezi informații cu ajutorul cardurilor și al testelor. Este folosită de elevi și studenți din toată lumea pentru vocabular, definiții, date istorice sau formule.\n\nPoți crea propriile seturi de carduri sau poți folosi milioanele de seturi create de alți utilizatori. Funcțiile de inteligență artificială pot genera automat carduri și teste din notițele tale, iar modurile de învățare se adaptează la ce știi deja, repetând mai des ce ți se pare greu. Poți învăța prin carduri, teste, jocuri sau exerciții de scriere. Quizlet funcționează pe web și pe telefon. Există o variantă gratuită, iar abonamentul plătit oferă funcții suplimentare și fără reclame.",
+  "functii": [
+   "Creează carduri de învățare pentru memorare.",
+   "Generează carduri și teste din notițe cu AI.",
+   "Adaptează repetarea la ce știi deja.",
+   "Oferă jocuri și teste pentru învățare.",
+   "Permite folosirea seturilor create de alții."
+  ],
+  "pentru": "Este potrivit pentru elevi și studenți care au de memorat multe informații.",
+  "avantaje": [
+   "Milioane de seturi gata făcute",
+   "Învățare adaptată",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Unele funcții sunt doar în abonament",
+   "Varianta gratuită are reclame"
+  ]
+ },
+ "ai:grammarly": {
+  "despre": "Grammarly este un asistent de scriere dezvoltat de o companie americană, care corectează gramatica, ortografia și stilul textelor în limba engleză. Funcționează în timp ce scrii, în browser, în e-mailuri, în documente și în multe aplicații, subliniind greșelile și propunând corecturi.\n\nPe lângă greșelile de bază, Grammarly verifică claritatea frazelor, tonul și alegerea cuvintelor, astfel încât textul să sune mai profesionist. Funcțiile de inteligență artificială pot rescrie paragrafe, pot scurta texte sau pot genera variante de răspuns la e-mailuri. Este folosit de studenți, profesioniști și persoane care scriu des în engleză. Există o variantă gratuită pentru corecturi de bază, iar abonamentul plătit oferă sugestii avansate de stil.",
+  "functii": [
+   "Corectează gramatica și ortografia în engleză.",
+   "Verifică claritatea și tonul textului.",
+   "Funcționează în browser, e-mail și documente.",
+   "Rescrie și scurtează paragrafe cu AI.",
+   "Propune variante de răspuns la e-mailuri."
+  ],
+  "pentru": "Se potrivește celor care scriu des în limba engleză, la școală sau la muncă.",
+  "avantaje": [
+   "Corecturi în timp real",
+   "Funcționează în multe aplicații",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Funcționează doar pentru limba engleză",
+   "Sugestiile de stil avansate cer abonament"
+  ]
+ },
+ "ai:deepl": {
+  "despre": "DeepL este un traducător bazat pe inteligență artificială, dezvoltat de o companie germană, cunoscut pentru traducerile care sună natural. Funcționează cu multe limbi, inclusiv cu limba română, și este preferat de mulți utilizatori pentru textele în care contează formularea.\n\nPoți lipi un text sau poți încărca documente întregi, precum Word, PowerPoint sau PDF, iar DeepL le traduce păstrând formatarea. Poți alege între ton formal și informal pentru unele limbi și poți vedea variante alternative pentru cuvinte sau fraze. DeepL Write ajută și la îmbunătățirea textelor scrise. Există aplicații pentru calculator și telefon. Varianta gratuită are limite de lungime și de documente, iar abonamentul plătit elimină aceste limite.",
+  "functii": [
+   "Traduce texte cu formulări naturale.",
+   "Traduce documente întregi păstrând formatarea.",
+   "Funcționează și cu limba română.",
+   "Oferă variante alternative pentru cuvinte și fraze.",
+   "Permite alegerea tonului formal sau informal."
+  ],
+  "pentru": "Este potrivit pentru cei care traduc des texte sau documente și vor un rezultat natural.",
+  "avantaje": [
+   "Traduceri foarte naturale",
+   "Traducere de documente",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are limite",
+   "Unele funcții avansate sunt doar în abonament"
+  ]
+ },
+ "ai:v0": {
+  "despre": "v0 este un instrument de inteligență artificială dezvoltat de Vercel, care generează interfețe și site-uri web din descrieri. Scrii ce pagină sau componentă vrei, de exemplu un formular de autentificare sau o pagină de prezentare pentru un produs, iar v0 creează codul în React, cu un aspect modern.\n\nVezi imediat rezultatul și poți cere modificări prin conversație, până când arată cum vrei. Poți încărca și o captură de ecran sau o schiță, pe care v0 o transformă în cod. Rezultatul poate fi copiat în propriul proiect sau publicat direct pe Vercel. Este folosit de programatori și designeri pentru a construi rapid interfețe. Există o variantă gratuită, cu credite limitate, iar abonamentele plătite oferă mai multe.",
+  "functii": [
+   "Generează interfețe React din descrieri.",
+   "Transformă capturi de ecran în cod.",
+   "Permite modificări prin conversație.",
+   "Publică proiectele pe Vercel.",
+   "Oferă cod gata de copiat în proiect."
+  ],
+  "pentru": "Se potrivește programatorilor și designerilor care vor să construiască rapid interfețe web moderne.",
+  "avantaje": [
+   "Cod React modern",
+   "Rezultat vizibil imediat",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Creditele gratuite sunt limitate",
+   "Este util mai ales celor care cunosc React"
+  ]
+ },
+ "ai:notebooklm": {
+  "despre": "NotebookLM este un asistent de cercetare și învățare de la Google, care lucrează doar cu sursele încărcate de tine. Încarci notițe, cărți, articole, documente PDF sau linkuri, iar NotebookLM te ajută să le înțelegi, răspunzând la întrebări pe baza lor și indicând de unde provine fiecare informație.\n\nPoate crea rezumate, ghiduri de studiu, întrebări de verificare și cronologii din materialele tale. O funcție foarte apreciată este rezumatul audio, în care două voci discută materialul ca într-un podcast, util pentru învățat din mers. Fiind limitat la sursele tale, riscul de informații inventate este mai mic. NotebookLM este gratuit, iar limitele mai mari sunt incluse în abonamentele Google cu funcții AI.",
+  "functii": [
+   "Răspunde la întrebări pe baza surselor tale.",
+   "Indică sursa fiecărei informații.",
+   "Creează rezumate și ghiduri de studiu.",
+   "Generează întrebări de verificare.",
+   "Transformă materialele într-un rezumat audio de tip podcast."
+  ],
+  "pentru": "Este potrivit pentru elevi, studenți și cercetători care lucrează cu multe materiale de studiu.",
+  "avantaje": [
+   "Gratuit",
+   "Lucrează doar cu sursele tale",
+   "Rezumat audio de tip podcast"
+  ],
+  "dezavantaje": [
+   "Are limite de surse în varianta gratuită",
+   "Necesită cont Google"
+  ]
+ },
+ "ai:notion-ai": {
+  "despre": "Notion AI reunește funcțiile de inteligență artificială integrate în Notion, aplicația de notițe, documente și organizare folosită de persoane și echipe. Avantajul principal este că AI-ul lucrează direct cu informațiile tale din Notion, fără să copiezi textele în altă aplicație.\n\nPoți cere rezumate pentru notițe lungi sau ședințe, poți genera texte, liste de sarcini și planuri, poți traduce sau corecta documente și poți pune întrebări despre conținutul spațiului tău de lucru, iar Notion AI caută răspunsul în paginile tale. Funcțiile sunt disponibile direct în editor, cu o comandă simplă. Notion AI este inclus în anumite abonamente plătite Notion, iar utilizatorii planurilor gratuite pot încerca doar un număr limitat de funcții.",
+  "functii": [
+   "Rezumă notițe lungi și ședințe.",
+   "Generează texte, liste de sarcini și planuri.",
+   "Caută răspunsuri în documentele tale din Notion.",
+   "Traduce și corectează texte.",
+   "Funcționează direct în editorul Notion."
+  ],
+  "pentru": "Se potrivește celor care folosesc deja Notion pentru notițe sau proiecte și vor ajutor AI în același loc.",
+  "avantaje": [
+   "Integrat direct în Notion",
+   "Lucrează cu informațiile tale",
+   "Economisește timp la scris și organizare"
+  ],
+  "dezavantaje": [
+   "Necesită abonament plătit",
+   "Este util doar dacă folosești Notion"
+  ]
+ },
+ "ai:khanmigo": {
+  "despre": "Khanmigo este un profesor virtual cu inteligență artificială dezvoltat de Khan Academy, organizația non-profit cunoscută pentru lecțiile educaționale gratuite. Spre deosebire de un chatbot obișnuit, Khanmigo nu îți dă direct răspunsul, ci te ghidează pas cu pas, prin întrebări și indicii, ca să ajungi singur la soluție.\n\nPoate ajuta la matematică, științe, scriere și alte materii, adaptându-se la nivelul elevului. Pentru profesori, Khanmigo oferă unelte care ajută la pregătirea lecțiilor, a exercițiilor și a evaluărilor. Părinții pot urmări activitatea copiilor. Platforma este gândită să încurajeze învățarea reală, nu copiatul temelor. Pentru profesori este disponibilă gratuit în multe țări, iar pentru elevi și părinți există o variantă plătită.",
+  "functii": [
+   "Ghidează elevul pas cu pas, fără să dea răspunsul direct.",
+   "Ajută la matematică, științe și scriere.",
+   "Se adaptează la nivelul fiecărui elev.",
+   "Oferă profesorilor unelte pentru pregătirea lecțiilor.",
+   "Permite părinților să urmărească activitatea copiilor."
+  ],
+  "pentru": "Este potrivit pentru elevi care vor să înțeleagă materia, pentru părinți și pentru profesori.",
+  "avantaje": [
+   "Încurajează învățarea reală",
+   "Dezvoltat de Khan Academy",
+   "Unelte utile pentru profesori"
+  ],
+  "dezavantaje": [
+   "Varianta pentru elevi și părinți se plătește",
+   "Funcționează cel mai bine în limba engleză"
+  ]
+ },
+ "ai:photomath": {
+  "despre": "Photomath este o aplicație de matematică, deținută acum de Google, care rezolvă probleme pornind de la o simplă fotografie. Îndrepți camera telefonului spre un exercițiu, scris de mână sau tipărit, iar aplicația îl recunoaște și îți arată rezolvarea.\n\nAvantajul principal este explicația pas cu pas: nu primești doar rezultatul final, ci fiecare etapă a rezolvării, cu explicații, astfel încât să înțelegi metoda. Photomath acoperă aritmetică, algebră, ecuații, funcții, trigonometrie și noțiuni de analiză matematică. Poți introduce exercițiile și manual, cu un calculator științific integrat. Rezolvările de bază sunt gratuite, iar explicațiile detaliate suplimentare sunt disponibile în varianta plătită. Interfața este simplă, potrivită și pentru elevii mai mici.",
+  "functii": [
+   "Rezolvă probleme de matematică dintr-o fotografie.",
+   "Recunoaște exerciții scrise de mână sau tipărite.",
+   "Explică rezolvarea pas cu pas.",
+   "Acoperă de la aritmetică la analiză matematică.",
+   "Include un calculator științific."
+  ],
+  "pentru": "Se potrivește elevilor care vor să-și verifice temele și să înțeleagă metodele, precum și părinților care îi ajută.",
+  "avantaje": [
+   "Rezolvare instant din poză",
+   "Explicații pas cu pas",
+   "Rezolvările de bază sunt gratuite"
+  ],
+  "dezavantaje": [
+   "Explicațiile detaliate suplimentare se plătesc",
+   "Folosită greșit, poate încuraja copiatul"
+  ]
+ },
+ "ai:gamma": {
+  "despre": "Gamma este o platformă de inteligență artificială care creează prezentări, documente și site-uri simple pornind de la o descriere. Scrii subiectul, de exemplu o prezentare despre un produs nou sau o lecție de istorie, iar Gamma generează structura, textele și designul, gata de folosit.\n\nPoți modifica apoi fiecare secțiune, poți schimba tema vizuală cu un clic și poți cere AI-ului să rescrie, să scurteze sau să adauge conținut. Prezentările pot fi partajate printr-un link, prezentate direct din browser sau exportate în PowerPoint și PDF. Gamma este folosit de profesori, studenți, antreprenori și echipe de vânzări care vor materiale arătoase rapid. Există o variantă gratuită, cu credite limitate, iar abonamentele plătite oferă mai multe.",
+  "functii": [
+   "Creează prezentări din descrieri.",
+   "Generează documente și site-uri simple.",
+   "Schimbă tema vizuală cu un clic.",
+   "Rescrie și scurtează conținutul cu AI.",
+   "Exportă în PowerPoint și PDF."
+  ],
+  "pentru": "Este potrivit pentru profesori, studenți și profesioniști care au nevoie rapid de prezentări arătoase.",
+  "avantaje": [
+   "Prezentări gata în câteva minute",
+   "Design modern automat",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Creditele gratuite sunt limitate",
+   "Conținutul generat trebuie verificat"
+  ]
+ },
+ "ai:zapier": {
+  "despre": "Zapier AI reunește funcțiile de inteligență artificială ale Zapier, platforma americană care conectează între ele mii de aplicații web și automatizează sarcinile repetitive. De exemplu, poți trimite automat datele dintr-un formular într-un tabel și poți primi o notificare pe e-mail, fără să faci nimic manual.\n\nCu funcțiile AI, nu mai trebuie să configurezi pas cu pas fiecare automatizare: descrii în cuvinte ce vrei să se întâmple, iar Zapier propune fluxul potrivit. Poți adăuga și pași cu AI în automatizări, de exemplu pentru rezumarea e-mailurilor, clasificarea mesajelor sau extragerea datelor. Platforma este folosită de antreprenori și echipe pentru a economisi timp. Există un plan gratuit, cu limite, iar abonamentele plătite permit mai multe automatizări.",
+  "functii": [
+   "Conectează mii de aplicații web între ele.",
+   "Creează automatizări din descrieri în cuvinte.",
+   "Adaugă pași cu AI în fluxurile automate.",
+   "Rezumă e-mailuri și clasifică mesaje.",
+   "Elimină sarcinile repetitive."
+  ],
+  "pentru": "Se potrivește antreprenorilor și echipelor care folosesc multe aplicații și vor să automatizeze munca repetitivă.",
+  "avantaje": [
+   "Mii de aplicații compatibile",
+   "Automatizări create prin descriere",
+   "Are plan gratuit"
+  ],
+  "dezavantaje": [
+   "Planul gratuit are limite",
+   "Automatizările complexe pot deveni costisitoare"
+  ]
+ },
+ "canva-for-education": {
+  "despre": "Canva for Education este programul prin care profesorii și elevii primesc gratuit acces la funcțiile premium din Canva, platforma de design folosită pentru prezentări, afișe, fișe de lucru și postări. Profesorii eligibili se pot înscrie, iar apoi își pot invita elevii.\n\nProfesorii pot crea lecții, fișe și materiale vizuale folosind mii de șabloane educaționale și pot trimite teme direct elevilor. Elevii lucrează la proiecte, individual sau în echipă, iar profesorul poate vedea și comenta rezultatele. Contul include acces la elementele premium, la funcțiile AI din Canva și la integrarea cu platforme de învățare precum Google Classroom. Funcționează pe web, Windows, Mac, Android și iPhone sau iPad.",
+  "functii": [
+   "Oferă gratuit funcțiile premium Canva pentru școli.",
+   "Include mii de șabloane educaționale.",
+   "Permite trimiterea temelor direct elevilor.",
+   "Facilitează lucrul în echipă la proiecte.",
+   "Se integrează cu Google Classroom."
+  ],
+  "pentru": "Este potrivit pentru profesori și elevi care vor să creeze materiale vizuale la școală.",
+  "avantaje": [
+   "Gratuit pentru profesori și elevi eligibili",
+   "Acces la funcțiile premium",
+   "Disponibil pe toate dispozitivele"
+  ],
+  "dezavantaje": [
+   "Accesul necesită verificarea calității de profesor",
+   "Elevii au nevoie de invitație de la profesor"
+  ]
+ },
+ "ai:otter-meet": {
+  "despre": "Fathom este un asistent de inteligență artificială pentru ședințe online, care înregistrează întâlnirile de pe Zoom, Google Meet sau Microsoft Teams și scrie automat notițele. Astfel te poți concentra pe discuție, fără să notezi în paralel tot ce se spune.\n\nDupă ședință, Fathom îți trimite transcrierea, un rezumat cu ideile principale și lista de sarcini stabilite. Poți marca momente importante în timpul întâlnirii și poți trimite fragmente din înregistrare colegilor. Rezumatele pot fi copiate ușor în e-mailuri sau în alte aplicații de lucru. Fathom are un plan gratuit cu înregistrări și transcrieri nelimitate, iar abonamentele plătite oferă rezumate AI mai multe și funcții pentru echipe.",
+  "functii": [
+   "Înregistrează ședințele de pe Zoom, Meet și Teams.",
+   "Creează transcrierea automată a discuției.",
+   "Scrie rezumate cu ideile principale.",
+   "Extrage lista de sarcini stabilite.",
+   "Permite partajarea fragmentelor din înregistrare."
+  ],
+  "pentru": "Se potrivește celor care participă la multe ședințe online și vor notițe automate.",
+  "avantaje": [
+   "Plan gratuit generos",
+   "Notițe și rezumate automate",
+   "Funcționează cu principalele platforme de ședințe"
+  ],
+  "dezavantaje": [
+   "Unele funcții AI sunt limitate în planul gratuit",
+   "Participanții trebuie informați despre înregistrare"
+  ]
+ },
+ "ai:tidio": {
+  "despre": "Tidio este o platformă de comunicare cu clienții, cu un chatbot bazat pe inteligență artificială care poate fi adăugat pe orice site. Chatbot-ul răspunde automat la întrebările vizitatorilor, non-stop, folosind informațiile despre afacerea ta, de exemplu despre livrare, retururi sau prețuri.\n\nCând întrebarea este prea complicată, conversația poate fi preluată de un om din echipa ta. Tidio adună într-un singur loc mesajele din chatul de pe site, din e-mail și de pe rețelele sociale. Este folosit mai ales de magazine online și firme mici care vor să răspundă rapid clienților fără să angajeze mai mulți oameni. Există un plan gratuit, cu funcții de bază, iar chatbot-ul AI complet și funcțiile avansate sunt incluse în abonamentele plătite.",
+  "functii": [
+   "Adaugă un chatbot AI pe site.",
+   "Răspunde automat clienților, non-stop.",
+   "Permite preluarea conversației de un om.",
+   "Adună mesajele din site, e-mail și rețele sociale.",
+   "Folosește informațiile despre afacerea ta."
+  ],
+  "pentru": "Este potrivit pentru magazine online și firme mici care primesc multe întrebări de la clienți.",
+  "avantaje": [
+   "Răspunsuri automate non-stop",
+   "Toate mesajele într-un loc",
+   "Are plan gratuit"
+  ],
+  "dezavantaje": [
+   "Chatbot-ul AI complet cere abonament",
+   "Răspunsurile trebuie configurate cu informații corecte"
+  ]
+ },
+ "ea-app": {
+  "despre": "EA app este lansatorul oficial al companiei Electronic Arts pentru Windows și Mac, care a înlocuit vechea platformă Origin. Din el cumperi, descarci și pornești jocurile EA, precum seriile FC, Battlefield și The Sims.\n\nAplicația păstrează biblioteca ta de jocuri, actualizează automat jocurile instalate și îți arată noutățile și ofertele din magazin. Tot aici te poți abona la EA Play, serviciul care oferă acces la o colecție de jocuri EA, încercări ale jocurilor noi și reduceri. Poți vedea ce joacă prietenii și te poți alătura jocurilor lor. Aplicația este gratuită, dar jocurile și abonamentul EA Play se plătesc separat. Aplicația poate fi instalată ușor de pe site-ul oficial EA.",
+  "functii": [
+   "Descarcă și pornește jocurile EA.",
+   "Actualizează automat jocurile instalate.",
+   "Oferă acces la magazinul EA.",
+   "Permite abonarea la EA Play.",
+   "Arată ce joacă prietenii."
+  ],
+  "pentru": "Se potrivește jucătorilor de pe PC care joacă titluri EA precum FC, Battlefield sau The Sims.",
+  "avantaje": [
+   "Aplicație gratuită",
+   "Actualizări automate pentru jocuri",
+   "Acces la EA Play"
+  ],
+  "dezavantaje": [
+   "Jocurile și abonamentul se plătesc separat",
+   "Este util doar pentru jocurile EA"
+  ]
+ },
+ "ai:jasper": {
+  "despre": "Jasper este o platformă de inteligență artificială pentru scrierea textelor de marketing, gândită pentru firme și echipe de marketing. Particularitatea ei este că poate învăța vocea brandului tău, astfel încât textele generate să păstreze același ton și stil în toate materialele.\n\nCu Jasper poți crea reclame, e-mailuri, articole de blog, descrieri de produse și postări pentru rețele sociale, pornind de la șabloane sau de la propriile instrucțiuni. Platforma păstrează informații despre produse, public și reguli de stil, pe care le folosește la fiecare text. Echipele pot colabora la campanii și pot aproba conținutul înainte de publicare. Jasper este un serviciu cu plată, cu abonamente pentru persoane și pentru companii.",
+  "functii": [
+   "Generează texte de marketing pentru reclame și e-mailuri.",
+   "Învață și păstrează vocea brandului.",
+   "Creează articole de blog și descrieri de produse.",
+   "Oferă șabloane pentru diferite tipuri de conținut.",
+   "Permite colaborarea echipelor la campanii."
+  ],
+  "pentru": "Este potrivit pentru echipe de marketing și firme care produc mult conținut scris.",
+  "avantaje": [
+   "Păstrează vocea brandului",
+   "Multe șabloane de marketing",
+   "Funcții pentru echipe"
+  ],
+  "dezavantaje": [
+   "Este un serviciu cu plată",
+   "Funcționează cel mai bine în limba engleză"
+  ]
+ },
+ "ai:copy-ai": {
+  "despre": "Copy.ai este o platformă de inteligență artificială care generează rapid texte pentru vânzări și marketing. Este folosită pentru e-mailuri către clienți, descrieri de produse, postări pentru rețele sociale, reclame și idei de conținut.\n\nAlegi tipul de text, oferi câteva informații despre produs sau public, iar Copy.ai îți propune mai multe variante, pe care le poți modifica. Pe lângă textele individuale, platforma permite crearea de fluxuri automate, care repetă aceiași pași pentru multe produse sau clienți, economisind timp echipelor de vânzări. Copy.ai este folosit de antreprenori, echipe de marketing și agenți de vânzări. Există o variantă gratuită, cu limite, iar abonamentele plătite oferă mai multe funcții și utilizatori.",
+  "functii": [
+   "Generează texte pentru vânzări și marketing.",
+   "Propune mai multe variante pentru fiecare text.",
+   "Creează descrieri de produse și postări.",
+   "Permite fluxuri automate pentru multe produse.",
+   "Ajută la scrierea e-mailurilor către clienți."
+  ],
+  "pentru": "Se potrivește antreprenorilor și echipelor de vânzări care au nevoie rapid de texte comerciale.",
+  "avantaje": [
+   "Texte generate rapid",
+   "Mai multe variante de ales",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Varianta gratuită are limite",
+   "Textele trebuie adaptate pentru publicul românesc"
+  ]
+ },
+ "cursor": {
+  "despre": "Cursor este un editor de cod cu inteligență artificială integrată, dezvoltat de compania Anysphere, disponibil pentru Windows, Mac și Linux. Arată și funcționează asemănător cu Visual Studio Code, astfel încât extensiile și scurtăturile cunoscute pot fi folosite în continuare.\n\nDiferența o face AI-ul: Cursor poate scrie cod la cererea ta, poate explica funcții, poate găsi și repara erori și poate modifica mai multe fișiere deodată, înțelegând contextul întregului proiect. Completările automate anticipează următoarele linii, iar modul agent poate executa sarcini mai complexe, inclusiv rularea comenzilor. Cursor este folosit de programatori individuali și echipe. Există un plan gratuit, cu limite, iar abonamentele plătite oferă mai multe cereri către modelele avansate.",
+  "functii": [
+   "Scrie cod la cerere, în limbaj natural.",
+   "Explică și repară codul existent.",
+   "Modifică mai multe fișiere deodată.",
+   "Oferă completări automate inteligente.",
+   "Execută sarcini complexe în modul agent."
+  ],
+  "pentru": "Este potrivit pentru programatorii care vor un editor de cod cu AI integrat profund.",
+  "avantaje": [
+   "Asemănător cu Visual Studio Code",
+   "AI care înțelege tot proiectul",
+   "Are plan gratuit"
+  ],
+  "dezavantaje": [
+   "Planul gratuit are limite",
+   "Codul generat trebuie verificat"
+  ]
+ },
+ "ai:manus": {
+  "despre": "Manus este un agent de inteligență artificială care poate face cercetări și sarcini complexe de la cap la coadă, aproape fără intervenția ta. Spre deosebire de un chatbot care doar răspunde la întrebări, Manus își face singur un plan, caută informații pe internet, folosește instrumente și livrează un rezultat final.\n\nÎi poți cere, de exemplu, un raport despre o piață, o comparație detaliată de produse, o prezentare sau chiar un site simplu, iar Manus lucrează la sarcină pas cu pas, arătându-ți progresul. Poți urmări ce face și poți interveni oricând. Este util pentru sarcini care ar dura ore dacă le-ai face manual. Există o variantă gratuită, cu credite limitate, iar abonamentele plătite oferă mai multe sarcini și resurse.",
+  "functii": [
+   "Execută sarcini complexe de la cap la coadă.",
+   "Își face singur planul de lucru.",
+   "Caută și analizează informații pe internet.",
+   "Creează rapoarte, prezentări și site-uri simple.",
+   "Arată progresul fiecărui pas."
+  ],
+  "pentru": "Se potrivește celor care au de făcut cercetări sau sarcini lungi și vor să le delege unui agent AI.",
+  "avantaje": [
+   "Lucrează autonom",
+   "Rezultate complete, nu doar răspunsuri",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Creditele gratuite se consumă repede",
+   "Rezultatele trebuie verificate"
+  ]
+ },
+ "ai:character-ai": {
+  "despre": "Character.AI este o platformă de conversații cu personaje create cu inteligență artificială. Poți vorbi cu personaje inventate, cu personaje inspirate din cărți și filme sau cu asistenți specializați, create de comunitate, fiecare cu propria personalitate și stil de vorbire.\n\nUtilizatorii folosesc platforma pentru distracție, povești interactive, exersarea unei limbi străine sau pentru a-și crea propriile personaje, pe care le pot face publice. Conversațiile pot fi scrise sau vocale. Este important de știut că personajele sunt generate de AI, iar ce spun nu trebuie luat drept sfat real. Platforma are reguli pentru utilizatorii minori. Există o variantă gratuită, iar abonamentul plătit oferă răspunsuri mai rapide și funcții suplimentare.",
+  "functii": [
+   "Permite conversații cu personaje AI.",
+   "Oferă personaje create de comunitate.",
+   "Permite crearea propriilor personaje.",
+   "Include conversații vocale.",
+   "Poate fi folosit pentru exersarea limbilor străine."
+  ],
+  "pentru": "Este potrivit pentru adulți și adolescenți care vor povești interactive sau conversații pentru distracție.",
+  "avantaje": [
+   "Foarte multe personaje",
+   "Poți crea personaje proprii",
+   "Are variantă gratuită"
+  ],
+  "dezavantaje": [
+   "Răspunsurile personajelor nu sunt sfaturi reale",
+   "Funcțiile rapide cer abonament"
+  ]
+ },
+ "emacs": {
+  "despre": "Emacs este un editor de text legendar, dezvoltat de Proiectul GNU, cunoscut pentru faptul că poate fi personalizat aproape în orice fel. Este gratuit și open source și funcționează pe Windows, Mac și Linux, fiind folosit de programatori și utilizatori avansați de foarte mulți ani.\n\nLa bază, Emacs este un editor de text și cod, cu evidențierea sintaxei pentru multe limbaje. Prin extensii scrise în limbajul Emacs Lisp, el poate deveni însă și organizator de notițe și sarcini, client de e-mail, manager de fișiere sau mediu complet de programare. Modul Org este foarte apreciat pentru notițe și planificare. Emacs se folosește mai ales cu scurtături de tastatură, ceea ce cere timp de învățare, dar oferă viteză mare de lucru.",
+  "functii": [
+   "Editează text și cod cu evidențierea sintaxei.",
+   "Se personalizează prin extensii Emacs Lisp.",
+   "Oferă modul Org pentru notițe și planificare.",
+   "Poate funcționa ca manager de fișiere și client de e-mail.",
+   "Funcționează pe Windows, Mac și Linux."
+  ],
+  "pentru": "Se potrivește programatorilor și utilizatorilor avansați care vor un editor complet personalizabil.",
+  "avantaje": [
+   "Gratuit și open source",
+   "Extrem de personalizabil",
+   "Disponibil pe toate sistemele desktop"
+  ],
+  "dezavantaje": [
+   "Necesită mult timp de învățare",
+   "Interfața implicită pare învechită"
+  ]
  }
 }
