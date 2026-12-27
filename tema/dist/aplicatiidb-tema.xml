@@ -5,7 +5,6 @@
 <meta charset='UTF-8'/>
 <meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
 <meta content='#f5f6fa' name='theme-color'/>
-<meta content='noindex,nofollow' name='robots'/>
 <meta content='light dark' name='color-scheme'/>
 <script>//<![CDATA[
 (function(){var r=document.documentElement,t=null;try{t=localStorage.getItem('adb-theme')}catch(e){}
