@@ -5,3 +5,50 @@ Grok Build|site neclar, unealtă de nișă
 cmux|unealtă de nișă pentru programatori
 CodexBar|unealtă de nișă pentru programatori
 T3 Code|unealtă de nișă pentru programatori
+Google Antigravity|platformă experimentală de nișă
+Vorssaint|utilitar de bară de meniu de nișă
+Thaw|utilitar simplu de bară de meniu
+DockDoor|utilitar minor de previzualizare ferestre
+SwiftBar|utilitar de bară de meniu pentru scripturi
+sbarex QLMarkdown|extensie QuickLook de nișă
+Fcitx 5|componentă de sistem pentru introducere text
+PrimeHack|fork de nișă extremă pentru un singur joc
+Image Viewer|aplicație implicită de sistem cu nume generic
+Calculator|aplicație implicită de sistem cu nume generic
+Video Player|aplicație implicită de sistem cu nume generic
+Document Viewer|aplicație implicită de sistem cu nume generic
+Headlamp|unealtă nișată pentru administrare Kubernetes / DevOps
+Freelens|unealtă nișată de administrare Kubernetes
+Grok Bot|unealtă de nișă pentru integrare agenți AI
+Clash Verge Rev|client de proxy și rețea nișat
+Faugus|lansator de jocuri obscur fără notorietate
+Text Editor|Aplicație de sistem cu nume generic
+noTunes|Utilitar mic de nișă extremă
+VacuumTube|Proiect mic fără notorietate
+Google Antigravity IDE|Proiect fără notorietate
+Firmware|Componentă de sistem pentru actualizare firmware
+FluidVoice|Aplicație mică fără notorietate
+CaskHub|Utilitar de nișă pentru gestionarea pachetelor Homebrew
+Weather|Aplicație de sistem cu nume generic
+Clocks|Aplicație de sistem cu nume generic
+Goose|agent AI de nișă pentru programatori, fără căutare de masă
+DistroShelf|interfață grafică foarte de nișă pentru Distrobox pe Linux
+Paseo|daemon tehnic pentru agenți AI, fără relevanță pentru publicul larg
+WailBrew|interfață nepopulară pentru gestionarea pachetelor Homebrew
+Maestro|centru de comandă pentru agenți AI fără notorietate generală
+Hermes Agent Desktop|aplicație de tip agent AI open-source fără tracțiune largă
+Maps|aplicație de sistem generică pentru GNOME
+Calendar|aplicație de sistem generică pentru mediul GNOME
+Rufin|player muzical necunoscut, proiect fără notorietate
+GNOME Network Displays|componentă de sistem și utilitar de rețea foarte specific pentru GNOME
+Gradia|aplicație minoră de nișă
+Another Redis Desktop Manager|unealtă de programare de nișă
+Fonts|aplicație de sistem cu nume generic
+Easydict|utilitar de nișă pentru Mac
+Document Scanner|aplicație de sistem cu nume generic
+ytDownloader|proiect mic de pe GitHub fără notorietate
+DBX|instrument de nișă fără notorietate largă
+Audio Player|aplicație de sistem cu nume generic
+Logs|aplicație de sistem cu nume generic
+Characters|aplicație de sistem cu nume generic
+Herdr|unealtă nouă pentru agenți AI, respinsă conform regulilor

@@ -1,0 +1,116 @@
+{
+ "appflowy": {
+  "data": "2026-12-27",
+  "de": "https://appflowy.io/",
+  "la": "https://appflowy.com/",
+  "motiv": "site mutat"
+ },
+ "bitdefender": {
+  "data": "2026-12-27",
+  "de": "https://www.bitdefender.ro/",
+  "la": "https://www.bitdefender.com/ro-ro/",
+  "motiv": "site mutat"
+ },
+ "bitdefender-mobile-security": {
+  "data": "2026-12-27",
+  "de": "https://www.bitdefender.ro/solutions/mobile-security-android.html",
+  "la": "https://www.bitdefender.com/ro-ro/consumer/mobile-security-android",
+  "motiv": "site mutat"
+ },
+ "buzz": {
+  "data": "2026-12-27",
+  "de": "https://buzz.chidiwilliams.com/",
+  "la": "https://github.com/chidiwilliams/buzz",
+  "motiv": "link mort, înlocuit cu cel oficial"
+ },
+ "caprine": {
+  "data": "2026-12-27",
+  "de": "https://sindresorhus.com/caprine",
+  "la": "https://github.com/sindresorhus/caprine",
+  "motiv": "link mort, înlocuit cu cel oficial"
+ },
+ "claude-desktop": {
+  "data": "2026-12-27",
+  "de": "https://claude.ai/download",
+  "la": "https://claude.com/download",
+  "motiv": "site mutat"
+ },
+ "crow-translate": {
+  "data": "2026-12-27",
+  "de": "https://crow-translate.github.io/",
+  "la": "https://apps.kde.org/crowtranslate",
+  "motiv": "link mort, înlocuit cu cel oficial"
+ },
+ "ente-auth": {
+  "data": "2026-12-27",
+  "de": "https://ente.io/auth/",
+  "la": "https://ente.com/auth/",
+  "motiv": "site mutat"
+ },
+ "ente-photos": {
+  "data": "2026-12-27",
+  "de": "https://ente.io/",
+  "la": "https://ente.com/",
+  "motiv": "site mutat"
+ },
+ "metadata-cleaner": {
+  "data": "2026-12-27",
+  "de": "https://metadatacleaner.romainvigier.fr/",
+  "la": "https://gitlab.com/metadatacleaner/metadatacleaner",
+  "motiv": "link mort, înlocuit cu cel oficial"
+ },
+ "monosnap": {
+  "data": "2026-12-27",
+  "de": "https://monosnap.com/",
+  "la": "https://monosnap.ai/",
+  "motiv": "site mutat"
+ },
+ "msty": {
+  "data": "2026-12-27",
+  "de": "https://msty.app/",
+  "la": "https://msty.ai/",
+  "motiv": "site mutat"
+ },
+ "otter-meet": {
+  "data": "2026-12-27",
+  "de": "https://fathom.video/",
+  "la": "https://www.fathom.ai/",
+  "motiv": "site mutat"
+ },
+ "smartgit": {
+  "data": "2026-12-27",
+  "de": "https://www.syntevo.com/smartgit/",
+  "la": "https://www.smartgit.dev/",
+  "motiv": "site mutat"
+ },
+ "threads": {
+  "data": "2026-12-27",
+  "de": "https://www.threads.net/",
+  "la": "https://www.threads.com/",
+  "motiv": "site mutat"
+ },
+ "threema": {
+  "data": "2026-12-27",
+  "de": "https://threema.ch/",
+  "la": "https://threema.com/en",
+  "motiv": "site mutat"
+ },
+ "uget": {
+  "data": "2026-12-27",
+  "de": "https://ugetdm.com/",
+  "la": "https://web.archive.org/web/20240202230634/https://ugetdm.com/",
+  "motiv": "link mort, înlocuit cu cel oficial"
+ },
+ "waterfox": {
+  "data": "2026-12-27",
+  "de": "https://www.waterfox.net/",
+  "la": "https://www.waterfox.com/",
+  "motiv": "site mutat"
+ },
+ "zoom": {
+  "data": "2026-12-27",
+  "de": "https://zoom.us/",
+  "la": "https://www.zoom.com/",
+  "motiv": "site mutat"
+ }
+}
