@@ -13637,5 +13637,64 @@
    "Aplicația este disponibilă cu plată",
    "Nu este o aplicație open source"
   ]
+ },
+ "money-manager-ex": {
+  "despre": "Money Manager Ex este o aplicație de finanțe personale simplă și gratuită, concepută pentru a vă ajuta să urmăriți cheltuielile, să monitorizați soldurile și să vă gestionați bugetul. Aceasta oferă un instrument util pentru oricine își dorește un control mai bun asupra banilor proprii, fără a fi nevoie de cunoștințe financiare avansate.\n\nAplicația se folosește pe mai multe sisteme de operare precum Windows, Mac, Linux și Android, facilitând un flux de lucru bazat pe fișiere. Cu ajutorul ei puteți înregistra rapid venituri și cheltuieli, puteți organiza categoriile și beneficiarii, dar și analiza evoluția banilor prin intermediul rapoartelor și graficelor disponibile.",
+  "functii": [
+   "Urmărirea simplă a veniturilor și a cheltuielilor zilnice.",
+   "Monitorizarea soldurilor conturilor personale într-un singur loc.",
+   "Gestionarea categoriilor, a bugetelor și a etichetelor.",
+   "Vizualizarea datelor financiare prin diagrame și rapoarte clare.",
+   "Compatibilitate cu bazele de date MMEX pentru mobil și desktop."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor care doresc să își gestioneze finanțele personale și să păstreze proprietatea deplină asupra înregistrărilor financiare, folosind un flux de lucru flexibil pe dispozitive mobile și desktop.",
+  "avantaje": [
+   "Aplicație complet gratuită pentru finanțe personale.",
+   "Disponibilă pe o gamă largă de sisteme, inclusiv Windows, Mac, Linux și Android.",
+   "Compatibilitate între dispozitive prin baze de date locale."
+  ],
+  "dezavantaje": []
+ },
+ "acronis-true-image": {
+  "despre": "Acronis True Image este o soluție software dezvoltată de Acronis International GmbH, concepută pentru gestionarea datelor și securitatea cibernetică. Aplicația oferă utilizatorilor posibilitatea de a realiza copii de rezervă complete, clonarea mediilor de stocare și protecție activă împotriva atacurilor de tip ransomware. Aceasta funcționează ca o suită complexă care asigură integritatea informațiilor stocate pe computere sau dispozitive mobile, fiind un instrument util pentru prevenirea pierderii datelor în urma ștergerilor accidentale sau a defecțiunilor tehnice.\n\nUtilizarea aplicației presupune configurarea unor planuri de backup care pot fi stocate atât local, pe un computer, cât și în cloud. Utilizatorii pot accesa și gestiona fișierele salvate prin intermediul unei interfețe intuitive, având opțiunea de a restaura fie întregul sistem, fie elemente individuale, precum fotografii sau contacte. Versiunea actuală a produsului, 29.2, continuă tradiția soluțiilor de backup ale companiei, oferind o abordare hibridă pentru protecția datelor personale pe platforme precum Windows, Mac, Android și iOS.",
+  "functii": [
+   "Realizează copii de rezervă complete pentru fișiere și date.",
+   "Permite clonarea mediilor de stocare pentru migrarea sistemului.",
+   "Protejează dispozitivele împotriva atacurilor de tip ransomware.",
+   "Oferă posibilitatea restaurării unor elemente individuale din backup.",
+   "Permite stocarea datelor simultan în cloud și local.",
+   "Criptează copiile de rezervă pentru o mai bună confidențialitate."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii casnici care doresc să își protejeze datele personale și sistemele de operare împotriva pierderii sau a atacurilor cibernetice.",
+  "avantaje": [
+   "Protecție hibridă pentru date",
+   "Interfață ușor de utilizat",
+   "Compatibilitate multi-platformă"
+  ],
+  "dezavantaje": [
+   "Aplicația necesită plată pentru utilizare",
+   "Nu este concepută pentru mediul de afaceri"
+  ]
+ },
+ "topaz-photo-ai": {
+  "despre": "Topaz Photo AI este o aplicație desktop disponibilă pentru Windows și Mac, concepută pentru a îmbunătăți calitatea fotografiilor prin utilizarea inteligenței artificiale. Aceasta oferă soluții pentru probleme comune precum zgomotul de imagine, claritatea scăzută, focalizarea greșită sau rezoluția insuficientă. Aplicația este utilă atât pentru fotografi profesioniști, cât și pentru utilizatori care doresc să restaureze imagini vechi, pixelate sau deteriorate, oferind rezultate detaliate și clare prin procese automate.\n\nUtilizarea aplicației este simplă și eficientă, bazându-se pe un flux de lucru asistat de funcția Autopilot, care analizează și selectează automat îmbunătățirile necesare pentru fiecare fotografie. Utilizatorii pot procesa imagini individual sau în loturi, având posibilitatea de a ajusta manual setările pentru a obține rezultatul dorit. Aplicația permite mărirea rezoluției, eliminarea zgomotului din fișiere RAW, corectarea iluminării și chiar eliminarea fundalului, fiind un instrument versatil pentru editarea digitală modernă.",
+  "functii": [
+   "Elimină zgomotul de imagine din fotografii și fișiere RAW.",
+   "Mărește rezoluția imaginilor păstrând detaliile și texturile fine.",
+   "Corectează fotografiile neclare prin funcții de claritate și focalizare.",
+   "Restaurează detaliile faciale în portrete și fotografii vechi.",
+   "Ajustează automat expunerea și iluminarea pentru rezultate optime.",
+   "Elimină fundalul din imagini pentru izolarea rapidă a subiectului."
+  ],
+  "pentru": "Aplicația se adresează fotografilor profesioniști și creatorilor de conținut care au nevoie de instrumente avansate pentru procesarea și restaurarea imaginilor.",
+  "avantaje": [
+   "Procesare automată prin funcția Autopilot.",
+   "Capacitate de procesare în loturi.",
+   "Restaurare eficientă a detaliilor pierdute."
+  ],
+  "dezavantaje": [
+   "Aplicația desktop este disponibilă doar cu plată.",
+   "Nu este disponibilă pentru sistemele de operare Linux."
+  ]
  }
 }
