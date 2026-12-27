@@ -1,0 +1,54 @@
+name: Copie completă a site-ului (săptămânal)
+
+on:
+  schedule:
+    - cron: '41 4 * * 0'   # duminică dimineața
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copie
+  cancel-in-progress: true
+
+jobs:
+  copie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Unelte
+        run: npm ci --no-audit --no-fund
+
+      - name: Date și capturi (ramura „media”)
+        run: git clone --quiet --depth 1 -b media "https://github.com/${GITHUB_REPOSITORY}.git" /tmp/media
+
+      - name: Construiește copia
+        run: |
+          python3 build/backup.py --media /tmp/media --out /tmp/copie
+          cd /tmp/copie && zip -qr9 /tmp/aplicatiidb-copie-completa.zip .
+          ls -la /tmp/aplicatiidb-copie-completa.zip
+
+      - name: Publică pentru descărcare
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=copie-de-siguranta
+          NOTE="Copie completă a site-ului AplicatiiDB, actualizată automat în fiecare duminică. Ultima: $(date -u '+%d.%m.%Y %H:%M') UTC. Instrucțiuni în CITESTE-MA.txt din arhivă."
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" /tmp/aplicatiidb-copie-completa.zip --clobber
+            gh release edit "$TAG" --notes "$NOTE"
+          else
+            gh release create "$TAG" /tmp/aplicatiidb-copie-completa.zip --title "Copie de siguranță AplicatiiDB" --notes "$NOTE" --latest
+          fi
+          echo "Descarcă: https://github.com/${GITHUB_REPOSITORY}/releases/download/$TAG/aplicatiidb-copie-completa.zip"
