@@ -15695,33 +15695,6 @@
 ]
 },
 {
-"i": "bluejeans",
-"n": "BlueJeans",
-"src": "appstore",
-"shots": [
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/20/7d/dd/207ddd19-37d0-d17c-d282-2b450ebf8645/pr_source.png/640x0w.jpg",
-"w": 640,
-"h": 1136
-},
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/ed/fe/6c/edfe6c9a-defa-edb1-3062-76f0751d162f/pr_source.png/640x0w.jpg",
-"w": 640,
-"h": 1136
-},
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/a6/2e/a4/a62ea402-8966-6580-1b6a-c8dd645ddabc/pr_source.png/640x0w.jpg",
-"w": 640,
-"h": 1136
-},
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/d2/b7/d6/d2b7d6c8-bbe3-45bf-3f87-5172292da157/pr_source.png/640x0w.jpg",
-"w": 640,
-"h": 1136
-}
-]
-},
-{
 "i": "facetime",
 "n": "FaceTime",
 "src": "appstore",
@@ -16332,33 +16305,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/78/95/93/7895931e-5814-fecd-d250-59f1bd088834/pr_source.png/640x0w.jpg",
 "w": 640,
 "h": 1136
-}
-]
-},
-{
-"i": "grandstream-wave",
-"n": "Grandstream Wave",
-"src": "msstore",
-"shots": [
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBd2iaqohOLowRBrVrlfY2BL9KWdyu0fjdV9lbval2A6V9RiBRIwctBWyUd.z002LRid20pm029pfeiSfEejLxj4-&format=source",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBd2iaqohOLowRBrVrlfY2BJSRDmHEMZ.CNW1Xon._ZxwgFCDVX1u_O9VI.olsTMRVPEuqIArRJ7bRG.nCPK_8J0-&format=source",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBd2iaqohOLowRBrVrlfY2BINRanDOWLXRvzDRvPFaIhfkeDbJOdK9hGVTueJgBfkxc6ClEPpN.xH.aGhC3dO4o0-&format=source",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBd2iaqohOLowRBrVrlfY2BJlwMkAd6m.yMuxSifHvE_UgsEpZPiPBUDgti3uuADLoZRHCqLEI2twKGPbyV3sYs0-&format=source",
-"w": 1366,
-"h": 768
 }
 ]
 },
@@ -17485,13 +17431,6 @@
 "h": 1391
 }
 ]
-},
-{
-"i": "microsoft-lens",
-"n": "Microsoft Lens",
-"src": "site",
-"shots": [],
-"rv": 5
 },
 {
 "i": "docusign",
@@ -25572,23 +25511,6 @@
 "rv": 5
 },
 {
-"i": "grasshopper",
-"n": "Grasshopper",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.10880.9007199266286976.b7f1091d-b162-43ef-a352-4d32ab446043.b0209c68-ddaa-4230-bc8e-da1ce455972c",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.63065.9007199266286976.94befafa-2c9a-4e07-ba5c-0a6172ff919d.924ce45a-7710-4d2f-8730-4af3ae04021a",
-"w": 1680,
-"h": 1018
-}
-]
-},
-{
 "i": "phet-simulations",
 "n": "PhET Simulations",
 "src": "wikipedia",
@@ -26511,24 +26433,24 @@
 "src": "appstore",
 "shots": [
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/17/5e/9d175e4d-cc99-4adb-2d65-77c4120a1f42/iOS_AS_1260x2736_Hero.png/640x0w.jpg",
-"w": 640,
-"h": 1390
+"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/84/46/97/84469733-a195-4ae6-9005-db2405c68d8d/pr_source.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/7e/bd/9f7ebde5-c40b-3ba0-b985-591bc221bfd3/iOS_AS_1260x2736_Value_1.png/640x0w.jpg",
-"w": 640,
-"h": 1390
+"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e3/72/c7/e372c734-c35c-71db-2652-fd0dd21b5c86/pr_source.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/b5/49/a9b5495b-5165-d12a-215d-ea0c8d41a17a/iOS_AS_1260x2736_Value_2.png/640x0w.jpg",
-"w": 640,
-"h": 1390
+"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/53/08/ff/5308ff34-ebf4-8421-76bc-bc4458c6e87f/pr_source.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/e7/51/5de75199-55d2-df77-b67d-d3dc45e9e95a/iOS_AS_1260x2736_Value_3.png/640x0w.jpg",
-"w": 640,
-"h": 1390
+"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/be/06/e4/be06e46b-689c-df62-0e71-8efbf753a78b/pr_source.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 }
 ]
 },
