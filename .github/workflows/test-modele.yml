@@ -1,0 +1,15 @@
+name: test-modele (temporar)
+on: workflow_dispatch
+permissions:
+  models: read
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          curl -sS -i -X POST https://models.github.ai/inference/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" \
+            -d '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Spune salut in JSON {\"a\":\"...\"}"}],"response_format":{"type":"json_object"}}' | head -c 1500
