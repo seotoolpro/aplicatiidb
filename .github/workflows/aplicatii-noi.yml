@@ -1,0 +1,75 @@
+name: Aplicații noi (lunar, automat)
+
+on:
+  schedule:
+    - cron: '5 8 1 * *'    # pe 1 ale lunii, imediat după resetarea cotei gratuite Gemini
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizare        # aceeași coadă cu actualizarea de luni, ca să nu se calce pe picioare
+  cancel-in-progress: false
+
+jobs:
+  noi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Unelte de build
+        run: npm ci --no-audit --no-fund
+
+      - name: Lista winget (doar structura, fără fișiere)
+        continue-on-error: true
+        run: git clone --quiet --depth 1 --filter=blob:none --no-checkout https://github.com/microsoft/winget-pkgs.git /tmp/winget
+
+      - name: Descarcă datele (Homebrew, Flathub, winget)
+        run: |
+          if [ -d /tmp/winget ]; then python3 -I build/fetch.py --winget /tmp/winget; else python3 -I build/fetch.py; fi
+
+      - name: Catalogul curent
+        run: python3 tema/build.py > /dev/null && python3 -c "import json;s=open('build/date.js').read();print(len(json.loads(s[s.index('{'):s.rindex('}')+1])['apps']))" > /tmp/inainte
+
+      - name: Alege aplicații noi (Gemini, cheie gratuită)
+        env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY_GRATUIT }}
+        run: python3 build/noi_auto.py --max 30
+
+      - name: Construiește catalogul
+        run: python3 tema/build.py
+
+      - name: Verificare de siguranță
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          s = open('build/date.js').read(); d = json.loads(s[s.index('{'):s.rindex('}') + 1]); a = d['apps']
+          before = int(open('/tmp/inainte').read())
+          n = {k: sum(k in x for x in a) for k in ('br', 'fh', 'wg')}
+          print('aplicații', before, '->', len(a), n)
+          if len(a) < before or len(a) > before + 40 or n['br'] < 450 or n['fh'] < 350 or n['wg'] < 550:
+              sys.exit('Rezultat neobișnuit: nu public nimic.')
+          PY
+
+      - name: Publică
+        run: |
+          for f in build/noi-auto.txt build/respinse-auto.txt; do [ -f "$f" ] && git add "$f"; done; true
+          if git diff --quiet HEAD -- build/ cdn/ data/winget-ids.txt tema/dist/; then echo "Nicio schimbare."; exit 0; fi
+          git config user.name "seotoolpro"
+          git config user.email "seotoolpro@users.noreply.github.com"
+          git add cdn/ build/date.js data/winget-ids.txt tema/dist/
+          git commit -m "Aplicații noi adăugate automat $(date -u +%Y-%m)"
+          git pull --rebase --quiet origin main && git push
+          for f in adb.js adb.css; do
+            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/cdn/$f" > /dev/null && echo "golit cache $f"
+          done
