@@ -16,7 +16,7 @@
  */
 
 const SITE = "https://www.aplicatiidb.ro";
-const VER = "1"; // schimbă-l ca să golești cache-ul paginilor
+const VER = "2"; // schimbă-l ca să golești cache-ul paginilor
 const CDN = ["https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb", "https://fastly.jsdelivr.net/gh/seotoolpro/aplicatiidb"];
 const RAW = "https://raw.githubusercontent.com/seotoolpro/aplicatiidb";
 const OG_IMG = "https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/og.jpg";
@@ -136,7 +136,7 @@ async function site(req, ctx, url) {
   const m = /^\/(aplicatie|ai|alternative|categorie|categorie-ai)\/([a-z0-9-]+)\/?$/.exec(p);
   // restul paginilor vin din Blogger; linkurile vechi din articole devin adrese curate,
   // iar adresele vechi cu ?id= primesc canonica spre adresa curată
-  if (!m) return curataPagina(await fetch(req), canonicaVeche(p, url.searchParams));
+  if (!m) return curataPagina(await fetch(req), canonicaVeche(p, url.searchParams), p === "/p/aplicatie.html" && !url.searchParams.get("id"));
   const [, tip, id] = m;
   if (url.hostname !== "www.aplicatiidb.ro" || p.endsWith("/")) return Response.redirect(SITE + "/" + tip + "/" + id + url.search, 301);
 
@@ -199,8 +199,10 @@ function linkCurat(href) {
   q.delete("id"); q.delete("cat");
   return nou + (q.toString() ? "?" + q : "") + (m[3] || "");
 }
-function curataPagina(r, canon) {
+function curataPagina(r, canon, sablon) {
   if (!(r.headers.get("Content-Type") || "").includes("text/html")) return r;
+  // /p/aplicatie.html fără ?id= e doar șablonul paginilor de aplicații: nu-l arătăm în Google
+  if (sablon) r = new HTMLRewriter().on("head", { element(e) { e.append('<meta name="robots" content="noindex,follow">', { html: true }); } }).transform(r);
   let rw = new HTMLRewriter().on("a[href]", { element(e) {
     // HTMLRewriter dă atributul așa cum e scris în HTML (cu &amp;)
     const n = linkCurat(String(e.getAttribute("href")).replace(/&amp;/g, "&"));
