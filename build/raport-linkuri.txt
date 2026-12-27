@@ -1,12 +1,11 @@
-Verificare linkuri 2026-12-27 — 1439 aplicații în 129 s
-merg: 1310, schimbate: 19, de verificat: 38, protejate anti-robot (nu se pot verifica, rămân neschimbate): 62, erori temporare: 10
+Verificare linkuri 2026-12-27 — 1436 aplicații în 121 s
+merg: 1319, schimbate: 9, de verificat: 30, protejate anti-robot (nu se pot verifica, rămân neschimbate): 68, erori temporare: 10
 
 DE VERIFICAT  ART (art): nu răspunde (https://art.pixls.us/) și nu am găsit alt link oficial
 DE VERIFICAT  Affinity Designer (affinity-designer): redirecționează spre https://www.affinity.studio/graphic-design-software
 DE VERIFICAT  Apple Music Classical (apple-music-classical): nu răspunde (https://www.apple.com/apple-music-classical/) și nu am găsit alt link oficial
 DE VERIFICAT  BitLocker (bitlocker): nu răspunde (https://support.microsoft.com/windows/bitlocker) și nu am găsit alt link oficial
 DE VERIFICAT  BlueJeans (bluejeans): nu răspunde (https://www.bluejeans.com/) și nu am găsit alt link oficial
-DE VERIFICAT  DeepL (deepl): redirecționează spre https://marketplace.deepl-partners.com/
 DE VERIFICAT  Elevate (elevate): redirecționează spre https://themindcompany.com/apps/elevate
 DE VERIFICAT  Emsisoft Emergency Kit (emsisoft-emergency-kit): nu răspunde (https://www.emsisoft.com/en/home/emergency-kit/) și nu am găsit alt link oficial
 DE VERIFICAT  File History (file-history): nu răspunde (https://support.microsoft.com/windows/file-history) și nu am găsit alt link oficial
@@ -15,46 +14,29 @@ DE VERIFICAT  Gnumeric (gnumeric): redirecționează spre https://gnome.pages.gi
 DE VERIFICAT  Grandstream Wave (grandstream-wave): nu răspunde (https://www.grandstream.com/products/wave) și nu am găsit alt link oficial
 DE VERIFICAT  Grasshopper (grasshopper): nu răspunde (https://grasshopper.app/) și nu am găsit alt link oficial
 DE VERIFICAT  HitmanPro (hitmanpro): redirecționează spre https://www.sophos.com/en-us/products/hitmanpro
-DE VERIFICAT  Kling AI (kling): redirecționează spre https://kling.ai/
 DE VERIFICAT  Lens (lens): redirecționează spre https://lenshq.io/
-DE VERIFICAT  Lucidchart (lucidchart): redirecționează spre https://lucid.co/lucidchart
 DE VERIFICAT  Microsoft Copilot (copilot): redirecționează spre https://copilot.com/
 DE VERIFICAT  Microsoft Lens (microsoft-lens): nu răspunde (https://www.microsoft.com/en-us/microsoft-365/microsoft-lens) și nu am găsit alt link oficial
-DE VERIFICAT  Mimo (mimo): redirecționează spre https://mimo.org/
 DE VERIFICAT  Minigalaxy (minigalaxy): redirecționează spre https://wijsman.de/minigalaxy/
 DE VERIFICAT  NVIDIA App (nvidia-app): nu răspunde (https://www.nvidia.com/software/nvidia-app/) și nu am găsit alt link oficial
 DE VERIFICAT  PDF-XChange Editor (pdf-xchange-editor): redirecționează spre https://www.pdf-xchange.com/product/pdf-xchange-editor
-DE VERIFICAT  Paint.NET (paint-net): redirecționează spre https://paint.net/
 DE VERIFICAT  Pixelmator Pro (pixelmator-pro): redirecționează spre https://www.apple.com/pixelmator-pro/
 DE VERIFICAT  PlayStation Remote Play (playstation-remote-play): nu răspunde (https://remoteplay.dl.playstation.net/) și nu am găsit alt link oficial
 DE VERIFICAT  PotPlayer (potplayer): nu răspunde (https://potplayer.daum.net/) și nu am găsit alt link oficial
 DE VERIFICAT  Revolt (revolt): redirecționează spre https://stoat.chat/
-DE VERIFICAT  Rocket.Chat (rocket-chat): redirecționează spre https://rocketchat.com/
-DE VERIFICAT  Runway (runway): redirecționează spre https://runway.com/
 DE VERIFICAT  ScreenToGif (screentogif): redirecționează spre https://nicke.tech/n-studio?migrated=true
-DE VERIFICAT  Shift (shift): redirecționează spre https://shift.com:443/
 DE VERIFICAT  Simply Piano (simply-piano): redirecționează spre https://www.hellosimply.com/
 DE VERIFICAT  Spotube (spotube): redirecționează spre https://spotube.cc/
-DE VERIFICAT  Stirling PDF (stirling-pdf): redirecționează spre https://www.stirling.com/
 DE VERIFICAT  Supermodel (supermodel): nu răspunde (https://www.supermodel3.com) și nu am găsit alt link oficial
 DE VERIFICAT  Windsurf (windsurf): redirecționează spre https://devin.ai/desktop
 DE VERIFICAT  balenaEtcher (balena-etcher): redirecționează spre https://etcher.io/
-SCHIMBAT  AppFlowy: https://appflowy.io/ -> https://appflowy.com/
-SCHIMBAT  Bitdefender Mobile Security: https://www.bitdefender.ro/solutions/mobile-security-android.html -> https://www.bitdefender.com/ro-ro/consumer/mobile-security-android
-SCHIMBAT  Bitdefender: https://www.bitdefender.ro/ -> https://www.bitdefender.com/ro-ro/
-SCHIMBAT  Buzz: https://buzz.chidiwilliams.com/ -> https://github.com/chidiwilliams/buzz
-SCHIMBAT  Caprine: https://sindresorhus.com/caprine -> https://github.com/sindresorhus/caprine
-SCHIMBAT  Claude Desktop: https://claude.ai/download -> https://claude.com/download
-SCHIMBAT  Crow Translate: https://crow-translate.github.io/ -> https://apps.kde.org/crowtranslate
-SCHIMBAT  Ente Auth: https://ente.io/auth/ -> https://ente.com/auth/
-SCHIMBAT  Ente Photos: https://ente.io/ -> https://ente.com/
-SCHIMBAT  Fathom: https://fathom.video/ -> https://www.fathom.ai/
-SCHIMBAT  Metadata Cleaner: https://metadatacleaner.romainvigier.fr/ -> https://gitlab.com/metadatacleaner/metadatacleaner
-SCHIMBAT  Monosnap: https://monosnap.com/ -> https://monosnap.ai/
-SCHIMBAT  Msty: https://msty.app/ -> https://msty.ai/
-SCHIMBAT  SmartGit: https://www.syntevo.com/smartgit/ -> https://www.smartgit.dev/
-SCHIMBAT  Threads: https://www.threads.net/ -> https://www.threads.com/
-SCHIMBAT  Threema: https://threema.ch/ -> https://threema.com/en
-SCHIMBAT  Waterfox: https://www.waterfox.net/ -> https://www.waterfox.com/
-SCHIMBAT  Zoom: https://zoom.us/ -> https://www.zoom.com/
-SCHIMBAT  uGet: https://ugetdm.com/ -> https://web.archive.org/web/20240202230634/https://ugetdm.com/
+DE VERIFICAT  uGet (uget): nu răspunde (https://ugetdm.com/) și nu am găsit alt link oficial
+SCHIMBAT  DeepL: https://www.deepl.com/app -> https://marketplace.deepl-partners.com/
+SCHIMBAT  Kling AI: https://klingai.com/ -> https://kling.ai/
+SCHIMBAT  Lucidchart: https://www.lucidchart.com/ -> https://lucid.co/lucidchart
+SCHIMBAT  Mimo: https://getmimo.com/ -> https://mimo.org/
+SCHIMBAT  Paint.NET: https://www.getpaint.net/ -> https://paint.net/
+SCHIMBAT  Rocket.Chat: https://www.rocket.chat/ -> https://rocketchat.com/
+SCHIMBAT  Runway: https://runwayml.com/ -> https://runway.com/
+SCHIMBAT  Shift: https://tryshift.com/ -> https://shift.com:443/
+SCHIMBAT  Stirling PDF: https://www.stirlingpdf.com/ -> https://www.stirling.com/

@@ -41,6 +41,12 @@
   "la": "https://apps.kde.org/crowtranslate",
   "motiv": "link mort, înlocuit cu cel oficial"
  },
+ "deepl": {
+  "data": "2026-12-27",
+  "de": "https://www.deepl.com/app",
+  "la": "https://marketplace.deepl-partners.com/",
+  "motiv": "site mutat"
+ },
  "ente-auth": {
   "data": "2026-12-27",
   "de": "https://ente.io/auth/",
@@ -53,11 +59,29 @@
   "la": "https://ente.com/",
   "motiv": "site mutat"
  },
+ "kling": {
+  "data": "2026-12-27",
+  "de": "https://klingai.com/",
+  "la": "https://kling.ai/",
+  "motiv": "site mutat"
+ },
+ "lucidchart": {
+  "data": "2026-12-27",
+  "de": "https://www.lucidchart.com/",
+  "la": "https://lucid.co/lucidchart",
+  "motiv": "site mutat"
+ },
  "metadata-cleaner": {
   "data": "2026-12-27",
   "de": "https://metadatacleaner.romainvigier.fr/",
   "la": "https://gitlab.com/metadatacleaner/metadatacleaner",
   "motiv": "link mort, înlocuit cu cel oficial"
+ },
+ "mimo": {
+  "data": "2026-12-27",
+  "de": "https://getmimo.com/",
+  "la": "https://mimo.org/",
+  "motiv": "site mutat"
  },
  "monosnap": {
   "data": "2026-12-27",
@@ -77,10 +101,40 @@
   "la": "https://www.fathom.ai/",
   "motiv": "site mutat"
  },
+ "paint-net": {
+  "data": "2026-12-27",
+  "de": "https://www.getpaint.net/",
+  "la": "https://paint.net/",
+  "motiv": "site mutat"
+ },
+ "rocket-chat": {
+  "data": "2026-12-27",
+  "de": "https://www.rocket.chat/",
+  "la": "https://rocketchat.com/",
+  "motiv": "site mutat"
+ },
+ "runway": {
+  "data": "2026-12-27",
+  "de": "https://runwayml.com/",
+  "la": "https://runway.com/",
+  "motiv": "site mutat"
+ },
+ "shift": {
+  "data": "2026-12-27",
+  "de": "https://tryshift.com/",
+  "la": "https://shift.com:443/",
+  "motiv": "site mutat"
+ },
  "smartgit": {
   "data": "2026-12-27",
   "de": "https://www.syntevo.com/smartgit/",
   "la": "https://www.smartgit.dev/",
+  "motiv": "site mutat"
+ },
+ "stirling-pdf": {
+  "data": "2026-12-27",
+  "de": "https://www.stirlingpdf.com/",
+  "la": "https://www.stirling.com/",
   "motiv": "site mutat"
  },
  "threads": {
