@@ -28,7 +28,7 @@ jobs:
           python-version: '3.12'
 
       - name: Unelte
-        run: npm ci --no-audit --no-fund
+        run: npm ci --no-audit --no-fund && pip install --quiet pillow
 
       - name: Date și capturi (ramura „media”)
         run: git clone --quiet --depth 1 -b media "https://github.com/${GITHUB_REPOSITORY}.git" /tmp/media

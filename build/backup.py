@@ -67,11 +67,47 @@ open(f'{SITE}/cdn/adb.js', 'w').write(js2)
 for d in ('a', 'shots', 'data'):
     if os.path.isdir(f'{A.media}/{d}'): shutil.copytree(f'{A.media}/{d}', f'{SITE}/media/{d}')
 
+# capturile reale (App Store, Microsoft Store, Flathub…) se descarcă în copie, ca să nu depindă de serverele lor;
+# pozele de site-uri (ascunse pe site) nu intră în copie
+def copy_shots():
+    import io, concurrent.futures as cf
+    from PIL import Image
+    AD, SD = f'{SITE}/media/a', f'{SITE}/media/shots'
+    if not os.path.isdir(AD): return 0, 0
+    if os.path.isdir(SD): shutil.rmtree(SD)
+    os.makedirs(f'{SD}/x')
+    jobs, docs = [], {}
+    for f in sorted(os.listdir(AD)):
+        d = json.load(open(f'{AD}/{f}')); docs[f] = d
+        if d.get('src') in ('site', 'og'): d['s'] = []; continue
+        for k, x in enumerate(d.get('s', [])):
+            if x['u'].startswith('http'): jobs.append((f, k, x))
+    def dl(j):
+        f, k, x = j
+        name = f'x/{f[:-5]}-{k + 1}.webp'
+        for _ in range(3):
+            try:
+                im = Image.open(io.BytesIO(get(x['u'], True)))
+                im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
+                if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+                im.save(f'{SD}/{name}', 'WEBP', quality=82, method=5)
+                x['u'], x['w'], x['h'] = 'shots/' + name, im.width, im.height
+                return 1
+            except Exception:
+                pass
+        return 0
+    with cf.ThreadPoolExecutor(16) as ex: ok = sum(ex.map(dl, jobs))
+    for f, d in docs.items(): json.dump(d, open(f'{AD}/{f}', 'w'), ensure_ascii=False, separators=(',', ':'))
+    return ok, len(jobs)
+
 # ---- articole și pagini, direct din Blogger (ce e publicat acum) ----
 def get(u, binary=False):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (backup)'}), timeout=60)
     b = r.read()
     return b if binary else b.decode('utf-8')
+
+SHOTS_OK, SHOTS_ALL = copy_shots()
+print(f'capturi descărcate în copie: {SHOTS_OK} din {SHOTS_ALL}')
 
 def feed(kind):
     return json.loads(get(f'{BLOG}/feeds/{kind}/default?alt=json&max-results=500')).get('feed', {}).get('entry', [])
@@ -150,7 +186,8 @@ open(f'{OUT}/CITESTE-MA.txt', 'w').write(f"""COPIE COMPLETĂ AplicatiiDB — {az
 
 CE CONȚINE
   site/                  site-ul complet, gata de urcat pe orice server
-                         ({napps} fișiere de aplicații, {len(posts)} articole, {n_pages} pagini, {len(IMG)} imagini din articole)
+                         ({napps} fișiere de aplicații, {len(posts)} articole, {n_pages} pagini, {len(IMG)} imagini din articole,
+                          {SHOTS_OK} capturi de ecran ale aplicațiilor)
   blogger/               tema Blogger (Temă → Restaurează), dacă vrei să refaci blogul
   sursa-cod.zip          tot codul (temă, robot, scripturi), ca pe GitHub
 
@@ -175,7 +212,7 @@ CE NU MERGE FĂRĂ BLOGGER
   - căutarea în articole
   Restul — catalogul, paginile de aplicații, capturile, textele, articolele — merge complet.
 
-Capturile de la App Store, Microsoft Store și Flathub se încarcă de pe serverele lor
-(rămân la ei); cele de pe GitHub și Wikimedia sunt copiate în site/media/shots.
+Capturile de ecran ale aplicațiilor (App Store, Microsoft Store, Flathub, GitHub, Wikimedia)
+sunt copiate toate în site/media/shots/x — copia nu depinde de serverele lor.
 """)
-print(f'gata: {napps} aplicații, {len(posts)} articole, {n_pages} pagini, {len(IMG)} imagini -> {OUT}')
+print(f'gata: {napps} aplicații, {SHOTS_OK} capturi, {len(posts)} articole, {n_pages} pagini, {len(IMG)} imagini -> {OUT}')
