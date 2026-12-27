@@ -109,7 +109,6 @@ Google Chat|comunicare|chat-echipe|g|aiw|https://chat.google.com/|Chat de echip�
 Webex|comunicare|video-call|f|Wmlai|https://www.webex.com/|Ședințe video, webinarii și apeluri de la Cisco.
 Jitsi Meet|comunicare|video-call|g|Wmlaiw|https://meet.jit.si/|Apeluri video gratuite, fără cont, direct din browser sau aplicație.
 GoTo Meeting|comunicare|video-call|p|Wmai|https://www.goto.com/meeting|Ședințe video pentru firme, cu planificare și înregistrare.
-BlueJeans|comunicare|video-call|p|Wmai|https://www.bluejeans.com/|Platformă de ședințe video pentru companii.
 FaceTime|comunicare|video-call|g|mi|https://support.apple.com/facetime|Apeluri video și audio între dispozitivele Apple.
 Microsoft Teams Free|comunicare|video-call|g|Wmai|https://www.microsoft.com/microsoft-teams/free|Versiunea gratuită de Teams pentru familie și prieteni.
 Skype|comunicare|video-call|g|Wml|https://www.skype.com/|Apeluri video clasice, înlocuite acum de Microsoft Teams.
@@ -152,7 +151,6 @@ Doodle|comunicare|programari|f|aiw|https://doodle.com/|Găsește rapid o dată p
 Loom|comunicare|video-mesaje|f|Wmaiw|https://www.loom.com/|Înregistrează rapid ecranul și camera și trimite clipul ca link.
 Krisp|comunicare|audio-apeluri|f|Wm|https://krisp.ai/|Elimină zgomotul de fundal din apeluri, cu AI.
 NVIDIA Broadcast|comunicare|audio-apeluri|g|W|https://www.nvidia.com/broadcast-app/|Elimină zgomotul și fundalul din apeluri și transmisii, pe plăci NVIDIA.
-Grandstream Wave|comunicare|voip|g|Wmai|https://www.grandstream.com/products/wave|Telefon VoIP pe calculator și mobil.
 Zoiper|comunicare|voip|f|Wmlai|https://www.zoiper.com/|Telefon VoIP pentru apeluri prin centrale SIP.
 Linphone|comunicare|voip|g|Wmlai|https://www.linphone.org/|Telefon VoIP open-source, cu apeluri video și mesaje.
 MicroSIP|comunicare|voip|g|W|https://www.microsip.org/|Telefon SIP minuscul și ușor pentru Windows.

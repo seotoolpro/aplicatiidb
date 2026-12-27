@@ -112,7 +112,6 @@ TextExpander|birou|automatizare|p|Wmi|https://textexpander.com/|Fragmente de tex
 NAPS2|birou|scanare|g|Wml|https://www.naps2.com/|Scanează documente în PDF, cu OCR, simplu și gratuit.
 VueScan|birou|scanare|p|Wml|https://www.hamrick.com/|Face să meargă peste 7.000 de scanere vechi pe sisteme noi.
 Adobe Scan|birou|scanare|g|ai|https://www.adobe.com/acrobat/mobile/scanner-app.html|Scanează documente cu telefonul și le transformă în PDF.
-Microsoft Lens|birou|scanare|g|ai|https://www.microsoft.com/microsoft-365/microsoft-lens|Scanează documente, table și cărți de vizită cu telefonul.
 NormCap|birou|scanare|g|Wml|https://dynobo.github.io/normcap/|Copiază textul din orice imagine de pe ecran, cu OCR.
 Docusign|birou|semnare|f|aiw|https://www.docusign.com/|Semnează documente electronic, valabil legal.
 Dropbox Sign|birou|semnare|f|w|https://sign.dropbox.com/|Semnături electronice simple pentru contracte și formulare.

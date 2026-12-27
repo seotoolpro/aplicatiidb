@@ -1,9 +1,33 @@
 {
+ "affinity-designer": {
+  "data": "2026-12-27",
+  "de": "https://affinity.serif.com/designer/",
+  "la": "https://www.affinity.studio/",
+  "motiv": "verificat manual"
+ },
  "appflowy": {
   "data": "2026-12-27",
   "de": "https://appflowy.io/",
   "la": "https://appflowy.com/",
   "motiv": "site mutat"
+ },
+ "apple-music-classical": {
+  "data": "2026-12-27",
+  "de": "https://www.apple.com/apple-music-classical/",
+  "la": "https://www.apple.com/apple-music/",
+  "motiv": "verificat manual"
+ },
+ "art": {
+  "data": "2026-12-27",
+  "de": "https://art.pixls.us/",
+  "la": "https://artraweditor.github.io/",
+  "motiv": "verificat manual"
+ },
+ "balena-etcher": {
+  "data": "2026-12-27",
+  "de": "https://etcher.balena.io/",
+  "la": "https://etcher.io/",
+  "motiv": "verificat manual"
  },
  "bitdefender": {
   "data": "2026-12-27",
@@ -16,6 +40,12 @@
   "de": "https://www.bitdefender.ro/solutions/mobile-security-android.html",
   "la": "https://www.bitdefender.com/ro-ro/consumer/mobile-security-android",
   "motiv": "site mutat"
+ },
+ "bitlocker": {
+  "data": "2026-12-27",
+  "de": "https://support.microsoft.com/windows/bitlocker",
+  "la": "https://learn.microsoft.com/windows/security/operating-system-security/data-protection/bitlocker/",
+  "motiv": "verificat manual"
  },
  "buzz": {
   "data": "2026-12-27",
@@ -35,6 +65,12 @@
   "la": "https://claude.com/download",
   "motiv": "site mutat"
  },
+ "copilot": {
+  "data": "2026-12-27",
+  "de": "https://copilot.microsoft.com/",
+  "la": "https://copilot.microsoft.com/",
+  "motiv": "verificat manual"
+ },
  "crow-translate": {
   "data": "2026-12-27",
   "de": "https://crow-translate.github.io/",
@@ -46,6 +82,18 @@
   "de": "https://www.deepl.com/app",
   "la": "https://marketplace.deepl-partners.com/",
   "motiv": "site mutat"
+ },
+ "elevate": {
+  "data": "2026-12-27",
+  "de": "https://elevateapp.com/",
+  "la": "https://themindcompany.com/apps/elevate",
+  "motiv": "verificat manual"
+ },
+ "emsisoft-emergency-kit": {
+  "data": "2026-12-27",
+  "de": "https://www.emsisoft.com/en/home/emergency-kit/",
+  "la": "https://www.emsisoft.com/en/emergency-kit/",
+  "motiv": "verificat manual"
  },
  "ente-auth": {
   "data": "2026-12-27",
@@ -59,11 +107,41 @@
   "la": "https://ente.com/",
   "motiv": "site mutat"
  },
+ "file-history": {
+  "data": "2026-12-27",
+  "de": "https://support.microsoft.com/windows/file-history",
+  "la": "https://support.microsoft.com/windows/backup-and-restore-with-file-history-7bf065bf-f1ea-0a78-c1cf-7dcf51cc8bfc",
+  "motiv": "verificat manual"
+ },
+ "ghidra": {
+  "data": "2026-12-27",
+  "de": "https://ghidra-sre.org/",
+  "la": "https://github.com/NationalSecurityAgency/ghidra",
+  "motiv": "verificat manual"
+ },
+ "gnumeric": {
+  "data": "2026-12-27",
+  "de": "http://www.gnumeric.org/",
+  "la": "https://gnome.pages.gitlab.gnome.org/gnumeric-web/",
+  "motiv": "verificat manual"
+ },
+ "hitmanpro": {
+  "data": "2026-12-27",
+  "de": "https://www.hitmanpro.com/",
+  "la": "https://www.sophos.com/en-us/products/hitmanpro",
+  "motiv": "verificat manual"
+ },
  "kling": {
   "data": "2026-12-27",
   "de": "https://klingai.com/",
   "la": "https://kling.ai/",
   "motiv": "site mutat"
+ },
+ "lens": {
+  "data": "2026-12-27",
+  "de": "https://k8slens.dev/",
+  "la": "https://lenshq.io/",
+  "motiv": "verificat manual"
  },
  "lucidchart": {
   "data": "2026-12-27",
@@ -83,6 +161,12 @@
   "la": "https://mimo.org/",
   "motiv": "site mutat"
  },
+ "minigalaxy": {
+  "data": "2026-12-27",
+  "de": "https://sharkwouter.github.io/minigalaxy/",
+  "la": "https://wijsman.de/minigalaxy/",
+  "motiv": "verificat manual"
+ },
  "monosnap": {
   "data": "2026-12-27",
   "de": "https://monosnap.com/",
@@ -94,6 +178,12 @@
   "de": "https://msty.app/",
   "la": "https://msty.ai/",
   "motiv": "site mutat"
+ },
+ "nvidia-app": {
+  "data": "2026-12-27",
+  "de": "https://www.nvidia.com/software/nvidia-app/",
+  "la": "https://www.nvidia.com/en-us/software/nvidia-app/",
+  "motiv": "verificat manual"
  },
  "otter-meet": {
   "data": "2026-12-27",
@@ -107,6 +197,36 @@
   "la": "https://paint.net/",
   "motiv": "site mutat"
  },
+ "pdf-xchange-editor": {
+  "data": "2026-12-27",
+  "de": "https://www.tracker-software.com/product/pdf-xchange-editor",
+  "la": "https://www.pdf-xchange.com/product/pdf-xchange-editor",
+  "motiv": "verificat manual"
+ },
+ "pixelmator-pro": {
+  "data": "2026-12-27",
+  "de": "https://www.pixelmator.com/pro/",
+  "la": "https://www.apple.com/pixelmator-pro/",
+  "motiv": "verificat manual"
+ },
+ "playstation-remote-play": {
+  "data": "2026-12-27",
+  "de": "https://remoteplay.dl.playstation.net/",
+  "la": "https://www.playstation.com/en-us/remote-play/",
+  "motiv": "verificat manual"
+ },
+ "potplayer": {
+  "data": "2026-12-27",
+  "de": "https://potplayer.daum.net/",
+  "la": "https://potplayer.tv/",
+  "motiv": "verificat manual"
+ },
+ "revolt": {
+  "data": "2026-12-27",
+  "de": "https://revolt.chat/",
+  "la": "https://stoat.chat/",
+  "motiv": "verificat manual"
+ },
  "rocket-chat": {
   "data": "2026-12-27",
   "de": "https://www.rocket.chat/",
@@ -119,11 +239,23 @@
   "la": "https://runway.com/",
   "motiv": "site mutat"
  },
+ "screentogif": {
+  "data": "2026-12-27",
+  "de": "https://www.screentogif.com/",
+  "la": "https://github.com/NickeManarin/ScreenToGif",
+  "motiv": "verificat manual"
+ },
  "shift": {
   "data": "2026-12-27",
   "de": "https://tryshift.com/",
   "la": "https://shift.com:443/",
   "motiv": "site mutat"
+ },
+ "simply-piano": {
+  "data": "2026-12-27",
+  "de": "https://www.joytunes.com/",
+  "la": "https://www.hellosimply.com/",
+  "motiv": "verificat manual"
  },
  "smartgit": {
   "data": "2026-12-27",
@@ -131,11 +263,23 @@
   "la": "https://www.smartgit.dev/",
   "motiv": "site mutat"
  },
+ "spotube": {
+  "data": "2026-12-27",
+  "de": "https://spotube.krtirtho.dev/",
+  "la": "https://spotube.cc/",
+  "motiv": "verificat manual"
+ },
  "stirling-pdf": {
   "data": "2026-12-27",
   "de": "https://www.stirlingpdf.com/",
   "la": "https://www.stirling.com/",
   "motiv": "site mutat"
+ },
+ "supermodel": {
+  "data": "2026-12-27",
+  "de": "https://www.supermodel3.com",
+  "la": "https://github.com/trzy/Supermodel",
+  "motiv": "verificat manual"
  },
  "threads": {
   "data": "2026-12-27",
@@ -149,11 +293,23 @@
   "la": "https://threema.com/en",
   "motiv": "site mutat"
  },
+ "uget": {
+  "data": "2026-12-27",
+  "de": "https://ugetdm.com/",
+  "la": "https://sourceforge.net/projects/urlget/",
+  "motiv": "verificat manual"
+ },
  "waterfox": {
   "data": "2026-12-27",
   "de": "https://www.waterfox.net/",
   "la": "https://www.waterfox.com/",
   "motiv": "site mutat"
+ },
+ "windsurf": {
+  "data": "2026-12-27",
+  "de": "https://windsurf.com/",
+  "la": "https://devin.ai/desktop",
+  "motiv": "verificat manual"
  },
  "zoom": {
   "data": "2026-12-27",

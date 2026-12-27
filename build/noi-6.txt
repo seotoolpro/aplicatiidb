@@ -154,7 +154,6 @@ Sololearn|educatie|programare|f|aiw|https://www.sololearn.com/|Lecții scurte de
 Mimo|educatie|programare|f|aiw|https://getmimo.com/|Învață programare câte puțin în fiecare zi.
 Exercism|educatie|programare|g|w|https://exercism.org/|Exerciții de programare în peste 70 de limbaje, cu mentori.
 Code.org|educatie|programare|g|w|https://code.org/|Programare pentru copii, cu jocuri și Ora de Cod.
-Grasshopper|educatie|programare|g|aiw|https://grasshopper.app/|Învață JavaScript prin jocuri, de la Google.
 PhET Simulations|educatie|stiinte|g|Wmaiw|https://phet.colorado.edu/|Simulări interactive gratuite de fizică, chimie și biologie.
 Avogadro|educatie|stiinte|g|Wml|https://two.avogadro.cc/|Modelare și vizualizare de molecule în 3D.
 Step|educatie|stiinte|g|Wl|https://apps.kde.org/step/|Simulator de fizică interactiv de la KDE.

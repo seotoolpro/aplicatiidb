@@ -55,3 +55,7 @@ Herdr|unealtă nouă pentru agenți AI, respinsă conform regulilor
 PortProton|site rusesc, nesigur
 PureMac|proiect nou, fără notorietate
 FineTune|proiect nou, fără notorietate
+BlueJeans|serviciu închis
+Grandstream Wave|pagină dispărută
+Microsoft Lens|aplicație retrasă de Microsoft
+Grasshopper|aplicație închisă de Google
