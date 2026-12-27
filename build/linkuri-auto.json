@@ -95,12 +95,6 @@
   "la": "https://threema.com/en",
   "motiv": "site mutat"
  },
- "uget": {
-  "data": "2026-12-27",
-  "de": "https://ugetdm.com/",
-  "la": "https://web.archive.org/web/20240202230634/https://ugetdm.com/",
-  "motiv": "link mort, înlocuit cu cel oficial"
- },
  "waterfox": {
   "data": "2026-12-27",
   "de": "https://www.waterfox.net/",

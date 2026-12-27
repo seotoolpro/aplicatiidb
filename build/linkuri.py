@@ -23,6 +23,10 @@ def regdom(u):
     p = h.split('.')
     return '.'.join(p[-3:]) if len(p) > 2 and p[-2] in TWO and len(p[-1]) == 2 else '.'.join(p[-2:])
 def brand(u): return regdom(u).split('.')[0]
+BAD = {'archive.org', 'archive.ph', 'archive.today', 'bit.ly', 'linktr.ee'}       # niciodată ca link oficial
+def same_brand(a, b):
+    x, y = brand(a), brand(b)
+    return x == y or (min(len(x), len(y)) >= 4 and (x in y or y in x))           # getpaint.net -> paint.net, runwayml -> runway
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k): return None
@@ -81,13 +85,14 @@ def main():
         if st == 'ok':
             if regdom(fin) != regdom(url):                                   # site mutat pe alt domeniu
                 off = official(x)
-                if brand(fin) == brand(url) or any(regdom(fin) == regdom(o) for o in off):
+                if regdom(fin) in BAD: return ('suspect', x, f'redirecționează spre {fin}')
+                if same_brand(fin, url) or any(regdom(fin) == regdom(o) for o in off):
                     return ('mutat', x, fin)
                 return ('suspect', x, f'redirecționează spre {fin}')
             return ('ok', x, None)
         if st == 'mort':
             for o in official(x):
-                if regdom(o) == regdom(url): continue
+                if regdom(o) == regdom(url) or regdom(o) in BAD: continue
                 if check(o)[0] == 'ok': return ('inlocuit', x, o)
             return ('mort', x, f'nu răspunde ({fin}) și nu am găsit alt link oficial')
         return (st, x, None)                                                 # blocat de protecția site-ului / eroare temporară

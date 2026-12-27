@@ -12,25 +12,22 @@ OpenMTP|cloud|transfer-fisiere|g|m|https://openmtp.ganeshrvel.com/|Aplicație op
 Protontricks|jocuri|gaming-tools|g|l|https://github.com/Matoking/protontricks|Utilitar pentru Linux ce permite aplicarea de configurări și componente Winetricks pentru jocuri Steam.
 Whatsie|comunicare|mesagerie|g|l|https://github.com/keshavbhatt/whatsie|Client desktop neoficial pentru WhatsApp Web pe Linux, cu suport pentru notificări și personalizare.
 Mounty for NTFS|utilitare|disc|g|m|https://mounty.app/|Utilitar simplu pentru macOS ce activează permisiunile de scriere pe stick-uri și HDD-uri NTFS.
-PureMac|utilitare|curatare|g|m|https://github.com/momenbasel/PureMac|Aplicație open-source pentru macOS destinată curățării fișierelor inutile și dezinstalării aplicațiilor.
 Handy|video|transcriere|g|m|https://handy.computer/|Aplicație gratuită de transcriere vocală în text ce funcționează direct pe sistemul Mac.
 Vinegar|jocuri|gaming-tools|g|l|https://vinegarhq.org|Utilitar open-source care permite rularea și gestionarea Roblox Studio pe Linux.
-Emacs|dezvoltare|editor-text|g|Wml|https://emacsformacosx.com/|Editor de text legendar și extrem de personalizabil pentru programatori și utilizatori avansați.
+Emacs|dezvoltare|editor-text|g|Wml|https://www.gnu.org/software/emacs/|Editor de text legendar și extrem de personalizabil pentru programatori și utilizatori avansați.
 Video Downloader|internet|descarcare-video|g|l|https://github.com/Unrud/video-downloader|Aplicație simplă și eficientă pentru descărcarea videoclipurilor de pe internet pe Linux.
 Supermodel|jocuri|emulatoare|g|Wml|https://www.supermodel3.com|Emulator specializat în rularea jocurilor arcade dezvoltate pentru placa Sega Model 3.
 OpenLogi|utilitare|periferice|g|m|https://openlogi.org/|Alternativă modernă și ușoară la software-ul Logitech pentru configurarea perifericelor pe Mac.
 Wispr Flow|video|transcriere|f|m|https://wisprflow.ai/|Instrument de dictare vocală alimentat de AI ce adaptează și editează textul în timp real.
-FineTune|video|mixer-audio|g|m|https://github.com/ronitsingh10/FineTune|Mixer audio pentru Mac ce permite controlul volumului și aplicarea de efecte per aplicație.
 Scroll Reverser|utilitare|periferice|g|m|https://pilotmoon.com/scrollreverser/|Utilitar pentru macOS ce permite inversarea independentă a direcției de derulare pentru mouse și trackpad.
 Impression|utilitare|usb-boot|g|l|https://apps.gnome.org/Impression/|Aplicație simplă pentru Linux destinată creării de stick-uri USB bootabile din imagini ISO.
 MarkEdit|birou|markdown|g|m|https://github.com/MarkEdit-app/MarkEdit|Editor de text minimalist pentru macOS optimizat pentru redactarea și previzualizarea în format Markdown.
 Meld for macOS|dezvoltare|comparare|g|m|https://gitlab.com/dehesselle/meld_macos|Unealtă vizuală pentru compararea fișierelor și directoarelor și îmbinarea diferențelor de cod.
 Comfy Desktop|foto|ai-foto|g|Wml|https://comfy.org/|Aplicație pentru generarea locală de imagini și clipuri video cu IA pe bază de noduri vizuale.
-PortProton|jocuri|gaming-tools|g|l|https://linux-gaming.ru|Soluție pentru Linux ce facilitează lansarea și configurarea jocurilor de Windows prin Proton și Wine.
 chiaki-ng|jocuri|streaming-jocuri|g|l|https://chiaki-ng.github.io/chiaki-ng/|Client open-source pentru PlayStation Remote Play ce permite streamingul jocurilor PS4 și PS5 pe PC.
 Proxyman|dezvoltare|api|f|Wmi|https://proxyman.com/|Aplicație de interceptare și analiză a traficului HTTP și HTTPS pentru dezvoltatori.
 DuckDuckGo|internet|browser|g|Wmai|https://duckduckgo.com/|Browser axat pe protecția confidențialității care blochează automat reclamele și urmăritorii.
 Tunnelblick|internet|vpn|g|m|https://www.tunnelblick.net/|Client gratuit și open-source pentru gestionarea conexiunilor OpenVPN pe macOS.
 Portal for Teams|comunicare|chat-echipe|g|l|https://github.com/IsmaelMartinez/teams-for-linux|Client neoficial Microsoft Teams pentru Linux cu suport pentru chat și apeluri video.
 Linear|birou|proiecte|f|m|https://linear.app/|Platformă modernă pentru urmărirea sarcinilor și a problemelor în echipele de dezvoltare.
-coconutBattery|securitate|monitorizare|f|m|https://www.coconut-flavour.com/coconutbattery/|Aplicație pentru monitorizarea stării și a duratei de viață a bateriei dispozitivelor Apple.
+coconutBattery|utilitare|baterie|f|m|https://www.coconut-flavour.com/coconutbattery/|Aplicație pentru monitorizarea stării și a duratei de viață a bateriei dispozitivelor Apple.

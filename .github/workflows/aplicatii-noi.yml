@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '5 8 1 * *'    # pe 1 ale lunii, imediat după resetarea cotei gratuite Gemini
   workflow_dispatch:
+    inputs:
+      doar_linkuri:
+        description: 'Doar verificarea linkurilor (fără aplicații noi)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,6 +47,7 @@ jobs:
         run: python3 tema/build.py > /dev/null && python3 -c "import json;s=open('build/date.js').read();print(len(json.loads(s[s.index('{'):s.rindex('}')+1])['apps']))" > /tmp/inainte
 
       - name: Alege aplicații noi (Gemini, cheie gratuită)
+        if: ${{ !inputs.doar_linkuri }}
         env:
           GEMINI_KEY: ${{ secrets.GEMINI_KEY_GRATUIT }}
         run: python3 build/noi_auto.py --max 30

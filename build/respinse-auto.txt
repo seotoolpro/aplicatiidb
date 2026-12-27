@@ -52,3 +52,6 @@ Audio Player|aplicație de sistem cu nume generic
 Logs|aplicație de sistem cu nume generic
 Characters|aplicație de sistem cu nume generic
 Herdr|unealtă nouă pentru agenți AI, respinsă conform regulilor
+PortProton|site rusesc, nesigur
+PureMac|proiect nou, fără notorietate
+FineTune|proiect nou, fără notorietate
