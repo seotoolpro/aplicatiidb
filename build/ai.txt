@@ -20,7 +20,6 @@ remove-bg|remove.bg|Canva|imagini|f|1|https://www.remove.bg/|ca|Scoate fundalul 
 canva-ai|Canva AI|Canva|imagini|f|1|https://www.canva.com/ai-image-generator/|sca|Design rapid: postări, prezentări și poze cu funcții AI incluse.
 photoroom|Photoroom|Photoroom|imagini|f|1|https://www.photoroom.com/|a|Poze de produs profesionale cu fundal schimbat, pentru magazine online.
 runway|Runway|Runway|video|f|0|https://runwayml.com/|c|Generează și editează video din text sau imagini.
-sora|Sora|OpenAI|video|p|1|https://sora.com/|c|Video realist generat din descrieri, de la OpenAI.
 veo|Google Veo|Google|video|p|1|https://gemini.google.com/|c|Clipuri video cu sunet generate din text, disponibile în Gemini.
 kling|Kling AI|Kuaishou|video|f|0|https://klingai.com/|c|Video AI de calitate, cu mișcări realiste și clipuri lungi.
 capcut-ai|CapCut|ByteDance|video|f|1|https://www.capcut.com/|c|Editare video cu subtitrări automate și efecte AI.

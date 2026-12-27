@@ -59,3 +59,4 @@ BlueJeans|serviciu închis
 Grandstream Wave|pagină dispărută
 Microsoft Lens|aplicație retrasă de Microsoft
 Grasshopper|aplicație închisă de Google
+Sora
