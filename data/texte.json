@@ -13737,5 +13737,207 @@
    "Nu este disponibilă pentru sistemul Linux",
    "Unele funcții necesită abonament plătit"
   ]
+ },
+ "gear-lever": {
+  "despre": "Gear Lever este un utilitar gratuit și open source conceput special pentru utilizatorii sistemului de operare Linux. Aplicația este dezvoltată de Lorenzo Paderi și are rolul de a simplifica gestionarea programelor distribuite în format AppImage. Deși pachetele AppImage sunt convenabile deoarece includ toate dependențele necesare, ele pot deveni greu de organizat manual pe măsură ce numărul lor crește în sistem. Gear Lever rezolvă această problemă, oferind un mod ordonat și eficient de păstrare și utilizare a fișierelor respective.\n\nÎn linii mari, programul preia sarcina de organizare a fișierelor descărcate și se ocupă de integrarea lor directă în mediul grafic al utilizatorului. Utilitarul generează automat intrări în meniul de aplicații de pe desktop și extrage metadatele relevante pentru fiecare program. În plus, Gear Lever permite actualizarea aplicațiilor existente direct pe loc sau păstrarea în paralel a mai multor versiuni ale aceluiași software, fără bătăi de cap legate de configurarea manuală.",
+  "functii": [
+   "Organizează și gestionează fișierele în format AppImage de pe sistem.",
+   "Generează automat intrări pe desktop pentru lansarea programelor.",
+   "Creează metadatele necesare pentru aplicațiile integrate.",
+   "Permite actualizarea pe loc a aplicațiilor AppImage existente.",
+   "Păstrează simultan mai multe versiuni ale aceluiași program."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Linux care descarcă frecvent pachete AppImage și doresc să le organizeze ușor. Este utilă oricui vrea integrare rapidă în meniul desktop și gestionare facilă a versiunilor.",
+  "avantaje": [
+   "Este o aplicație gratuită și open source sub licența GPL-3.0-or-later.",
+   "Integrează automat fișierele AppImage în desktop prin crearea de intrări dedicate.",
+   "Permite păstrarea mai multor versiuni ale aceleiași aplicații în paralel."
+  ],
+  "dezavantaje": [
+   "Funcționează exclusiv pe sistemul de operare Linux.",
+   "Este dedicată doar gestionării fișierelor în format AppImage."
+  ]
+ },
+ "kicad": {
+  "despre": "KiCad este o suită gratuită și open-source dedicată automatizării proiectării electronice. Aplicația rezolvă provocările legate de dezvoltarea circuitelor electronice, oferind utilizatorilor uneltele necesare pentru a desena scheme logice și pentru a le transforma în plăci de circuite imprimate pregătite pentru producție. Pachetul software include un mediu integrat pentru simularea circuitelor prin intermediul ngspice, vizualizarea fișierelor de producție și realizarea calculelor inginerești necesare pe parcursul proiectării.\n\nFluxul de lucru pornește de la desenarea schemei electronice folosind o colecție vastă de simboluri și amprente, urmată de aranjarea traseelor pe circuitul imprimat. KiCad permite inspectarea tridimensională a plăcii și a pieselor componente pentru verificarea aspectului fizic înainte de fabricație. La final, utilizatorii pot crea liste de materiale și pot exporta fișiere Gerber sau alte formate standard necesare utilajelor de asamblare și producție industrială.",
+  "functii": [
+   "Capturarea schemelor electronice cu ajutorul unei biblioteci extinse de simboluri.",
+   "Proiectarea și organizarea traseelor pentru plăcile de circuite imprimate.",
+   "Randarea tridimensională a plăcii de circuite și a componentelor asociate.",
+   "Simularea comportamentului circuitelor electronice prin integrarea cu ngspice.",
+   "Generarea fișierelor Gerber și a listelor de materiale pentru producție.",
+   "Efectuarea calculelor inginerești direct în cadrul pachetului integrat de unelte."
+  ],
+  "pentru": "Aplicația se adresează inginerilor electroniști, studenților și pasionaților care au nevoie să proiecteze, să simuleze și să pregătească pentru producție circuite electronice.",
+  "avantaje": [
+   "Este complet gratuită și dezvoltată în regim open-source sub licență GPL.",
+   "Include o bibliotecă vastă cu mii de simboluri, amprente și modele 3D.",
+   "Funcționează pe principalele sisteme de operare pentru calculatoare: Windows, Mac și Linux."
+  ],
+  "dezavantaje": []
+ },
+ "opencode": {
+  "despre": "OpenCode este un client desktop gratuit și open source dedicat agenților autonomi de programare asistați de inteligența artificială. Creat de compania Anomaly Innovations Inc., programul rezolvă nevoia dezvoltatorilor de a interacționa direct de pe calculator cu agenți inteligenți capabili să scrie și să ruleze cod. În loc să gestionezi manual fiecare etapă a procesului de dezvoltare, aplicația îți pune la dispoziție o interfață dedicată pe sistemele Mac și Linux, oferind un mediu centralizat pentru aceste sarcini asistate.\n\nÎn linii mari, utilizarea aplicației presupune conectarea cu diverse modele de inteligență artificială pentru a genera și executa secvențe de cod. Comenzile de tip shell trimise de agenți sunt executate în mod implicit într-un mediu izolat de tip sandbox, ceea ce sporește controlul asupra acțiunilor efectuate în sistem. Totodată, instrumentele instalate local pot fi accesate și rulate în afara sandbox-ului dacă utilizatorul dorește acest lucru, oferind flexibilitate în adaptarea fluxului de lucru de programare.",
+  "functii": [
+   "Ajută la scrierea și rularea de cod cu orice model de AI.",
+   "Rulează comenzile shell ale agentului într-un mediu izolat de tip sandbox.",
+   "Permite rularea uneltelor instalate local în afara mediului sandbox.",
+   "Oferă o interfață desktop dedicată pentru agenții autonomi de programare.",
+   "Permite configurarea permisiunilor de acces prin intermediul parametrilor Flatpak."
+  ],
+  "pentru": "Aplicația este potrivită pentru programatori și dezvoltatori de software care folosesc Mac sau Linux și doresc să lucreze asistat de agenți AI.",
+  "avantaje": [
+   "Este o aplicație gratuită și open source sub licență MIT.",
+   "Comenzile agentului sunt izolate în mod implicit într-un sandbox.",
+   "Oferă compatibilitate pentru rularea de cod cu orice model AI."
+  ],
+  "dezavantaje": [
+   "Nu oferă suport pentru sistemul de operare Windows.",
+   "Izolarea Flatpak necesită ajustări manuale de permisiuni pentru anumite unelte."
+  ]
+ },
+ "sober": {
+  "despre": "Sober este un lansator și executabil neoficial creat de comunitatea VinegarHQ, care permite rularea jocului Roblox direct pe sistemele de operare Linux. Deoarece Roblox nu oferă suport oficial pentru această platformă, proiectul rezolvă problema compatibilității fără a apela la mașini virtuale sau emulatoare tradiționale. Utilizatorii au astfel posibilitatea de a accesa milioanele de experiențe interactive disponibile pe platformă, de a explora lumi virtuale și de a comunica prin mesaje cu prietenii lor.\n\nAplicația funcționează ca un mediu dedicat pentru joc și include opțiuni de optimizare și ajustare a experienței de utilizare. Pentru a o folosi, jucătorii pornesc lansatorul pe Linux și își pot personaliza sesiunile prin activarea unor indicatori pentru locația serverelor, modificarea texturilor sau reactivarea sunetului clasic oof. În plus, programul oprește reclamele și telemetria în mod implicit, oferind o configurare simplă pentru cei care doresc să joace Roblox pe Linux.",
+  "functii": [
+   "Permite rularea jocului Roblox pe sistemele Linux fără mașini virtuale sau emulatoare.",
+   "Oferă acces la comunicarea prin chat cu prietenii și explorarea experiențelor disponibile.",
+   "Blochează în mod implicit reclamele și transmiterea datelor de telemetrie.",
+   "Include indicatori utili pentru afișarea locației serverelor de joc.",
+   "Permite personalizarea texturilor din joc și reactivarea sunetului clasic oof.",
+   "Oferă setări experimentale configurabile conform documentației oficiale a proiectului."
+  ],
+  "pentru": "Sober se potrivește utilizatorilor de Linux care doresc să se joace Roblox direct pe sistemul lor, fără soluții complexe de virtualizare.",
+  "avantaje": [
+   "Este o aplicație gratuită disponibilă pentru utilizatorii de Linux.",
+   "Rulează Roblox nativ, fără a necesita emulatoare sau mașini virtuale.",
+   "Dezactivează automat reclamele și funcțiile de telemetrie."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pentru sistemul de operare Linux.",
+   "Este un proiect neoficial cu cod sursă închis, asumat pe propriul risc."
+  ]
+ },
+ "minder": {
+  "despre": "Minder este o aplicație open-source gratuită, dedicată utilizatorilor de Linux care doresc să își organizeze ideile prin intermediul hărților mentale. Aceasta oferă un mediu de lucru vizual, conceput pentru a facilita capturarea rapidă a conceptelor și structurarea acestora într-un mod logic, eliminând dificultățile asociate cu gestionarea informațiilor complexe. Interfața curată și animațiile fluide ajută utilizatorul să rămână concentrat pe fluxul creativ, fără a fi distras de elemente inutile.\n\nUtilizarea aplicației este intuitivă, permițând crearea rapidă a hărților cu ajutorul tastaturii și al funcțiilor de aranjare automată. Utilizatorii pot adăuga note, sarcini, imagini, formule și tabele în cadrul nodurilor, având totodată posibilitatea de a personaliza stilul vizual al acestora. Minder suportă formatarea Markdown și inserarea de caractere Unicode, oferind flexibilitate în exprimare. De asemenea, aplicația include funcții avansate precum modul de brainstorming, căutarea rapidă în conținut și posibilitatea de a importa sau exporta date într-o varietate mare de formate, asigurând astfel o integrare facilă cu alte instrumente de productivitate.",
+  "functii": [
+   "Crearea rapidă a hărților mentale folosind tastatura și aranjarea automată.",
+   "Suport pentru formatarea Markdown și inserarea de caractere Unicode.",
+   "Adăugarea de note, sarcini, imagini, formule și tabele în noduri.",
+   "Importul și exportul datelor într-o gamă largă de formate.",
+   "Utilizarea modului de brainstorming pentru organizarea ulterioară a ideilor.",
+   "Personalizarea stilului vizual al nodurilor, legăturilor și conexiunilor."
+  ],
+  "pentru": "Aplicația este potrivită pentru persoanele care utilizează sistemul de operare Linux și au nevoie de un instrument eficient pentru organizarea vizuală a proiectelor sau a ideilor.",
+  "avantaje": [
+   "Interfață curată și intuitivă",
+   "Compatibilitate cu numeroase formate",
+   "Funcționalitate open-source gratuită"
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru utilizatorii de Linux",
+   "Lipsa suportului pentru alte sisteme de operare"
+  ]
+ },
+ "pearcleaner": {
+  "despre": "Pearcleaner este un utilitar dedicat sistemelor de operare Mac, conceput pentru a facilita gestionarea aplicațiilor instalate pe calculatorul tău. Această aplicație rezolvă problema fișierelor reziduale care rămân adesea pe disc după ce un program este șters prin metodele standard, ocupând spațiu inutil și aglomerând sistemul de fișiere. Prin utilizarea acestui instrument, utilizatorii se pot asigura că procesul de dezinstalare este complet și curat, eliminând toate urmele lăsate de software-ul vechi sau neutilizat.\n\nModul de utilizare este intuitiv, fiind conceput pentru a simplifica mentenanța sistemului. Utilizatorii pot identifica rapid aplicațiile pe care doresc să le elimine, iar Pearcleaner se ocupă de identificarea și ștergerea fișierelor asociate acestora. Versiunea curentă a aplicației este 5.4.3, oferind o soluție eficientă pentru menținerea ordinii pe Mac. Această aplicație este disponibilă gratuit, fiind o opțiune accesibilă pentru cei care doresc să își păstreze spațiul de stocare optimizat fără a depune eforturi suplimentare în gestionarea manuală a fișierelor ascunse sau a resturilor de configurare.",
+  "functii": [
+   "Dezinstalează complet aplicațiile de pe sistemul Mac.",
+   "Identifică și elimină fișierele rămase după dezinstalare.",
+   "Curăță urmele lăsate de aplicațiile vechi sau șterse.",
+   "Optimizează spațiul de stocare prin eliminarea resturilor digitale.",
+   "Oferă o interfață simplă pentru gestionarea programelor instalate."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Mac care doresc să își mențină sistemul curat și să elimine eficient fișierele inutile lăsate de aplicațiile dezinstalate.",
+  "avantaje": [
+   "Este o aplicație gratuită.",
+   "Simplifică procesul de dezinstalare.",
+   "Elimină fișierele reziduale automat."
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru sistemele Mac.",
+   "Nu este un proiect open source."
+  ]
+ },
+ "whatsie": {
+  "despre": "Whatsie este un client desktop neoficial pentru WhatsApp Web, creat special pentru utilizatorii de Linux. Aplicația este construită pe Qt 6 și QtWebEngine, oferind o experiență de utilizare similară cu cea a unei aplicații native, eliminând astfel necesitatea de a menține WhatsApp deschis într-o filă de browser. Aceasta aduce serviciul de mesagerie direct pe desktop, asigurând o integrare mai bună cu sistemul de operare și o gestionare mai eficientă a conversațiilor.\n\nUtilizarea aplicației este simplă și intuitivă, fiind concepută pentru a fi rapidă și ușoară. Whatsie permite utilizatorilor să beneficieze de notificări native, suport pentru teme vizuale și opțiuni avansate de personalizare. De asemenea, aplicația include funcții de securitate precum blocarea cu parolă și opțiuni de confidențialitate, cum ar fi estomparea mesajelor. Aceasta este o soluție open source, dezvoltată de Keshav Bhatt, care oferă un control sporit asupra permisiunilor și setărilor de rețea, fiind ideală pentru cei care doresc o experiență WhatsApp mai bine integrată în mediul lor de lucru Linux.",
+  "functii": [
+   "Aplicația oferă notificări native pe desktop cu avatare pentru contacte.",
+   "Utilizatorii pot alege între teme luminoase, întunecate sau adaptate sistemului.",
+   "Include un manager de descărcări integrat pentru gestionarea fișierelor primite.",
+   "Securitatea este asigurată prin opțiunea de blocare a aplicației cu parolă.",
+   "Suportă apeluri vocale, video și partajarea ecranului prin portalul desktop.",
+   "Permite configurarea unui proxy HTTP sau SOCKS5 pentru conexiunea la rețea."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Linux care folosesc frecvent WhatsApp și doresc o experiență desktop dedicată.",
+  "avantaje": [
+   "Integrare nativă cu sistemul de operare",
+   "Opțiuni avansate de confidențialitate",
+   "Suport pentru teme personalizate"
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru sistemele de operare Linux",
+   "Este un client neoficial pentru serviciul WhatsApp"
+  ]
+ },
+ "openmtp": {
+  "despre": "OpenMTP este o aplicație dedicată utilizatorilor de macOS care au nevoie de o soluție pentru transferul de fișiere între calculator și dispozitivele Android. Aceasta simplifică procesul de gestionare a datelor, eliminând necesitatea unor configurări complexe sau a activării modului de depanare ADB pe dispozitivele mobile. Aplicația funcționează prin protocolul MTP, asigurând o conexiune stabilă și directă între echipamentele utilizate.\n\nPentru a utiliza OpenMTP, utilizatorul trebuie să conecteze dispozitivul Android la Mac prin cablu USB. Odată stabilită conexiunea, interfața aplicației permite vizualizarea și transferul rapid al fișierelor între cele două sisteme. Această unealtă este utilă pentru cei care doresc să își organizeze fotografiile, documentele sau alte tipuri de conținut stocat pe telefon sau tabletă, direct de pe computerul Apple, fără a depinde de servicii de stocare în cloud sau de alte metode mai lente de sincronizare a datelor.",
+  "functii": [
+   "Facilitează transferul de fișiere între macOS și dispozitive Android.",
+   "Utilizează protocolul MTP pentru comunicarea între dispozitive.",
+   "Nu necesită activarea depanării ADB pe dispozitivele Android.",
+   "Permite gestionarea datelor stocate pe telefoane și tablete.",
+   "Oferă o interfață intuitivă pentru utilizatorii de Mac."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Mac care folosesc dispozitive Android și au nevoie de o metodă simplă pentru transferul fișierelor.",
+  "avantaje": [
+   "Transfer direct prin cablu",
+   "Nu necesită setări ADB",
+   "Aplicație gratuită"
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru sistemele Mac",
+   "Dimensiune mare a fișierului de instalare"
+  ]
+ },
+ "handy": {
+  "despre": "Handy este o aplicație gratuită de transcriere vocală în text, concepută pentru a funcționa direct pe sistemul Mac. Aceasta oferă utilizatorilor posibilitatea de a transforma rapid vorbirea în text, simplificând redactarea conținutului și introducerea de date fără a fi nevoie de tastare manuală.\n\nPe lângă funcția principală de transcriere, aplicația include opțiuni utile pentru manipularea textului, cum ar fi teme adaptabile, funcționare offline pentru confidențialitate totală și posibilitatea de a exporta rezultatele ca fișiere text sau direct în clipboard. Aplicația este dezvoltată de Appose Studio Inc OOD și poate fi utilizată cu ușurință pentru diverse sarcini de zi cu zi.",
+  "functii": [
+   "Transcriere vocală în text direct pe Mac.",
+   "Comutare simplă între teme luminoase și întunecate.",
+   "Operare complet offline pentru protejarea datelor.",
+   "Contorizare în timp real pentru caractere, cuvinte și rânduri.",
+   "Salvarea rezultatelor în clipboard sau ca fișier text.",
+   "Import facil de fișiere text pentru modificare rapidă."
+  ],
+  "pentru": "Aplicația se potrivește utilizatorilor de Mac care au nevoie de o unealtă gratuită și simplă pentru transcriere vocală și manipularea textului direct pe dispozitivul lor.",
+  "avantaje": [
+   "Este o aplicație complet gratuită.",
+   "Funcționează offline, asigurând confidențialitatea datelor.",
+   "Include statistici în timp real despre text."
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru sistemul Mac.",
+   "Nu este o aplicație open source."
+  ]
+ },
+ "mounty-for-ntfs": {
+  "despre": "Mounty for NTFS este un utilitar simplu dezvoltat pentru sistemul de operare macOS, conceput să vină în ajutorul utilizatorilor care lucrează frecvent cu medii de stocare externe formatate în sistemul Windows. Aplicația rezolvă o problemă comună pe Mac, și anume imposibilitatea nativă de a scrie și modifica fișiere pe stick-uri USB și hard disk-uri externe NTFS.\n\nRolul principal al acestui program este să activeze rapid permisiunile de scriere pe volumele protejate împotriva scrierii. Utilizarea este simplă și accesibilă oricui, aplicația rulând în fundal și recunoscând automat unitățile conectate, pentru a oferi acces complet la datele de pe dispozitivele NTFS fără bătăi de cap.",
+  "functii": [
+   "Activează permisiunile de scriere pentru NTFS pe Mac.",
+   "Re-montează automat volumele protejate la conectare.",
+   "Rulează simplu și eficient ca utilitar în fundal.",
+   "Compatibil cu versiunea 2.4 pentru macOS.",
+   "Permite descărcarea directă prin Homebrew."
+  ],
+  "pentru": "Aplicația se adresează utilizatorilor de Mac care folosesc frecvent stick-uri USB sau hard disk-uri externe formatate în sistemul NTFS.",
+  "avantaje": [
+   "Este o aplicație complet gratuită.",
+   "Oferă o utilizare simplă și directă.",
+   "Rezolvă rapid limitările native de scriere."
+  ],
+  "dezavantaje": [
+   "Este disponibilă doar pentru sistemul operare Mac.",
+   "Nu are menționate alte funcții avansate în afara montării."
+  ]
  }
 }
