@@ -82,7 +82,8 @@ jobs:
           CH=$(git diff --cached --name-only | grep -E '^(a|shots)/' || true)
           git commit -qm "Capturi și texte $(date -u +%Y-%m-%d)"
           git push --quiet origin media
-          # golește cache-ul jsDelivr pentru fișierele schimbate
+          # golește cache-ul jsDelivr pentru fișierele schimbate (după 2 min, ca jsDelivr să vadă deja noul commit)
+          [ -n "$CH" ] && sleep 120
           for f in $CH; do curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@media/$f"; sleep 0.15; done
           echo "cache golit pentru $(echo "$CH" | grep -c . ) fișiere"
 
@@ -107,6 +108,7 @@ jobs:
           CH=$(git diff --cached --name-only | grep -E '^(a|shots)/' || true)
           git commit -qm "Capturi și texte $(date -u +%Y-%m-%d)"
           git push --quiet origin media
-          # golește cache-ul jsDelivr pentru fișierele schimbate
+          # golește cache-ul jsDelivr pentru fișierele schimbate (după 2 min, ca jsDelivr să vadă deja noul commit)
+          [ -n "$CH" ] && sleep 120
           for f in $CH; do curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@media/$f"; sleep 0.15; done
           echo "cache golit pentru $(echo "$CH" | grep -c . ) fișiere"
