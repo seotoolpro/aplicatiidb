@@ -26321,5 +26321,293 @@
    "Disponibilă exclusiv pe Android",
    "Nu există versiuni pentru alte sisteme de operare"
   ]
+ },
+ "premiere": {
+  "despre": "Adobe Premiere Pro este un editor video profesional destinat creatorilor de conținut și studiourilor de producție. Aplicația oferă un pachet complet de instrumente digitale pentru prelucrarea materialelor vizuale și audio, fiind concepută pentru a răspunde cerințelor din industria media. Software-ul rezolvă problema editării complexe a clipurilor video, permițând organizarea, tăierea și ajustarea secvențelor într-un mod eficient. Această soluție este dezvoltată de compania Adobe Inc. și este disponibilă pentru utilizatorii sistemelor de operare Windows și Mac.\n\nUtilizarea aplicației presupune importarea fișierelor media și structurarea acestora pentru a crea proiecte video finale de înaltă calitate. În mod tradițional, software-ul s-a integrat cu alte instrumente furnizate de același dezvoltator, cum a fost cazul soluției Adobe Encore livrată împreună cu versiunea Premiere Pro CS6 pentru autorarea DVD-urilor. Aplicația funcționează pe bază de abonament cu plată, fiind un produs comercial care nu este open-source. Prin intermediul său, creatorii pot procesa proiecte video complexe pe calculatoare.",
+  "functii": [
+   "Permite editarea profesională a fișierelor video pentru creatori și studiouri.",
+   "Asigură procesarea și retușarea secvențelor video pe desktop.",
+   "Oferă posibilitatea de a tăia și ajusta clipurile video.",
+   "Permite aplicarea de configurări și setări predefinite asupra materialelor video.",
+   "Facilitează organizarea și structurarea proiectelor video complexe."
+  ],
+  "pentru": "Aplicația se potrivește creatorilor de conținut și studiourilor de producție care au nevoie de un editor video profesional. Este potrivită pentru utilizatorii sistemelor Windows și Mac ce caută o soluție comercială avansată.",
+  "avantaje": [
+   "Conceput special pentru cerințele profesionale ale creatorilor și studiourilor.",
+   "Disponibil pe sistemele de operare Windows și Mac.",
+   "Set complet de unelte pentru editarea și retușarea fișierelor video."
+  ],
+  "dezavantaje": [
+   "Utilizarea aplicației este disponibilă exclusiv cu plată.",
+   "Sursa software-ului este închisă, nefiind un produs open-source."
+  ]
+ },
+ "protontricks": {
+  "despre": "Protontricks este un utilitar gratuit și open source pentru Linux, dezvoltat de Janne Pulkkinen sub licența GPL-3.0. Aplicația este creată special pentru pasionații de jocuri care folosesc Steam Play și Proton. Rolul său principal este de a permite rularea comenzilor Winetricks direct pe jocurile din biblioteca Steam, oferind acces rapid la funcții comune din mediul Wine. Astfel, aplicația ajută la rezolvarea problemelor apărute atunci când anumite jocuri au nevoie de componente suplimentare pentru a porni și a funcționa corect pe sistemul de operare Linux.\n\nÎn linii mari, utilitarul rezolvă lipsa unor biblioteci runtime closed-source sau a unor aplicații externe care nu vin incluse în mod implicit în Proton. Prin intermediul său, utilizatorii pot instala aceste componente adiționale și pot lansa executabile Windows externe asociate jocurilor. Dacă bibliotecile Steam se află pe alte unități, este necesară acordarea permisiunilor de acces prin Flatpak, asigurând configurarea corectă a jocurilor.",
+  "functii": [
+   "Permite rularea comenzilor Winetricks pentru titlurile din Steam Play și Proton.",
+   "Oferă acces la funcții comune din mediul Wine pentru jocuri.",
+   "Permite lansarea unor fișiere executabile Windows externe asociate jocurilor.",
+   "Facilitează adăugarea de biblioteci runtime closed-source care nu sunt incluse în Proton.",
+   "Permite configurarea și aplicarea de remedieri pentru jocurile rulate prin Proton."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Linux care se joacă pe Steam prin Proton și au nevoie de configurări suplimentare. Este utilă celor care trebuie să instaleze biblioteci externe pentru buna funcționare a jocurilor.",
+  "avantaje": [
+   "Este o aplicație gratuită și open source, cu licență GPL-3.0.",
+   "Permite instalarea de biblioteci externe necesare jocurilor din Steam.",
+   "Suportă rularea comenzilor Winetricks și a executabilelor Windows externe."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pentru sistemul de operare Linux.",
+   "Necesită acordarea manuală de permisiuni Flatpak pentru biblioteci Steam de pe alte unități."
+  ]
+ },
+ "video-downloader": {
+  "despre": "Video Downloader este o aplicație gratuită și open source destinată sistemelor de operare Linux, dezvoltată de Unrud sub licența GPL-3.0-or-later. Aceasta rezolvă nevoia de a salva rapid și comod materiale video de pe paginile web direct pe calculatorul local. Având la bază utilitarul yt-dlp, programul pune la dispoziție o interfață curată și simplu de parcurs, scutind utilizatorii de lucrul complicat în linia de comandă.\n\nÎn utilizarea de zi cu zi, procesul este rapid și eficient. Utilizatorul introduce adresa dorită pentru a descărca fie videoclipuri individuale, fie liste complete de redare. Aplicația oferă posibilitatea de a converti conținutul direct în format MP3 și selectează automat cel mai potrivit format video conform preferințelor de calitate alese. De asemenea, programul include opțiuni dedicate pentru accesarea materialelor private sau protejate cu parolă.",
+  "functii": [
+   "Descarcă videoclipuri individuale de pe diverse site-uri web.",
+   "Permite descărcarea unor liste întregi de redare cu ușurință.",
+   "Convertește videoclipurile descărcate în fișiere audio în format MP3.",
+   "Selectează automat formatul video optim în funcție de calitatea solicitată.",
+   "Oferă suport dedicat pentru videoclipurile private sau protejate cu parolă.",
+   "Utilizează motorul tehnic yt-dlp într-o interfață grafică ușor de manevrat."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Linux care doresc să descarce ușor videoclipuri sau muzică de pe internet. Este utilă atât pentru salvarea conținutului public, cât și a celui privat ori organizat în liste de redare.",
+  "avantaje": [
+   "Este complet gratuită și dezvoltată cu sursă deschisă.",
+   "Dispune de o interfață grafică ușor de utilizat.",
+   "Suportă descărcarea listelor de redare și conversia în MP3."
+  ],
+  "dezavantaje": [
+   "Este disponibilă doar pentru sistemul de operare Linux.",
+   "Nu are versiuni menționate pentru alte sisteme de operare precum Windows sau macOS."
+  ]
+ },
+ "vistacreate": {
+  "despre": "VistaCreate este o platformă online de design grafic disponibilă pe dispozitive mobile cu Android, iPhone, iPad și în browserul web. Această aplicație rezolvă problema creării rapide de materiale vizuale atractive, punând la dispoziție o colecție vastă de șabloane profesionale gata de utilizat. Utilizatorii pot crea cu ușurință materiale pentru mediul digital sau pentru tipar, cum ar fi postări pentru rețelele sociale, logo-uri personalizate și flyere, fără să depindă de un designer profesionist.\n\nModul de utilizare este simplu și intuitiv. Utilizatorul alege un format adecvat, apoi își personalizează proiectul prin schimbarea fundalului, decuparea imaginilor sau adăugarea de texte și elemente grafice. Platforma pune la dispoziție o bibliotecă extinsă de imagini, fonturi gratuite, ilustrații și animații. În plus, instrumentele integrate permit eliminarea rapidă a fundalului din imagini și ajustarea dimensiunilor pentru diverse formate.",
+  "functii": [
+   "Pune la dispoziție peste două sute de mii de șabloane de design.",
+   "Elimină fundalul imaginilor printr-un singur clic.",
+   "Oferă o bibliotecă cu peste șapte sute șaizeci de fonturi gratuite.",
+   "Permite adăugarea de animații și autocolante în proiecte.",
+   "Include formate de design pentru materiale digitale și de tipar.",
+   "Permite redimensionarea și decuparea ușoară a imaginilor încărcate."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor care au nevoie de materiale vizuale rapide pentru rețelele sociale sau afaceri. Este ideală pentru utilizatorii care doresc să personalizeze logo-uri, flyere și imagini animate fără instrumente complexe.",
+  "avantaje": [
+   "Peste 200.000 de șabloane gata de utilizat.",
+   "Funcție rapidă de eliminare a fundalului din imagini.",
+   "Accesibilă direct din browser și pe dispozitive mobile."
+  ],
+  "dezavantaje": [
+   "Anumite funcții sunt accesibile doar prin abonament plătit.",
+   "Aplicația nu este de tip open source."
+  ]
+ },
+ "filmora": {
+  "despre": "Filmora este o soluție software de editare video bazată pe inteligență artificială, dezvoltată de Wondershare pentru creatori cu orice nivel de experiență. Aplicația rezolvă problema procesării video complexe prin eliminarea sarcinilor repetitive și prin simplificarea funcțiilor avansate de editare. Aceasta este disponibilă pe o gamă variată de platforme, putând fi utilizată pe calculatoare cu sisteme Windows sau Mac, precum și pe dispozitive mobile cu Android, iPhone sau iPad.\n\nÎn mod practic, utilizatorii își pot exprima creativitatea prin intermediul instrumentelor de generare AI, care creează imagini, stickere, efecte sonore și muzică de fundal pe baza instrucțiunilor scrise. Procesul de lucru include opțiuni profesionale precum editarea Multi-Cam, funcția Planar Tracking, animațiile cu Keyframe și asistentul virtual AI Copilot Editing. De asemenea, aplicația permite eliminarea zgomotului din audio, decuparea precisă cu AI Portrait Cutout și generarea automată a subtitrărilor animate.",
+  "functii": [
+   "Generează muzică de fundal adaptată stării clipului prin inteligență artificială.",
+   "Permite editarea simultană a mai multor unghiuri de cameră prin Multi-Cam Editing.",
+   "Creează imagini și stickere personalizate pe baza instrucțiunilor text oferite.",
+   "Generează automat subtitrări animate și evidențiază cuvintele cheie dintr-un clic.",
+   "Elimină zgomotul neplăcut de fundal din fișierele audio pentru claritate sporită.",
+   "Permite decuparea persoanelor din imagini cu precizie înaltă prin AI Portrait Cutout."
+  ],
+  "pentru": "Filmora se potrivește creatorilor de conținut de orice nivel care doresc un editor video intuitiv. Este ideală pentru persoanele ce caută unelte de generare AI pe desktop sau mobil.",
+  "avantaje": [
+   "Compatibilitate pe mai multe platforme desktop și mobile.",
+   "Peste 20 de caracteristici bazate pe inteligență artificială.",
+   "Generare de conținut audio și vizual din instrucțiuni text."
+  ],
+  "dezavantaje": [
+   "Utilizarea aplicației necesită o licență cu plată.",
+   "Lipsa suportului oficial pentru sistemele de operare Linux."
+  ]
+ },
+ "vinegar": {
+  "despre": "Vinegar este un utilitar gratuit și open-source dezvoltat de VinegarHQ, conceput special pentru utilizatorii sistemului de operare Linux. Aplicația rezolvă problema rulării mediului Roblox Studio pe această platformă, oferind un bootstrapper rapid și extrem de configurabil. Cu ajutorul acestui instrument din categoria jocuri, cei care folosesc Linux pot lansa și gestiona Roblox Studio într-un mod simplu, depășind barierele de compatibilitate ale sistemului lor de operare.\n\nFiind distribuit sub licența GPL-3.0-only, proiectul pune un accent deosebit pe configurabilitate și pe optimizarea timpului de pornire. Utilizatorii au posibilitatea de a configura aplicația după propriile nevoi pentru a asigura rularea optimă a Roblox Studio. Vinegar funcționează ca un lansator eficient, facilitând accesul rapid și direct la mediul de dezvoltare. Este o soluție utilă și complet gratuită, creată pentru a aduce Roblox Studio pe sistemele Linux.",
+  "functii": [
+   "Permite rularea programului Roblox Studio pe sistemele de operare Linux.",
+   "Asigură gestionarea simplă și eficientă a mediului Roblox Studio.",
+   "Funcționează ca un bootstrapper rapid pentru lansarea aplicației.",
+   "Oferă opțiuni flexibile de configurare pentru utilizatori.",
+   "Este disponibil în mod gratuit sub licența GPL-3.0-only."
+  ],
+  "pentru": "Aplicația i se potrivește oricărui utilizator de Linux care dorește să ruleze și să gestioneze Roblox Studio pe propriul sistem.",
+  "avantaje": [
+   "Este o aplicație gratuită și open-source.",
+   "Oferă lansare rapidă și opțiuni de configurare.",
+   "Permite rularea Roblox Studio pe Linux."
+  ],
+  "dezavantaje": [
+   "Este disponibilă doar pentru sistemul de operare Linux.",
+   "Nu oferă suport nativ pentru alte platforme."
+  ]
+ },
+ "open-shell": {
+  "despre": "Open-Shell este o aplicație gratuită din categoria utilitarelor, concepută pentru sistemul de operare Windows, unde oferă un meniu Start clasic. În același timp, pe platforma iOS este disponibilă aplicația OpenShell, creată de dezvoltatorul seungkoo lee în categoria de productivitate pentru iPhone. Aceasta din urmă funcționează ca un client de inteligență artificială unificat, rezolvând problema gestionării diferitelor modele AI și a sarcinilor de programare dintr-o singură aplicație.\n\nPentru utilizatorii de iPhone, aplicația se folosește simplu, prin selectarea backend-ului dorit pentru a adresa întrebări rapide sau pentru a efectua revizuiri de cod, editări de fișiere și compilări. Aceasta permite conectarea la modele locale precum Ollama, MLX și LM Studio, dar și la API-uri din cloud ca OpenAI, xAI Grok sau Nous Hermes. În plus, utilizatorii pot rula Claude Code pe un computer Mac la distanță prin conexiune SSH.",
+  "functii": [
+   "Oferă un meniu Start clasic gratuit pentru sistemul de operare Windows.",
+   "Funcționează ca un client unificat de inteligență artificială pentru iPhone.",
+   "Permite conversații cu modele locale precum Ollama, MLX și LM Studio.",
+   "Conectează utilizatorii la API-uri din cloud precum OpenAI și xAI Grok.",
+   "Permite rularea aplicației Claude Code pe un Mac la distanță prin SSH.",
+   "Facilitează revizuirea de cod, editarea fișierelor și realizarea de compilări pe iPhone."
+  ],
+  "pentru": "Aplicația se potrivește utilizatorilor de Windows care doresc un meniu Start clasic, dar și dezvoltatorilor care vor să lucreze cu modele AI pe iPhone.",
+  "avantaje": [
+   "Este disponibilă gratuit.",
+   "Reunește modele AI locale și servicii din cloud în aceeași interfață.",
+   "Permite editarea de fișiere și executarea de compilări de la distanță prin SSH."
+  ],
+  "dezavantaje": [
+   "Nu este marcată ca fiind software open source.",
+   "Funcțiile pentru clientul de inteligență artificială sunt disponibile pe iOS."
+  ]
+ },
+ "overleaf": {
+  "despre": "Overleaf este un editor LaTeX online, conceput pentru scrierea, editarea și publicarea documentelor științifice într-un mediu colaborativ. Aplicația a fost dezvoltată inițial sub numele de WriteLaTeX de către John Hammersley și John Lees-Miller, având scopul de a oferi o soluție eficientă pentru mediul academic. Platforma funcționează direct în browser, eliminând necesitatea instalării unor programe complexe pe computerul personal.\n\nUtilizatorii pot accesa Overleaf pentru a redacta articole, teze sau alte lucrări academice, beneficiind de un sistem care facilitează lucrul în echipă în timp real. Serviciul colaborează cu diverse edituri științifice pentru a pune la dispoziție șabloane oficiale și opțiuni de trimitere directă a documentelor. După fuziunea cu ShareLaTeX în 2017, platforma a evoluat în versiunea actuală, oferind o experiență integrată în cloud pentru gestionarea proiectelor complexe de scriere tehnică.",
+  "functii": [
+   "Editare online a documentelor LaTeX în browser.",
+   "Colaborare în timp real între mai mulți utilizatori.",
+   "Acces la șabloane oficiale pentru jurnale științifică.",
+   "Trimitere directă a documentelor către edituri partenere.",
+   "Gestionare centralizată a proiectelor în cloud."
+  ],
+  "pentru": "Aplicația este destinată cercetătorilor, studenților și cadrelor universitare care au nevoie de un instrument specializat pentru redactarea documentelor academice.",
+  "avantaje": [
+   "Accesibilitate directă din browser",
+   "Funcții de colaborare integrate",
+   "Șabloane pentru publicații științifice"
+  ],
+  "dezavantaje": [
+   "Funcții suplimentare disponibile doar contra cost",
+   "Platformă proprietară, nu este open source"
+  ]
+ },
+ "tv-time": {
+  "despre": "TV Time este o platformă de tip social media dedicată pasionaților de filme și seriale, concepută pentru a facilita organizarea și monitorizarea consumului de conținut media. Aplicația oferă utilizatorilor posibilitatea de a ține o evidență clară a episoadelor vizionate și a producțiilor cinematografice urmărite, ajutându-i să nu piardă șirul serialelor preferate. Aceasta funcționează ca un instrument de gestiune a bibliotecii personale, permițând totodată crearea unor liste de vizionare pentru titlurile pe care utilizatorii doresc să le vadă în viitor.\n\nUtilizarea aplicației este intuitivă, fiind necesară doar căutarea titlului dorit în bara de căutare pentru a-l adăuga în istoricul personal. Pe lângă funcția de monitorizare, platforma integrează elemente sociale care permit conectarea cu prietenii. Utilizatorii pot urmări activitatea acestora, pot vedea ce filme sau seriale au vizionat și pot descoperi recomandări bazate pe gusturile comune. Această abordare transformă experiența de vizionare într-o activitate comunitară, oferind un spațiu dedicat discuțiilor și schimbului de opinii despre producțiile de la Hollywood sau cele disponibile pe platformele de streaming.",
+  "functii": [
+   "Monitorizarea episoadelor și a filmelor vizionate în timp real.",
+   "Crearea unor liste personalizate cu producții de vizionat ulterior.",
+   "Urmărirea activității prietenilor și a preferințelor acestora.",
+   "Căutarea rapidă a titlurilor prin introducerea numelui în aplicație.",
+   "Primirea alertelor pentru noile episoade ale serialelor urmărite."
+  ],
+  "pentru": "Aplicația se adresează persoanelor care consumă frecvent filme și seriale și doresc să își organizeze istoricul de vizionare într-un singur loc. Este potrivită pentru utilizatorii care apreciază interacțiunea socială și recomandările venite din partea prietenilor.",
+  "avantaje": [
+   "Interfață ușor de utilizat",
+   "Funcții de socializare integrate",
+   "Gestionarea eficientă a listelor"
+  ],
+  "dezavantaje": [
+   "Platforma a fost anunțată pentru închidere în iulie 2026",
+   "Nu este o aplicație de tip open source"
+  ]
+ },
+ "letterboxd": {
+  "despre": "Letterboxd este o rețea socială dedicată cinefililor, disponibilă pe Android, iPhone, iPad și web, care funcționează ca un jurnal personal pentru filmele vizionate. Aplicația oferă un spațiu centralizat unde utilizatorii pot ține evidența producțiilor văzute, pot scrie recenzii și pot interacționa cu activitatea prietenilor sau a altor membri din comunitate. Aceasta rezolvă nevoia de organizare a preferințelor cinematografice, permițând utilizatorilor să creeze liste personalizate, să marcheze filmele ca vizionate și să descopere titluri noi prin intermediul recomandărilor sau al clasamentelor populare.\n\nUtilizarea aplicației este simplă și intuitivă, necesitând crearea unui cont gratuit pentru a accesa majoritatea funcțiilor. Odată autentificat, poți căuta filme, poți acorda note, poți adăuga etichete și poți urmări profilurile altor membri pentru a vedea ce urmăresc aceștia. Interfața permite filtrarea colecțiilor de filme pe baza unor criterii specifice, facilitând explorarea informațiilor despre distribuție, echipă și recenzii. Deși există o variantă gratuită, aplicația oferă și opțiuni de upgrade sub formă de abonamente Pro sau Patron, care deblochează funcții suplimentare precum statistici avansate, opțiuni de personalizare a profilului și eliminarea reclamelor terțe.",
+  "functii": [
+   "Înregistrarea filmelor vizionate cu dată, notă, recenzie și etichete.",
+   "Vizualizarea informațiilor despre filme, inclusiv distribuție și echipă.",
+   "Crearea și editarea listelor personalizate cu filme preferate.",
+   "Urmărirea activității altor membri în fluxul personal de știri.",
+   "Căutarea de filme, conținut și persoane în cadrul rețelei.",
+   "Filtrarea colecțiilor de filme pe baza unor criterii specifice."
+  ],
+  "pentru": "Aplicația se adresează pasionaților de cinema care doresc să își organizeze istoricul vizionărilor și să comunice cu o comunitate activă de cinefili.",
+  "avantaje": [
+   "Interfață socială intuitivă",
+   "Posibilitatea de a crea liste",
+   "Accesibilitate pe multiple platforme"
+  ],
+  "dezavantaje": [
+   "Unele funcții avansate necesită abonament plătit",
+   "Prezența reclamelor terțe în varianta gratuită"
+  ]
+ },
+ "icloud-photos": {
+  "despre": "iCloud Photos este un serviciu de stocare în cloud oferit de Apple, conceput pentru a facilita gestionarea și sincronizarea fotografiilor și a clipurilor video între diversele dispozitive ale utilizatorului. Această aplicație rezolvă problema fragmentării conținutului media, asigurându-se că pozele realizate cu un iPhone sunt disponibile instantaneu pe un computer Mac, pe un dispozitiv cu Windows sau prin intermediul unui browser web. Prin centralizarea acestor fișiere, utilizatorii nu mai trebuie să transfere manual imaginile între terminale, având totodată o copie de siguranță a amintirilor lor în mediul online.\n\nUtilizarea serviciului este integrată nativ în sistemele de operare Apple, ceea ce face ca activarea sincronizării să fie un proces simplu din setările dispozitivului. Utilizatorii beneficiază de un spațiu de stocare gratuit de 5 GB, care poate fi extins prin abonamentele iCloud+ pentru a acomoda biblioteci foto mai mari. Serviciul oferă opțiuni de criptare end-to-end pentru securizarea datelor, fiind o soluție potrivită pentru persoanele care dețin mai multe dispozitive și doresc o metodă automatizată de organizare și accesare a conținutului vizual, indiferent de locul în care se află.",
+  "functii": [
+   "Sincronizează automat fotografiile pe toate dispozitivele conectate la același cont.",
+   "Oferă acces la întreaga bibliotecă foto prin intermediul unui browser web.",
+   "Permite stocarea în siguranță a fișierelor media în cloud-ul Apple.",
+   "Include opțiuni de criptare end-to-end pentru protejarea datelor utilizatorilor.",
+   "Facilitează colaborarea cu alți utilizatori prin partajarea conținutului stocat.",
+   "Asigură backup-ul automat al imaginilor și clipurilor video capturate."
+  ],
+  "pentru": "Aplicația este ideală pentru utilizatorii de dispozitive Apple care doresc să își păstreze fotografiile sincronizate și protejate pe toate platformele utilizate.",
+  "avantaje": [
+   "Integrare nativă în sistemele Apple",
+   "Accesibilitate de pe Windows și web",
+   "Opțiuni de securitate avansate"
+  ],
+  "dezavantaje": [
+   "Spațiul gratuit este limitat la 5 GB",
+   "Funcțiile extinse necesită abonamente plătite"
+  ]
+ },
+ "mtdb": {
+  "despre": "MTDb este o platformă web dedicată pasionaților de cinematografie care oferă o bază de date completă cu filme și seriale, disponibilă integral în limba română. Această aplicație vine în întâmpinarea utilizatorilor care doresc să acceseze informații detaliate despre producțiile preferate, eliminând barierele lingvistice și facilitând descoperirea de noi titluri într-un format accesibil și ușor de parcurs direct din browserul de internet.\n\nUtilizarea aplicației este simplă și intuitivă, fiind concepută pentru a oferi o experiență de navigare fluidă oricărui cinefil. Utilizatorii pot accesa site-ul oficial pentru a căuta titluri specifice, a explora diverse categorii sau a afla detalii despre distribuție și intriga producțiilor vizate. Fiind o soluție gratuită, MTDb reprezintă o resursă utilă pentru toți cei care vor să fie la curent cu noutățile din lumea filmului și a serialelor, având la dispoziție o sursă de informare centralizată și adaptată publicului din România.",
+  "functii": [
+   "Oferă o bază de date extinsă cu filme și seriale.",
+   "Toate informațiile sunt prezentate în limba română.",
+   "Platforma este accesibilă direct din orice browser web.",
+   "Permite căutarea rapidă a titlurilor dorite de utilizatori.",
+   "Include detalii relevante despre producțiile cinematografice disponibile."
+  ],
+  "pentru": "Aplicația este potrivită pentru cinefilii și pasionații de seriale care caută informații structurate în limba română.",
+  "avantaje": [
+   "Acces gratuit pentru toți utilizatorii.",
+   "Interfață disponibilă în limba română.",
+   "Ușor de utilizat prin browser."
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv în format web.",
+   "Nu este o aplicație de tip open source."
+  ]
+ },
+ "justwatch": {
+  "despre": "JustWatch este o aplicație din categoria multimedia care funcționează ca un motor de căutare pentru conținutul video disponibil pe platformele de streaming. Aceasta ajută utilizatorii să identifice rapid pe ce serviciu online poate fi vizionat un anumit film sau serial, eliminând dificultatea de a căuta manual în fiecare aplicație de streaming în parte. Serviciul este disponibil în 139 de țări, inclusiv în România, și oferă informații despre ofertele legale pentru producții disponibile la cinema sau pe platformele digitale.\n\nPentru a utiliza JustWatch, utilizatorii pot accesa platforma prin intermediul browserului web sau prin aplicația dedicată pentru dispozitivele mobile. Aplicația permite filtrarea conținutului în funcție de preferințe, cum ar fi genul sau anul lansării, și oferă detalii despre distribuție, recenzii și trailere. De asemenea, utilizatorii pot crea o listă de vizionare pentru a urmări titlurile dorite și pot primi notificări despre noutățile apărute zilnic pe diversele servicii de streaming. JustWatch centralizează ofertele de la peste 85 de furnizori, incluzând opțiuni de vizionare prin abonament, închiriere sau cumpărare.",
+  "functii": [
+   "Identifică platforma de streaming unde este disponibil un film sau serial.",
+   "Oferă un motor de căutare pentru peste 90.000 de titluri.",
+   "Permite crearea unei liste personalizate de vizionare pentru utilizatori.",
+   "Afișează noutățile zilnice lansate pe diversele servicii de streaming.",
+   "Include filtre pentru gen, an de lansare și ratinguri de vârstă.",
+   "Monitorizează reducerile de preț pentru închirierea sau cumpărarea producțiilor."
+  ],
+  "pentru": "Aplicația este potrivită pentru persoanele care consumă frecvent conținut video pe platforme de streaming și doresc să găsească rapid unde pot viziona titlurile preferate.",
+  "avantaje": [
+   "Centralizează ofertele de la numeroase servicii de streaming.",
+   "Include informații despre oferte 100% legale.",
+   "Permite sincronizarea listei de vizionare pe mai multe dispozitive."
+  ],
+  "dezavantaje": [
+   "Nu este disponibilă ca aplicație nativă pentru toate sistemele de operare.",
+   "Necesită crearea unui cont pentru sincronizarea listei pe mai multe dispozitive."
+  ]
+ },
+ "socratic": {
+  "despre": "Socratic este o aplicație din categoria educație, disponibilă pentru dispozitivele Android și iPhone/iPad, concepută pentru a oferi ajutor elevilor și studenților la teme. Aceasta utilizează inteligența artificială pentru a oferi explicații vizuale și resurse educaționale, având scopul de a facilita înțelegerea conceptelor dificile din diverse materii școlare. Utilizatorii pot accesa explicații detaliate pentru a depăși momentele de blocaj în timpul studiului individual.\n\nModul de utilizare este simplu și intuitiv, fiind centrat pe scanarea problemelor. Elevii pot fotografia întrebările din teme sau examene, iar aplicația recunoaște conținutul și generează explicații pas cu pas. Această abordare ajută la economisirea timpului și oferă un suport constant pentru discipline precum matematica, științele, istoria sau limbile străine. Deși aplicația oferă acces la funcții de bază, există opțiuni de abonament pentru a debloca un număr nelimitat de scanări și soluții, adaptându-se astfel nevoilor de învățare ale utilizatorilor din ciclul gimnazial, liceal sau universitar.",
+  "functii": [
+   "Scanarea rapidă a întrebărilor prin intermediul camerei foto.",
+   "Generarea de explicații detaliate pas cu pas pentru probleme.",
+   "Acoperirea unei game largi de materii precum matematica și științele.",
+   "Oferirea de suport pentru analiza textelor și istorie.",
+   "Verificarea gramaticală și traducerea pentru diverse limbi străine.",
+   "Accesul la resurse educaționale pentru înțelegerea conceptelor complexe."
+  ],
+  "pentru": "Aplicația este destinată elevilor de gimnaziu, liceenilor și studenților care au nevoie de un instrument de sprijin pentru studiul individual și rezolvarea temelor.",
+  "avantaje": [
+   "Interfață simplă și ușor de utilizat",
+   "Explicații detaliate pentru învățare activă",
+   "Suport pentru o varietate mare de discipline"
+  ],
+  "dezavantaje": [
+   "Accesul nelimitat la scanări și soluții necesită un abonament plătit",
+   "Funcționalitatea este limitată pentru utilizatorii care nu optează pentru varianta premium"
+  ]
  }
 }
