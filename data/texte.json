@@ -13696,5 +13696,46 @@
    "Aplicația desktop este disponibilă doar cu plată.",
    "Nu este disponibilă pentru sistemele de operare Linux."
   ]
+ },
+ "xampp": {
+  "despre": "XAMPP este o soluție software utilizată pentru crearea unui server local pe calculatorul personal, fiind esențială pentru dezvoltarea și testarea aplicațiilor web. Aceasta include componente fundamentale precum serverul Apache, bazele de date MySQL sau MariaDB, alături de interpretoare pentru limbajele PHP și Perl. Prin instalarea acestui pachet, dezvoltatorii pot simula un mediu de server real direct pe sistemele de operare Windows sau Mac, facilitând astfel procesul de creare a site-urilor înainte de a le publica pe internet.\n\nUtilizarea aplicației simplifică semnificativ configurarea mediului de lucru, eliminând necesitatea instalării individuale a fiecărei componente. Odată instalat, XAMPP permite rularea rapidă a proiectelor web și testarea acestora într-un mediu controlat. De asemenea, platforma suportă integrarea facilă a unor aplicații populare precum WordPress sau Joomla prin intermediul Bitnami. Această abordare eficientizează tranziția de la etapa de dezvoltare locală la cea de găzduire live, oferind un flux de lucru coerent pentru programatori și administratori de site-uri care au nevoie de un server de testare fiabil și ușor de gestionat pe stația proprie de lucru.",
+  "functii": [
+   "Include serverul Apache pentru găzduirea paginilor web.",
+   "Gestionează baze de date prin MySQL și MariaDB.",
+   "Oferă suport pentru interpretarea limbajului de programare PHP.",
+   "Include interpretor pentru limbajul de programare Perl.",
+   "Permite instalarea rapidă a aplicațiilor prin Bitnami.",
+   "Facilitează testarea locală a proiectelor web complexe."
+  ],
+  "pentru": "Aplicația este destinată dezvoltatorilor web care au nevoie de un mediu de testare local pentru proiectele lor. Este potrivită atât pentru începători, cât și pentru profesioniști care utilizează sisteme Windows sau Mac.",
+  "avantaje": [
+   "Configurare rapidă a serverului local",
+   "Pachet complet cu instrumente esențiale",
+   "Utilizare gratuită pentru dezvoltatori"
+  ],
+  "dezavantaje": [
+   "Disponibil doar pentru Windows și Mac",
+   "Nu este open source"
+  ]
+ },
+ "odrive": {
+  "despre": "odrive este o aplicație de gestionare a stocării în cloud, concepută pentru a unifica toate conturile tale într-un singur folder accesibil. Aceasta rezolvă problema fragmentării datelor, eliminând nevoia de a naviga prin mai multe interfețe web sau aplicații diferite pentru a accesa fișierele stocate în diverse servicii de cloud. Utilizatorii pot vizualiza și administra întregul conținut digital dintr-un singur punct centralizat, simplificând fluxul de lucru zilnic și organizarea informațiilor personale sau profesionale.\n\nPentru a utiliza odrive, trebuie să instalezi aplicația pe sistemul tău de operare Windows sau Mac. După configurare, aceasta creează un folder dedicat care oglindește structura fișierelor din conturile tale conectate. Poți sincroniza datele, partaja conținut și aplica funcții de criptare direct din acest spațiu unificat. Aplicația este disponibilă în versiunea 8042 și oferă o variantă gratuită pentru utilizatori, alături de funcții suplimentare disponibile prin abonamente plătite, fiind o soluție practică pentru cei care doresc o gestionare eficientă a spațiului de stocare online.",
+  "functii": [
+   "Unifică toate conturile de cloud într-un singur folder local.",
+   "Sincronizează datele între diverse servicii de stocare online.",
+   "Permite partajarea ușoară a fișierelor cu alte persoane.",
+   "Oferă opțiuni pentru criptarea datelor stocate în cloud.",
+   "Gestionează fișierele prin intermediul unei interfețe centralizate."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii care folosesc multiple servicii de cloud și doresc să le acceseze dintr-un singur loc.",
+  "avantaje": [
+   "Interfață unificată pentru cloud",
+   "Sincronizare eficientă a datelor",
+   "Funcții de criptare incluse"
+  ],
+  "dezavantaje": [
+   "Nu este disponibilă pentru sistemul Linux",
+   "Unele funcții necesită abonament plătit"
+  ]
  }
 }
