@@ -6521,6 +6521,7 @@ Microsoft.LingeringObjectLiquidator
 Microsoft.LogCheetah
 Microsoft.LogParser
 Microsoft.M365AgentsPlayground
+Microsoft.MDAC
 Microsoft.MDEClientAnalyzer
 Microsoft.MFCMapi
 Microsoft.MITT
@@ -13210,7 +13211,6 @@ hust-open-atom-club.atomgit-cli
 huvubb.DX12MinecraftModFetcher
 huvubb.DiskCleaner
 huvubb.DmpAnalyzer
-huvubb.FastDL
 huvubb.FastDLAndroidFiles
 huvubb.GhostTrainer
 huvubb.PiDay

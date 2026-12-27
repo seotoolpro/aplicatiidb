@@ -1,0 +1,7 @@
+Camera|aplicație de sistem cu nume generic
+Sober|fără site oficial clar
+Google Antigravity|fără site oficial clar
+KiCad|fără site oficial clar
+Vorssaint|fără site oficial clar
+Gear Lever|fără site oficial clar
+Extension Manager|extensie pentru GNOME/KDE

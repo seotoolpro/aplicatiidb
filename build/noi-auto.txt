@@ -1,0 +1,10 @@
+# Adăugate automat de robotul lunar (build/noi_auto.py). Nume|cat|grup|pret|os|site|descriere
+# 2026-12
+CC Switch|dezvoltare|unelte-dev|g|m|https://github.com/farion1231/cc-switch|Manager de configurare pentru agenții de programare bazați pe inteligență artificială.
+Grok Build|dezvoltare|ai-cod|f|m|https://www.cursor.com/|Editor de cod inteligent cu funcții avansate de scriere și chat cu asistentul AI.
+OpenCode|dezvoltare|ai-cod|g|m|https://opencode.ai/|Client desktop dedicat pentru agenții autonomi de programare asistată de AI.
+cmux|dezvoltare|terminal|g|m|https://www.cmux.dev/|Terminal bazat pe Ghostty cu file verticale pentru agenții de programare AI.
+OpenClaw|utilitare|productivitate|g|m|https://openclaw.ai/|Asistent personal bazat pe inteligență artificială pentru activitățile zilnice.
+CodexBar|dezvoltare|unelte-dev|g|m|https://codexbar.app/|Aplicație de bară de meniu pentru urmărirea limitelor și a utilizării agenților AI.
+T3 Code|dezvoltare|editor-cod|g|m|https://t3.codes/|Interfață grafică minimalistă dedicată agenților de programare bazați pe AI.
+Pearcleaner|utilitare|dezinstalare|g|m|https://itsalin.com/appInfo/?id=pearcleaner|Utilitar pentru dezinstalarea curată a aplicațiilor și eliminarea fișierelor rămase.
