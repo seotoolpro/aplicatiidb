@@ -18,3 +18,7 @@ Domeniu propus: www.aplicatiidb.ro (de confirmat la cumpărare).
   linkurile vechi din articole rescrise automat. Fără redirecționări (site nepublicat).
 - Rămas pentru lansare: scoatem noindex din temă, pornim „Vizibil pentru motoarele de căutare” în Blogger,
   regula pentru roboții AI (cu facebookexternalhit permis), Search Console + sitemap.
+
+## Lansat (27 dec. 2026)
+- noindex scos din temă, „Vizibil pentru motoarele de căutare” pornit, regula pentru roboții AI activă (Googlebot/Bing/Facebook trec).
+- Search Console (proprietate Domeniu aplicatiidb.ro): sitemap-aplicatii.xml (1.935), sitemap.xml (5), sitemap-pages.xml (8), toate „Succes”.
