@@ -505,8 +505,8 @@
     function fix() {
       var b = document.getElementById('cookieChoiceInfo'); if (!b || b.getAttribute('data-ro')) return !!b;
       var t = b.querySelector('.cookie-choices-text'), btn = b.querySelectorAll('.cookie-choices-button');
-      if (t) t.textContent = 'Acest site folosește cookie-uri de la Google pentru a-și furniza serviciile și pentru a analiza traficul. Adresa ta IP și user-agentul sunt trimise la Google, împreună cu valorile de performanță și de securitate, pentru a asigura calitatea serviciului, a genera statistici de utilizare și a detecta și a remedia abuzurile.';
-      if (btn.length > 1) { btn[0].textContent = 'Află mai multe'; btn[btn.length - 1].textContent = 'Am înțeles'; } else if (btn.length) btn[0].textContent = 'Am înțeles';
+      if (t) t.textContent = 'Acest site folosește cookie-uri de la Google pentru a-și furniza serviciile și pentru a analiza traficul.';
+      if (btn.length > 1) { btn[0].textContent = 'Politica de cookies'; btn[0].setAttribute('href', HOME + 'p/politica-de-confidentialitate.html'); btn[0].removeAttribute('target'); btn[btn.length - 1].textContent = 'Am înțeles'; } else if (btn.length) btn[0].textContent = 'Am înțeles';
       b.setAttribute('data-ro', '1'); return true;
     }
     if (fix()) return;
