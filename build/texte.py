@@ -53,7 +53,28 @@ def gem_models(key):
     return _MODEL
 
 
+# rezervă gratuită: GitHub Models, prin tokenul automat al GitHub Actions (permisiunea models: read)
+GHM = 'https://models.github.ai/inference/chat/completions'
+GH_MODELS = ['gh:openai/gpt-4.1-mini', 'gh:openai/gpt-4.1', 'gh:openai/gpt-4o', 'gh:openai/gpt-4o-mini', 'gh:deepseek/deepseek-v3-0324']
+
+
+def ask_gh(model, facts):
+    body = {'model': model[3:], 'temperature': 0.3, 'response_format': {'type': 'json_object'},
+            'messages': [{'role': 'system', 'content': SYS},
+                         {'role': 'user', 'content': 'FAPTE:\n' + json.dumps(facts, ensure_ascii=False) + '\n\n' + FORMAT}]}
+    rq = urllib.request.Request(GHM, data=json.dumps(body).encode('utf-8'), method='POST',
+                                headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Content-Type': 'application/json'})
+    with urllib.request.urlopen(rq, timeout=180) as r:
+        c = json.loads(r.read())['choices'][0]['message']['content']
+    m = re.search(r'\{.*\}', c, re.S)
+    if not m:
+        raise ValueError('fără JSON: ' + c[:300])
+    return json.loads(m.group(0))
+
+
 def ask(model, facts, key):
+    if model.startswith('gh:'):
+        return ask_gh(model, facts)
     body = {'systemInstruction': {'parts': [{'text': SYS}]},
             'contents': [{'role': 'user', 'parts': [{'text': 'FAPTE:\n' + json.dumps(facts, ensure_ascii=False) + '\n\n' + FORMAT}]}],
             'generationConfig': {'temperature': 0.3, 'responseMimeType': 'application/json', 'maxOutputTokens': 8192}}
@@ -110,7 +131,8 @@ def main():
     token = os.environ.get('GEMINI_KEY')
     if not token:
         sys.exit('lipsește secretul GEMINI_KEY')
-    MODELS = gem_models(token)
+    MODELS = list(gem_models(token)) + (GH_MODELS if os.environ.get('GITHUB_TOKEN') else [])
+    print('modele în total:', len(MODELS), flush=True)
     F = json.load(open(args.fapte, encoding='utf-8'))
     out = json.load(open(args.out, encoding='utf-8')) if os.path.exists(args.out) else {}
     if args.ids:
@@ -150,7 +172,7 @@ def main():
             try:
                 t = ask(model, facts, token)
             except urllib.error.HTTPError as e:
-                msg = e.read().decode('utf-8', 'replace')[:300].replace(token, '***')
+                msg = e.read().decode('utf-8', 'replace')[:300].replace(token, '***').replace(os.environ.get('GITHUB_TOKEN') or '\0', '***')
                 print(i, model, 'HTTP', e.code, msg, flush=True)
                 if e.code == 429:
                     with lock:
@@ -159,7 +181,7 @@ def main():
                             dead.add(model)
                             print('cota zilnică atinsă pentru', model, '-> trec la următorul model', flush=True)
                     time.sleep(20)
-                elif e.code == 404 or e.code == 400:
+                elif e.code in (400, 401, 403, 404):
                     with lock:
                         dead.add(model)
                 continue

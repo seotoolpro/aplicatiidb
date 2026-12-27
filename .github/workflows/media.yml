@@ -12,6 +12,7 @@ on:
 permissions:
   contents: write
   actions: read
+  models: read
 
 concurrency:
   group: media
@@ -87,11 +88,13 @@ jobs:
           for f in $CH; do curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@media/$f"; sleep 0.15; done
           echo "cache golit pentru $(echo "$CH" | grep -c . ) fișiere"
 
-      - name: Texte în română (Gemini)
+      - name: Texte în română (Gemini, apoi GitHub Models)
         continue-on-error: true
         env:
           # cheie separată, dintr-un proiect Gemini FĂRĂ facturare (nivel gratuit)
           GEMINI_KEY: ${{ secrets.GEMINI_KEY_GRATUIT }}
+          # rezervă gratuită când se termină cota Gemini (fără cheie: tokenul automat al rulării)
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 build/texte.py --fapte media/data/fapte.json --out media/data/texte.json --max 3000 --minutes 100
 
       - name: Fișiere pe aplicație
