@@ -127,7 +127,7 @@ keepassxc|KeePassXC|securitate|parole|g||keepassxc|org.keepassxc.KeePassXC|KeePa
 proton-pass|Proton Pass|securitate|parole|f|aiw|proton-pass||Proton.ProtonPass|https://proton.me/pass|Manager de parole criptat, cu adrese de e-mail ascunse.
 malwarebytes|Malwarebytes|securitate|antivirus|f|ai|malwarebytes||Malwarebytes.Malwarebytes|https://www.malwarebytes.com/|Scanează și elimină programe malware, adware și spyware.
 avast|Avast Free Antivirus|securitate|antivirus|f|aiW|avast-security||XPDNZJFNCR1B07|https://www.avast.com/|Antivirus gratuit cu protecție în timp real și scanare de rețea Wi-Fi.
-bitdefender|Bitdefender|securitate|antivirus|f|aim|||Bitdefender.Bitdefender|https://www.bitdefender.ro/|Antivirus românesc premiat, cu protecție ușoară și eficientă.
+bitdefender|Bitdefender|securitate|antivirus|f|aim|||Bitdefender.Bitdefender|https://www.bitdefender.com/ro-ro/consumer/free-antivirus|Antivirus românesc premiat, cu protecție ușoară și eficientă.
 veracrypt|VeraCrypt|securitate|criptare|g||veracrypt||IDRIX.VeraCrypt|https://veracrypt.io/|Criptează discuri și creează containere securizate pentru fișiere.
 7zip|7-Zip|utilitare|arhivare|g|W|||7zip.7zip|https://www.7-zip.org/|Arhivator gratuit pentru ZIP, RAR, 7z și multe altele, cu compresie excelentă.
 winrar|WinRAR|utilitare|arhivare|p|aW|||RARLab.WinRAR|https://www.win-rar.com/|Arhivatorul clasic pentru RAR și ZIP, cu perioadă de încercare.
