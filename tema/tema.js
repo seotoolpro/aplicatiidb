@@ -16,7 +16,58 @@
   function plural(n, a, b) { return n + ' ' + (n === 1 ? a : (n % 100 >= 20 || n % 100 === 0 && n > 0 ? 'de ' : '') + b); }
   function toast(t) { var d = el('<div class="toast">' + esc(t) + '</div>'); document.body.appendChild(d); requestAnimationFrame(function () { d.classList.add('on'); }); setTimeout(function () { d.remove(); }, 1900); }
   function copy(t) { if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { toast('Copiat'); }); }
-  function share() { var d = { title: document.title, url: location.href }; if (navigator.share) navigator.share(d).catch(function () { }); else copy(location.href); }
+  var SHI = {
+    fb: 'M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z',
+    wa: 'M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5m0 17.2c-1.4 0-2.8-.4-4-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A7.8 7.8 0 1 1 12 19.7m4.3-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.4 6.4 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6s1.8 2.7 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1s.2-1 .1-1.1z',
+    ms: 'M12 2.6C6.7 2.6 2.6 6.5 2.6 11.6c0 2.7 1.1 5 2.9 6.6v3.2l3-1.7c1.1.3 2.2.5 3.5.5 5.3 0 9.4-3.9 9.4-9S17.3 2.6 12 2.6m1 12.1-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6z',
+    tg: 'M20.7 4.1 2.9 11c-1.2.5-1.2 1.2-.2 1.5l4.6 1.4 1.7 5.4c.2.6.4.8.8.8s.6-.2.9-.5l2.2-2.1 4.6 3.4c.8.5 1.4.2 1.6-.8l3-14.1c.3-1.2-.5-1.8-1.4-1.4M9.8 14.4l-.4 3.6-1.3-4.3 9.6-6.1z',
+    x: 'M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z',
+    in: 'M4.5 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4M3 8.5h3V21H3zm5 0h2.9v1.7c.4-.8 1.4-1.9 3.3-1.9 3.1 0 3.8 2 3.8 4.7V21h-3v-6.2c0-1.5 0-3.3-2-3.3s-2.1 1.6-2.1 3.2V21H8z',
+    pi: 'M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.7 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.5-4.4a4.6 4.6 0 0 0-4.8 4.7c0 .9.4 1.9.8 2.5l.1.4-.3 1.2c0 .2-.2.3-.4.2-1.4-.6-2.2-2.6-2.2-4.2 0-3.4 2.5-6.6 7.2-6.6 3.8 0 6.7 2.7 6.7 6.3 0 3.8-2.4 6.8-5.7 6.8-1.1 0-2.2-.6-2.5-1.3l-.7 2.6c-.2 1-.9 2.2-1.4 2.9A10 10 0 1 0 12 2'
+  };
+  var SHO = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+  function share(btn) {
+    var old = document.querySelector('.shm'); if (old) { old.remove(); if (old.__b === btn) return; }
+    var u = location.origin + location.pathname, t = document.title.replace(/\s*[·|]\s*AplicatiiDB\s*$/, ''), e = encodeURIComponent, mob = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    var img = (document.querySelector('meta[property="og:image"]') || {}).content || '';
+    var L = [
+      ['fb', 'Facebook', '#1877f2', 'https://www.facebook.com/sharer/sharer.php?u=' + e(u)],
+      ['wa', 'WhatsApp', '#25d366', 'https://wa.me/?text=' + e(t + ' ' + u)],
+      mob ? ['ms', 'Messenger', '#0084ff', 'fb-messenger://share/?link=' + e(u)] : null,
+      ['tg', 'Telegram', '#26a5e4', 'https://t.me/share/url?url=' + e(u) + '&text=' + e(t)],
+      ['x', 'X', 'var(--tx)', 'https://twitter.com/intent/tweet?url=' + e(u) + '&text=' + e(t)],
+      ['in', 'LinkedIn', '#0a66c2', 'https://www.linkedin.com/sharing/share-offsite/?url=' + e(u)],
+      ['pi', 'Pinterest', '#e60023', 'https://pinterest.com/pin/create/button/?url=' + e(u) + '&media=' + e(img) + '&description=' + e(t)]
+    ].filter(Boolean);
+    var h = '<div class="shm" role="dialog" aria-label="Distribuie"><div class="shm-h">Distribuie</div><div class="shm-g">' + L.map(function (x) {
+      return '<a class="shm-i" href="' + esc(x[3]) + '"' + (x[3].indexOf('http') === 0 ? ' target="_blank" rel="noopener"' : '') + '><span class="shm-c" style="color:' + x[2] + '"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="' + SHI[x[0]] + '"/></svg></span>' + x[1] + '</a>';
+    }).join('') +
+      '<a class="shm-i" href="mailto:?subject=' + e(t) + '&body=' + e(t + '\n' + u) + '"><span class="shm-c">' + SHO + '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>E-mail</a>' +
+      '<button type="button" class="shm-i" data-sh="copy"><span class="shm-c">' + SHO + '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span>Copiază linkul</button>' +
+      (navigator.share && mob ? '<button type="button" class="shm-i" data-sh="more"><span class="shm-c">' + SHO + '<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></span>Mai multe</button>' : '') +
+      '</div></div>';
+    var m = el(h); m.__b = btn; document.body.appendChild(m);
+    function place() {
+      var r = btn.getBoundingClientRect(), w = m.offsetWidth, hh = m.offsetHeight, vw = document.documentElement.clientWidth;
+      var x = Math.max(10, Math.min(r.left + r.width / 2 - w / 2, vw - w - 10)), y = r.bottom + 8;
+      if (y + hh > innerHeight - 10 && r.top - hh - 8 > 10) y = r.top - hh - 8;
+      m.style.left = (x + scrollX) + 'px'; m.style.top = (y + scrollY) + 'px';
+    }
+    place(); requestAnimationFrame(function () { m.classList.add('on'); });
+    function close() { m.remove(); document.removeEventListener('click', out, true); document.removeEventListener('keydown', key); removeEventListener('resize', close); }
+    function out(ev) { if (!m.contains(ev.target) && !btn.contains(ev.target)) close(); }
+    function key(ev) { if (ev.key === 'Escape') { close(); btn.focus(); } }
+    setTimeout(function () { document.addEventListener('click', out, true); }, 0);
+    document.addEventListener('keydown', key); addEventListener('resize', close);
+    m.addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-sh]'), a = ev.target.closest('a.shm-i');
+      if (b && b.getAttribute('data-sh') === 'copy') { copy(u); close(); }
+      else if (b) { navigator.share({ title: t, url: u }).catch(function () { }); close(); }
+      else if (a && a.target === '_blank' && !mob) { ev.preventDefault(); open(a.href, 'sh', 'width=620,height=560,noopener'); close(); }
+      else if (a) setTimeout(close, 50);
+    });
+    var f = m.querySelector('.shm-i'); if (f) f.focus({ preventScroll: true });
+  }
   function setMeta(title, desc) {
     document.title = title + ' · AplicatiiDB';
     var m = $('meta[name="description"]'); if (!m) { m = document.createElement('meta'); m.name = 'description'; document.head.appendChild(m); }
@@ -497,7 +548,7 @@
     $$('[data-nav]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === nav); });
     document.addEventListener('click', function (e) {
       var c = e.target.closest('[data-copy]'); if (c) copy(c.getAttribute('data-copy'));
-      if (e.target.closest('.js-share')) share();
+      var sb = e.target.closest('.js-share'); if (sb) share(sb);
     });
   }
   function cookieRo() {

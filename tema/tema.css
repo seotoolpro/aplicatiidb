@@ -334,3 +334,14 @@ kbd{font:700 11px Manrope,sans-serif;padding:2px 6px;border-radius:6px;border:1p
 #cookieChoiceInfo .cookie-choices-button:active{transform:scale(.97)}
 #cookieChoiceInfo .cookie-choices-button:first-child:not(:last-child){background:var(--bg2)!important;color:var(--tx)!important}
 @media (max-width:640px){#cookieChoiceInfo .cookie-choices-text{flex-basis:100%;font-size:12.5px!important}#cookieChoiceInfo .cookie-choices-buttons{width:100%}#cookieChoiceInfo .cookie-choices-button{flex:1}}
+
+/* meniu distribuire */
+.shm{position:absolute;z-index:60;width:292px;background:var(--card);border:1px solid var(--bd);border-radius:16px;box-shadow:0 18px 50px rgba(16,18,26,.18),0 2px 6px rgba(16,18,26,.06);padding:12px;opacity:0;transform:translateY(-4px) scale(.98);transform-origin:top center;transition:opacity .14s,transform .14s}
+:root[data-theme=dark] .shm{box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.shm.on{opacity:1;transform:none}
+.shm-h{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);padding:2px 6px 10px}
+.shm-g{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.shm-i{display:flex;align-items:center;gap:10px;padding:8px;border-radius:10px;font-size:14px;font-weight:700;color:var(--tx);background:none;border:0;text-align:left;cursor:pointer;font-family:inherit;min-width:0;white-space:nowrap}
+.shm-i:hover,.shm-i:focus-visible{background:var(--bg2);outline:none}
+.shm-c{width:32px;height:32px;flex:none;border-radius:9px;display:grid;place-items:center;background:var(--bg2);color:var(--tx2)}
+.shm-i:hover .shm-c{background:var(--card)}

@@ -105,6 +105,8 @@ if os.path.exists(_LF):
         if o and x.get('s')==o['de']:
             x['s']=o['la']
             if 'dm' in x: x['dm']=urlparse(o['la']).netloc
+import sys as _s; _s.path.insert(0, B); import top as _top
+print('TOP', _top.apply(apps))
 import datetime
 out={'v':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d'),'cats':CATS,'aicats':AICATS,'apps':apps,'ai':ai,'mac':mac}
 js='window.ADB='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';'

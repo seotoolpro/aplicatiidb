@@ -1,0 +1,15 @@
+# Clasament manual: cele mai folosite aplicații din fiecare categorie, pentru publicul larg (Windows întâi).
+# Apar primele în listele din categorii, în ordinea de aici; restul vin după, ordonate după popularitatea calculată.
+# Format: categorie: id id id ...
+comunicare: whatsapp messenger zoom teams discord telegram google-meet viber signal outlook gmail thunderbird instagram facebook slack webex yahoo-mail facetime proton-mail
+birou: office microsoft-word microsoft-excel microsoft-powerpoint libreoffice onlyoffice google-docs adobe-reader wps notion onenote evernote todoist obsidian deepl calibre pdfsam-basic naps2 xmind drawio
+foto: photoshop canva gimp paint-net lightroom photopea irfanview krita inkscape affinity pixlr fotor microsoft-paint illustrator coreldraw google-photos adobe-express figma darktable upscayl blender
+video: capcut davinci obs clipchamp audacity shotcut handbrake premiere filmora kdenlive openshot sharex greenshot lightshot bandicam vegas-pro camtasia fl-studio format-factory imovie
+multimedia: vlc spotify youtube netflix hbo-max disney prime-video voyo antena-play skyshowtime potplayer apple-music youtube-music deezer aimp winamp foobar2000 kodi plex stremio mpc-hc
+internet: chrome edge firefox brave opera opera-gx safari vivaldi duckduckgo anydesk teamviewer qbittorrent free-download-manager jdownloader proton-vpn nordvpn cloudflare-warp filezilla tor 4k-video-downloader
+cloud: google-drive onedrive dropbox icloud mega proton-drive pcloud box terabox macrium-reflect easeus-todo-backup aomei-backupper recuva freefilesync syncthing nextcloud acronis-true-image backblaze idrive
+securitate: microsoft-defender bitdefender avast avg-antivirus-free avira-free-security kaspersky malwarebytes eset-nod32 norton-360 mcafee-total-protection adwcleaner bitwarden google-password-manager proton-pass 1password keepassxc lastpass apple-passwords dashlane nordpass google-authenticator microsoft-authenticator ente-auth 2fas authy veracrypt
+utilitare: 7zip winrar powertoys everything ccleaner revo cpu-z hwinfo crystaldiskinfo wiztree windirstat bulk-crap-uninstaller iobit-uninstaller nanazip peazip bandizip rufus ventoy minitool-partition-wizard crystaldiskmark gpu-z speccy f-lux ditto raycast
+dezvoltare: vscode github-desktop android-studio intellij-idea pycharm sublime notepad-plus postman docker git xampp mamp dbeaver mysql-workbench webstorm phpstorm flutter github-copilot ollama lm-studio
+jocuri: steam epic roblox minecraft battle-net ubisoft-connect gog amazon-games rockstar-games-launcher geforce-now xbox-cloud-gaming fortnite league-of-legends valorant counter-strike-2 curseforge playnite retroarch dolphin-emulator pcsx2
+educatie: duolingo dex-online google-classroom kahoot quizlet photomath geogebra anki khan-academy wikipedia coursera udemy babbel desmos wolframalpha microsoft-math-solver stellarium codecademy busuu memrise

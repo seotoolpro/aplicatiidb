@@ -9,7 +9,7 @@ Tema trebuie urcată din nou doar dacă se schimbă tema.tpl.xml sau CSS-ul de b
 import re, os, sys, subprocess
 B = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(B)
 ESB = f'{R}/node_modules/.bin/esbuild'
-subprocess.run(['python3', '-I', R + '/build/gen.py'], check=True)
+if os.environ.get('ADB_NOGEN') != '1': subprocess.run(['python3', '-I', R + '/build/gen.py'], check=True)
 
 os.makedirs(f'{R}/cdn', exist_ok=True)
 V = 'main'
