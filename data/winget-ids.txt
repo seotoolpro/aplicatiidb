@@ -10929,6 +10929,7 @@ Urin.moove
 Urlscan.urlscan-cli
 UsamaEjaz.PeekWin
 User123.KeyboardMouseInteraction
+User16505.PaperMT
 UserBenchmark.UserBenchmark
 UsmanMateen.Untrail
 UsualExpat.SpecWatcher
@@ -14613,6 +14614,7 @@ smartfrigde.Legcord
 smartmontools.smartmontools
 smbCloud.CLI
 smilexizheng.ControlServer
+smirsyad.Downtrail
 smresponsibilities.diypets
 snakefoot.snaketail
 snapADDY.VisitReport
