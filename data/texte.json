@@ -28551,5 +28551,66 @@
    "Necesită mult timp de învățare",
    "Interfața implicită pare învechită"
   ]
+ },
+ "internetguard": {
+  "despre": "InternetGuard este o aplicație de securitate creată pentru dispozitivele cu sistem de operare Android. Aceasta funcționează ca un firewall și rezolvă problema consumului necontrolat de trafic sau a accesului nesupravegheat la rețea pentru aplicațiile instalate pe telefon. În mod obișnuit, multe soluții similare cer modificări complexe ale sistemului, însă InternetGuard oferă protecție completă fără a necesita acces de tip root. Utilizatorii pot decide într-un mod simplu care servicii au permisiunea de a comunica online și care rămân complet oprite.\n\nUtilizarea aplicației se bazează pe reguli clare și directe, stabilite individual pentru fiecare program în parte. Din interfață, puteți alege dacă o aplicație are voie să folosească o conexiune de tip Wi-Fi, datele mobile sau ambele tipuri de rețele. În acest fel, aveți un control strict asupra conexiunilor derulate în fundal, prevenind traficul nedorit atunci când sunteți conectat la internet. Aplicația este pusă la dispoziție într-o variantă gratuită, oferind totodată opțiuni suplimentare prin intermediul unor funcții plătite.",
+  "functii": [
+   "Blochează accesul aplicațiilor la internet fără a necesita permisiuni de root.",
+   "Permite selectarea aplicațiilor care pot folosi conexiunea de tip Wi-Fi.",
+   "Restricționează accesul la date mobile individual pentru fiecare program instalat.",
+   "Funcționează ca un firewall dedicat securității pe sistemul Android.",
+   "Include o variantă gratuită alături de opțiuni extinse prin funcții plătite."
+  ],
+  "pentru": "Aplicația este potrivită pentru posesorii de dispozitive Android care doresc să gestioneze strict traficul de date al programelor instalate. Se adresează utilizatorilor care caută un firewall eficient fără a fi nevoiți să recurgă la proceduri de root.",
+  "avantaje": [
+   "Nu necesită acces de tip root pentru a funcționa.",
+   "Permite gestionarea separată a conexiunilor Wi-Fi și de date mobile.",
+   "Poate fi utilizată într-o variantă gratuită."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pentru utilizatorii sistemului de operare Android.",
+   "Accesul la anumite funcții necesită achiziționarea opțiunilor plătite."
+  ]
+ },
+ "az-screen-recorder": {
+  "despre": "AZ Screen Recorder este o aplicație din categoria video dedicată capturii ecranului pe dispozitive mobile. Aceasta rezolvă nevoia utilizatorilor de a salva activitatea derulată pe ecranul telefonului, fie că este vorba despre demonstrații practice, sesiuni din jocuri sau diverse prezentări. Utilizatorii pot înregistra tot ceea ce se afișează pe ecran într-un mod direct, având la dispoziție o soluție practică pentru dispozitive cu Android sau iPhone și iPad.\n\nÎn linii mari, aplicația se folosește prin declanșarea capturii video ori de câte ori doriți să înregistrați conținutul de pe ecran. Instrumentul include suport pentru înregistrarea sunetului intern și permite adăugarea simultană a imaginii preluate de camera frontală. Materialele finale sunt exportate fără aplicarea vreunui filigran și nu impun o limită de timp, ceea ce facilitează crearea de înregistrări complete fără întreruperi nedorite.",
+  "functii": [
+   "Înregistrează ecranul telefonului cu ușurință pe dispozitivele mobile compatibile.",
+   "Captează sunetul intern al telefonului în timpul sesiunii video.",
+   "Permite utilizarea camerei frontale simultan cu înregistrarea ecranului.",
+   "Salvează materialele video fără aplicarea unui filigran nedorit.",
+   "Oferă posibilitatea de a înregistra fără o limită de timp."
+  ],
+  "pentru": "Aplicația este potrivită pentru cei care doresc să înregistreze tutoriale sau activitatea de pe telefon fără limitări de timp. Se adresează utilizatorilor de Android sau iPhone și iPad care au nevoie de capturi curate, fără filigran.",
+  "avantaje": [
+   "Înregistrare fără aplicarea unui filigran pe video.",
+   "Lipsa unei limite de timp pentru sesiunile video.",
+   "Suport pentru sunet intern și cameră frontală."
+  ],
+  "dezavantaje": [
+   "Unele funcții sunt disponibile doar prin opțiuni plătite.",
+   "Aplicația nu este disponibilă ca software open source."
+  ]
+ },
+ "testm": {
+  "despre": "TestM este o aplicație din categoria utilitare disponibilă pentru sistemul de operare Android, creată de dezvoltatorul Saea Jang. Aplicația rezolvă nevoia de diagnosticare a telefonului mobil prin verificarea detaliată a componentelor hardware și a conectivității. Aceasta testează pas cu pas ecranul, sunetul, camera foto, senzorii disponibili și conexiunile dispozitivului, oferind la final un raport complet și clar asupra stării de funcționare a telefonului.\n\nPe lângă verificarea componentelor fizice, aplicația pune la dispoziție o colecție de 30 de teste ce analizează utilizatorul din diverse unghiuri, cum ar fi personalitatea, punctele forte, autocunoașterea, starea de bine și viața de zi cu zi. Utilizarea este simplă: se răspunde la întrebări directe pentru descoperirea trăsăturilor personale. Toate rezultatele finalizate sunt salvate într-un singur loc, permițând crearea unui profil în timp și organizarea testelor pe persoane, inclusiv pentru prieteni sau familie. Utilizatorii pot distribui imaginile cu rezultate sau pot trimite teste altor persoane, primind sfaturi practice pentru relații, muncă și viața cotidiană.",
+  "functii": [
+   "Testează ecranul, sunetul, camera, senzorii și conexiunile telefonului mobil.",
+   "Generează un raport complet privind starea componentelor verificate ale telefonului.",
+   "Oferă treizeci de teste de personalitate, puncte forte și stare de bine.",
+   "Salvează rezultatele testelor într-un singur loc, grupate pe persoane.",
+   "Permite distribuirea imaginilor cu rezultate și trimiterea testelor către prieteni.",
+   "Oferă sfaturi practice pentru muncă, relații și viața de zi cu zi."
+  ],
+  "pentru": "Aplicația se potrivește celor care doresc să verifice funcționarea tehnică a telefonului lor, dar și persoanelor interesate de teste de autocunoaștere.",
+  "avantaje": [
+   "Aplicația poate fi descărcată și utilizată în mod gratuit.",
+   "Oferă un raport complet privind starea componentelor telefonului.",
+   "Include o varietate de treizeci de teste pentru autocunoaștere."
+  ],
+  "dezavantaje": [
+   "Utilizatorii versiunii gratuite pot citi doar prima propoziție a fiecărui sfat.",
+   "Istoricul complet al testelor și eliminarea reclamelor necesită achiziția TestMe Plus."
+  ]
  }
 }
