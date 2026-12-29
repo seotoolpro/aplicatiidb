@@ -3,3 +3,4 @@
 TestM|utilitare|monitor|g|a|https://play.google.com/store/apps/details?id=com.testm.app|Testează ecranul, sunetul, camera, senzorii și conexiunile telefonului și îți dă un raport complet.
 InternetGuard|securitate|firewall|f|a|https://play.google.com/store/apps/details?id=eu.sheikhsoft.internetguard|Firewall fără root: alegi ce aplicații au voie pe internet, pe Wi-Fi sau pe date mobile.
 AZ Screen Recorder|video|inregistrare|f|ai|https://play.google.com/store/apps/details?id=com.hecorat.screenrecorder.free|Înregistrează ecranul telefonului cu sunet intern și cameră frontală, fără filigran și fără limită de timp.
+Quick Cursor|utilitare|ferestre|f|a|https://quickcursor.app|Adaugă un cursor de mouse pe ecran atunci când glisezi din marginea telefonului. Te ajută să ajungi în colțurile de sus ale unui telefon mare folosind un deget.
