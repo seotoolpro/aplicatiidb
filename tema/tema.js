@@ -275,7 +275,7 @@
       '<p class="lead">' + esc(a.d) + '</p><div class="tags">' + pretTag(a.p) + (a.oss ? '<span class="tag oss">Open-source</span>' : '') + osn.map(function (x) { return '<span class="tag">' + x + '</span>'; }).join('') + '</div>' +
       '<div class="acts"><a class="btn p" href="' + esc(a.s) + '" target="_blank" rel="noopener nofollow">' + SVG.ext + 'Descarcă de pe site-ul oficial</a><a class="btn" href="' + altUrl(a.i) + '">' + SVG.alt + 'Alternative</a><button class="btn js-share" type="button" aria-label="Distribuie">' + SVG.shr + '</button></div>' +
       '<p class="note">Linkul duce pe ' + esc(dom) + '. AplicatiiDB nu găzduiește fișiere: descarci mereu versiunea originală, direct de la producător.</p></section>' +
-      MEDIA_PH + adHtml('app') +
+      videoBox(a) + MEDIA_PH + adHtml('app') +
       (cm.length ? '<section class="box"><h2>Instalare rapidă din linia de comandă</h2><div class="inst">' + cm.map(function (x) { return '<div class="cmd"><span>' + x[0] + '</span><code>' + esc(x[1]) + '</code><button type="button" data-copy="' + esc(x[1]) + '">Copiază</button></div>'; }).join('') + '</div><p class="note">Opțional, pentru utilizatori avansați: winget (Windows), Homebrew (Mac) și Flatpak (Linux) instalează și actualizează aplicația automat.</p></section>' : '') +
       faqBox(a, cm, dom, rel) +
       '</div><aside class="side"><section class="box"><h2>Pe scurt</h2><dl class="facts">' +
@@ -294,6 +294,37 @@
     loadMedia(a.i, a.n);
   }
 
+
+  /* ---------- clipuri de pe canalul TutorialeVideoIT ---------- */
+  var YTCH = 'https://www.youtube.com/@tutorialevideoit';
+  var VIDEO = {
+    cleanmymac: ['CwCOXUvNkHg'], handbrake: ['5BkYwW5WlPg'],
+    chrome: ['b2Fvjx-YF4w'], audacity: ['UgR2MdmSe74'], capcut: ['eICd3lfoHSk'], 'geek-uninstaller': ['2zIoWR5HVVY'],
+    appcleaner: ['yqG_RoQmCRk'], imageoptim: ['XKpznhAyVQI'], 'total-commander': ['UR-FG86YrA4'],
+    malwarebytes: ['9bU5Ujczo3g'], adwcleaner: ['9bU5Ujczo3g'], 'have-i-been-pwned': ['XTcmWLLBZx4'],
+    testm: ['pT2CawUFjGI', 15], internetguard: ['pT2CawUFjGI', 46], 'az-screen-recorder': ['pT2CawUFjGI', 79],
+    localsend: ['pT2CawUFjGI', 108], fing: ['pT2CawUFjGI', 140]
+  };
+  var PLAY = '<svg viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg>';
+  function videoBox(a) {
+    var v = VIDEO[a.i];
+    if (!v) return '';
+    return '<section class="box avid"><h2>Video: cum funcționează ' + esc(a.n) + '</h2>' +
+      '<button class="avid-p" type="button" data-yt="' + v[0] + '" data-t="' + (v[1] || 0) + '" aria-label="Pornește clipul despre ' + esc(a.n) + '">' +
+      '<img src="https://i.ytimg.com/vi/' + v[0] + '/hqdefault.jpg" alt="Clip video despre ' + esc(a.n) + '" loading="lazy" width="480" height="360">' + PLAY + '</button>' +
+      '<div class="avid-f"><span>Clip de pe canalul <b>TutorialeVideoIT</b>' + (v[1] ? ', pornește direct de la ' + esc(a.n) : '') + '</span>' +
+      '<a class="btn" href="' + YTCH + '?sub_confirmation=1" target="_blank" rel="noopener">Abonează-te</a></div></section>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.avid-p');
+    if (!b) return;
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0&start=' + b.getAttribute('data-t');
+    f.title = b.getAttribute('aria-label');
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.setAttribute('allowfullscreen', '');
+    b.replaceWith(f);
+  });
 
   /* ---------- capturi + texte (ramura media de pe jsDelivr) ---------- */
   var MEDIA = ['https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@media/', 'https://fastly.jsdelivr.net/gh/seotoolpro/aplicatiidb@media/'];
