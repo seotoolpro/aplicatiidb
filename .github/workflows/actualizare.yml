@@ -62,6 +62,7 @@ jobs:
           git add cdn/ build/date.js data/winget-ids.txt tema/dist/
           git commit -m "Actualizare automată catalog $(date -u +%Y-%m-%d)"
           git push
-          for f in adb.js adb.css; do
-            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/cdn/$f" > /dev/null && echo "golit cache $f"
+          Q="?d=$(date -u +%Y%m%d)b"
+          for f in cdn/adb.js "cdn/adb.js$Q" cdn/adb.css build/date.js; do
+            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" > /dev/null && echo "golit cache $f"
           done
