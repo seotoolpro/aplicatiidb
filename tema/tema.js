@@ -86,7 +86,7 @@
   var APPS = D.apps.slice().sort(function (a, b) { return b.pop - a.pop; });
   var PRET = { g: 'Gratuit', f: 'Are variantă gratuită', p: 'Plătit' };
   var OSN = { W: 'Windows', m: 'Mac', l: 'Linux', a: 'Android', i: 'iPhone', w: 'Web' };
-  var OSK = { windows: 'W', mac: 'm', linux: 'l' };
+  var OSK = { windows: 'W', mac: 'm', linux: 'l', android: 'a', iphone: 'i' };
   var PENTRU = { s: 'Studenți și elevi', c: 'Creatori de conținut', a: 'Afaceri mici' };
   /* aplicațiile proprii, legate de categorii */
   var OWNCAT = { imgconvert: ['foto'], screenpro: ['video'], uninstallpro: ['utilitare'], cleanmacos: ['utilitare'], seotoolaudit: ['internet', 'dezvoltare'], codenote: ['dezvoltare', 'birou'], renamerpro: ['utilitare'], folderpro: ['utilitare', 'birou'], macpulse: ['utilitare'], newfile: ['utilitare', 'birou'] };
@@ -100,7 +100,7 @@
   function aiUrl(i) { return HOME + 'ai/' + encodeURIComponent(i); }
   function altUrl(i) { return HOME + 'alternative/' + encodeURIComponent(i); }
   function listUrl(pag, cur, o) { var p = new URLSearchParams(), c = ''; for (var k in o || {}) if (o[k]) { if (k === 'cat') c = o[k]; else p.set(k, o[k]); } var s = p.toString(); return HOME + (c ? cur + '/' + encodeURIComponent(c) : pag) + (s ? '?' + s : ''); }
-  function exUrl(o) { return listUrl('p/exploreaza.html', 'categorie', o); }
+  function exUrl(o) { o = o || {}; if (!o.cat && (o.os === 'android' || o.os === 'iphone')) { var r = {}; for (var k in o) if (k !== 'os') r[k] = o[k]; return listUrl('aplicatii/' + o.os, '', r); } return listUrl('p/exploreaza.html', 'categorie', o); }
   function aiListUrl(o) { return listUrl('p/ai.html', 'categorie-ai', o); }
   function free(a) { return a.p !== 'p'; }
 
@@ -217,7 +217,7 @@
     render(
       '<section class="hero"><div class="wrap">' +
       '<h1>Găsește <span class="grad">aplicația potrivită</span></h1>' +
-      '<p>Programe pentru Windows, Mac și Linux și unelte AI, explicate în română.</p>' +
+      '<p>Programe pentru calculator și telefon și unelte AI, explicate în română.</p>' +
       '<button class="hs js-search" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Ce vrei să faci? ex: program de editat poze</span><span class="btn p s" style="flex:none">Caută</span></button>' +
       '<div class="chips">' + chips.map(function (c) { return '<a class="chip" href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div>' +
       '<div class="stats"><span><b>' + D.apps.length + '</b> aplicații</span><span><b>' + nG + '</b> gratuite</span><span><b>' + D.ai.length + '</b> unelte AI</span><span>actualizat ' + esc(fmtDate(D.v)) + '</span></div></div></section>' +
@@ -230,6 +230,11 @@
       [['s', 'linear-gradient(135deg,#0d9488,#2563eb)', 'Rezumate, explicații, prezentări'], ['c', 'linear-gradient(135deg,#8b5cf6,#ec4899)', 'Imagini, video scurt, voce'], ['a', 'linear-gradient(135deg,#f59e0b,#ef4444)', 'Reclame, e-mailuri, site-uri']].map(function (b) {
         var n = D.ai.filter(function (x) { return x.u.indexOf(b[0]) > -1; }).length;
         return '<a class="bc" style="--g:' + b[1] + '" href="' + aiListUrl({ pentru: b[0] }) + '"><small>' + plural(n, 'unealtă', 'unelte') + '</small><h3>' + PENTRU[b[0]] + '</h3><span>' + b[2] + '</span></a>';
+      }).join('') + '</div></section>' +
+      '<section class="wrap sec"><div class="sh"><div><h2>📱 Aplicații pe telefon</h2><p>Cele mai folosite aplicații pentru Android și iPhone</p></div></div><div class="band b2">' +
+      [['android', 'a', 'linear-gradient(135deg,#16a34a,#0d9488)', 'Google Play'], ['iphone', 'i', 'linear-gradient(135deg,#334155,#6366f1)', 'App Store']].map(function (b) {
+        var n = D.apps.filter(function (x) { return x.o.indexOf(b[1]) > -1; }).length;
+        return '<a class="bc" style="--g:' + b[2] + '" href="' + exUrl({ os: b[0] }) + '"><small>' + plural(n, 'aplicație', 'aplicații') + '</small><h3><i class="bc-os">' + SVG[b[1]] + '</i>' + OSN[b[1]] + '</h3><span>Cele mai folosite, explicate în română</span></a>';
       }).join('') + '</div></section>' +
       sec('⇄ Alternative căutate', 'Variante gratuite pentru programele scumpe', ['Toate alternativele', HOME + 'p/alternative.html'], '<div class="alts">' + altTop.map(function (a) {
         var n = related(a, 24).filter(free).length;
@@ -454,9 +459,9 @@
       history.replaceState(null, '', exUrl(st));
       fitRows();
     }
-    render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac și Linux, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
+    render('<div class="wrap"><div class="ph"><h1 id="ex-h">Aplicații</h1><p>Programe verificate pentru Windows, Mac, Linux, Android și iPhone, ordonate după popularitate. Fiecare are link spre site-ul oficial.</p></div>' +
       '<div class="fbar">' + chipRow([['', 'Toate categoriile']].concat(D.cats.map(function (c) { return [c[0], c[2] + ' ' + c[1]]; })), st.cat, 'cat') +
-      '<div class="segs">' + segRow('Sistem', [['', 'Toate'], ['windows', SVG.W + 'Windows'], ['mac', SVG.m + 'Mac'], ['linux', SVG.l + 'Linux']], st.os, 'os') +
+      '<div class="segs">' + segRow('Sistem', [['', 'Toate'], ['windows', SVG.W + 'Windows'], ['mac', SVG.m + 'Mac'], ['linux', SVG.l + 'Linux'], ['android', SVG.a + 'Android'], ['iphone', SVG.i + 'iPhone']], st.os, 'os') +
       segRow('Preț', [['', 'Toate'], ['gratuite', 'Gratuite / freemium'], ['open-source', 'Open-source']], st.pret, 'pret') + '</div></div>' +
       adHtml('lista') + '<p class="cnt" id="ex-c"></p><div id="ex-g"></div><div class="more" id="ex-m"><button class="btn" type="button">Arată mai multe</button></div></div>');
     APP.addEventListener('click', function (e) {
