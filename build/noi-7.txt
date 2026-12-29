@@ -4,3 +4,4 @@ TestM|utilitare|monitor|g|a|https://play.google.com/store/apps/details?id=com.te
 InternetGuard|securitate|firewall|f|a|https://play.google.com/store/apps/details?id=eu.sheikhsoft.internetguard|Firewall fără root: alegi ce aplicații au voie pe internet, pe Wi-Fi sau pe date mobile.
 AZ Screen Recorder|video|inregistrare|f|ai|https://play.google.com/store/apps/details?id=com.hecorat.screenrecorder.free|Înregistrează ecranul telefonului cu sunet intern și cameră frontală, fără filigran și fără limită de timp.
 Quick Cursor|utilitare|ferestre|f|a|https://quickcursor.app|Adaugă un cursor de mouse pe ecran atunci când glisezi din marginea telefonului. Te ajută să ajungi în colțurile de sus ale unui telefon mare folosind un deget.
+Organic Maps|internet|harti|g|ai|https://organicmaps.app|Hărți offline extrem de detaliate (bazate pe OpenStreetMap) pentru drumeții, ciclism și condus. Nu consumă baterie, nu te urmărește și funcționează perfect.
