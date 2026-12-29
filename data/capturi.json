@@ -2313,33 +2313,6 @@
 ]
 },
 {
-"i": "terabox",
-"n": "TeraBox",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.52014.9007199266652928.7adf7b10-9605-4e35-8532-7260df102ab4.3900c434-5915-4bbc-ac79-390da0e6f9ba",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.57908.9007199266652928.dc9a89bd-8ea5-4d68-9200-6d50b0eb2fcc.bb715e6f-7865-4df6-bf27-d1ff4a0872e7",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.6615.9007199266652928.faa6e3bd-269f-4763-b076-42fc9967c097.a507a939-1eac-4d9a-b7c9-e3e3c17835c5",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.4162.9007199266652928.e6f1fd4d-086c-4570-9054-7f52aa9d9b64.7f999e43-0459-450c-b690-1d867090f6a5",
-"w": 768,
-"h": 1280
-}
-]
-},
-{
 "i": "rockstar-games-launcher",
 "n": "Rockstar Games Launcher",
 "src": "site",
@@ -2545,33 +2518,6 @@
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "git",
-"n": "Git",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.272.13754759356446774.3ae61c62-0eea-4006-8583-bdb06f02ca2f.2df900fc-7f12-4ff6-9d1e-4c3a203dd173",
-"w": 1920,
-"h": 1243
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.57677.13754759356446774.8ae44e1e-38fb-459e-a692-ee1b7a7df581.db66302f-0cc4-425c-a66f-6aacd5d936d5",
-"w": 2254,
-"h": 1486
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.23222.13754759356446774.8ae44e1e-38fb-459e-a692-ee1b7a7df581.4a9b2bec-8662-48dd-9951-123be7d03b75",
-"w": 2172,
-"h": 1454
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.23835.13754759356446774.8ae44e1e-38fb-459e-a692-ee1b7a7df581.562eebf9-0906-4f2d-a743-8234bdc89e2f",
-"w": 2170,
-"h": 1464
-}
-]
 },
 {
 "i": "geforce-now",
@@ -2809,33 +2755,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/a0/d1/19a0d1f0-107e-a6da-8c73-45ff52ec675a/6.5in_Screen_2.jpg/640x0w.jpg",
 "w": 640,
 "h": 960
-}
-]
-},
-{
-"i": "coursera",
-"n": "Coursera",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.64366.13510798886776881.80950aa4-1f67-44e4-b130-f7c62987b6c4.3cc988d2-8b44-471c-9add-b6f318214b4a",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.40869.13510798886776881.f824dec6-18f9-4087-9c5e-2da9e095645f.41e270ce-3371-4f10-bdd7-efc3b1351dfb",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.56507.13510798886776881.0b728237-2b9e-421f-be93-900922e3d433.44fb6f02-c458-4e82-a347-5e9fccc9fd6a",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.36595.13510798886776881.486067b6-a623-47f1-bb27-5a8a0524cd95.4c12d04e-d36b-4e29-a94a-199885165b7c",
-"w": 720,
-"h": 1280
 }
 ]
 },
@@ -4467,33 +4386,6 @@
 ]
 },
 {
-"i": "backblaze",
-"n": "Backblaze",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.46192.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.a3020864-37c4-4ee7-ae2a-75f59a6985e1",
-"w": 3000,
-"h": 1904
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.52814.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.8f61d93d-0aba-40ce-90d0-56670d0b3c87",
-"w": 3000,
-"h": 1904
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.33992.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.b981b6b0-6d4b-47d1-84de-a70a0a118cc4",
-"w": 3000,
-"h": 1904
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.20651.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.64c94d46-b42d-4bec-909a-1b447bd59d4a",
-"w": 3000,
-"h": 1904
-}
-]
-},
-{
 "i": "ventoy",
 "n": "Ventoy",
 "src": "wikipedia",
@@ -4700,33 +4592,6 @@
 "u": "https://dl.flathub.org/media/org/dolphinemu/dolphin-emu/7e4abc806d041ad1915d0d5547544f4d/screenshots/image-4_orig.png",
 "w": 955,
 "h": 868
-}
-]
-},
-{
-"i": "idrive",
-"n": "IDrive",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.53467.13510798883308259.636a7381-59c6-48af-b21d-cf1faf9a5502.fb541fe4-b58e-4169-9879-113be54d3405",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.53467.13510798883308259.636a7381-59c6-48af-b21d-cf1faf9a5502.fb541fe4-b58e-4169-9879-113be54d3405",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.35386.13510798883308259.2414178d-d4e9-4fe2-9be4-2f0e25eb9caf.a021c623-f9cd-490d-aa36-550491325703",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.62559.13510798883308259.9e2e2813-481d-4968-9904-4442659edd7a.652cea28-2460-4183-85fd-3d6d8fca84d3",
-"w": 768,
-"h": 1280
 }
 ]
 },
@@ -5025,33 +4890,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "memrise",
-"n": "Memrise",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.38402.13510798886380471.14512e83-784b-48c0-8f1a-8b0e218f729e.c061a170-a3cc-4781-a364-6dab081bb380",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.61713.13510798886380471.e5f9cb64-0165-4217-a3d6-08432563782f.debdacb4-a5ac-475e-8b5b-59a99617e201",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.39337.13510798886380471.01d00a19-4f9f-4b58-ad47-da16b50308a0.faf8216a-d6ac-425a-bc1b-8c2873c246d0",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.37589.13510798886380471.48991fe6-4213-40bc-993f-9e577097a1c9.43c1afae-d7dc-4e30-9710-1ef7eaa78736",
-"w": 768,
-"h": 1280
-}
-]
 },
 {
 "i": "blender",
@@ -8542,33 +8380,6 @@
 ]
 },
 {
-"i": "sketchup",
-"n": "SketchUp",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.7953.13830779955384706.f9feb8af-3167-4771-8c4e-ea91a60974d4.4a464411-28cc-4942-b657-4a3c6999e9de",
-"w": 2744,
-"h": 1748
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.8950.13830779955384706.f9feb8af-3167-4771-8c4e-ea91a60974d4.28e7d02d-dce6-46ce-a02d-3020580a1a4d",
-"w": 4000,
-"h": 3000
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.24160.13830779955384706.f9feb8af-3167-4771-8c4e-ea91a60974d4.aa0ef35f-a4cc-421e-a460-09b26b162f23",
-"w": 4000,
-"h": 3000
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.30658.13830779955384706.f9feb8af-3167-4771-8c4e-ea91a60974d4.5287c72a-e42c-4c3a-be9e-739428793fab",
-"w": 4000,
-"h": 3000
-}
-]
-},
-{
 "i": "quod-libet",
 "n": "Quod Libet",
 "src": "flathub",
@@ -9332,28 +9143,6 @@
 "u": "https://dl.flathub.org/media/io/github/phase1geo.minder/685cf69975f08c5ce642a9b6a6ed4d1a/screenshots/image-4_1248x845@1.png",
 "w": 1248,
 "h": 845
-}
-]
-},
-{
-"i": "warp",
-"n": "Warp",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.7631.13659232037423774.f05d6412-d3ba-45e5-aee9-825ecb14bfae.276c8b2f-0611-4b3e-8e24-56441722e110",
-"w": 1904,
-"h": 1074
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.32031.13659232037423774.f05d6412-d3ba-45e5-aee9-825ecb14bfae.a9312cb9-5d39-405a-be91-b53114bdc80d",
-"w": 1907,
-"h": 1074
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.64192.13659232037423774.f05d6412-d3ba-45e5-aee9-825ecb14bfae.31a4f0b4-f497-4723-ac11-124e2d59e51e",
-"w": 1905,
-"h": 1072
 }
 ]
 },
@@ -11944,18 +11733,6 @@
 ]
 },
 {
-"i": "herd",
-"n": "Herd",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.56392.14383534963657859.c95eaaa9-b4f6-4ec7-9d60-8d5e4e3778aa.ad8f652b-e70c-4d89-8789-6831c619ab4f",
-"w": 1366,
-"h": 768
-}
-]
-},
-{
 "i": "ab-download-manager",
 "n": "AB Download Manager",
 "src": "flathub",
@@ -12255,23 +12032,6 @@
 "u": "https://dl.flathub.org/media/io/gitlab/metadatacleaner.metadatacleaner/6df6f54fad2c466279f19d12ba44808e/screenshots/image-3_orig.png",
 "w": 855,
 "h": 499
-}
-]
-},
-{
-"i": "jan",
-"n": "Jan",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.43931.9007199266468200.2686c3a6-dc72-4da7-9850-35674692c051.d44cb141-fbff-4192-9447-4502fca81a7e",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.26592.9007199266468200.34517c1e-0abb-45f1-b5f9-6efbffae9228.27367f7e-9783-448e-8860-bb2042f5dbfa",
-"w": 768,
-"h": 1366
 }
 ]
 },
@@ -13648,23 +13408,6 @@
 ]
 },
 {
-"i": "hyper",
-"n": "Hyper",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.45150.13785422114426147.8ae629f3-486d-4234-bd5a-ecd945b4dbee.496794eb-3e41-45f9-9c19-e3a93eec8641",
-"w": 1265,
-"h": 712
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.18283.13785422114426147.ddb50e39-a444-47c8-81e4-4c8695bd410e.0a850b8d-3444-4537-a0f1-9a1c59f0d470",
-"w": 700,
-"h": 300
-}
-]
-},
-{
 "i": "android-messages",
 "n": "Android Messages",
 "src": "flathub",
@@ -13987,33 +13730,6 @@
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "superhuman",
-"n": "Superhuman",
-"src": "msstore",
-"shots": [
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkERq.VJP12_I2k25pU18V39WSM58es8qILFi8CsGBU8Hwz7egoYunPIVWT6pzIVUhOALfxiLYXpTaPGju5FBJM-&format=source",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkERq.VJP12_I2k25pU18V3Qjmsy.WPZpQNHPN0zPN6kJ_RbdlBYzBPg1RxJyRl3PZRlYky_O27IJFROT1Vc1xQ-&format=source",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkERq.VJP12_I2k25pU18V3kpfcSnuoWxyCpSyMvsITWyTcPbUtiuqAsTu7Hy2GOBtWjvMCJoiaC95P2iwiK5gY-&format=source",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkERq.VJP12_I2k25pU18V1kMnz32OCSMfYEBPW7PjV5rGTyD9nDIxQogI5IaR3Wbvj6nrpqAyfSpFWRWdJrXC8-&format=source",
-"w": 1366,
-"h": 768
-}
-]
 },
 {
 "i": "friction",
@@ -14423,33 +14139,6 @@
 "rv": 5
 },
 {
-"i": "processing",
-"n": "Processing",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.5822.9007199266358041.030e1f45-269e-445e-be1b-f393ea46d897.ba4e34b7-bf95-4917-a570-c7fde845b05a",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.44237.9007199266358041.cf47423a-3fe5-4a23-bba6-5ee593bbe4b6.5c71529f-1aff-460b-a6c2-01fed81fe87c",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.12966.9007199266358041.6f5807b3-803f-4a73-8216-681770beb2ca.0f5ce020-593e-41ee-b2cd-6d19001623cf",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.25066.9007199266358041.2587a8eb-9fdb-4c97-ab8b-6810dad72dc7.e3f7da9b-887b-483e-b279-242e55c7be2e",
-"w": 1366,
-"h": 768
-}
-]
-},
-{
 "i": "pidgin",
 "n": "Pidgin",
 "src": "flathub",
@@ -14588,18 +14277,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/24/8a/19248a2d-fbba-3b36-ff2d-0e5c36ecfad0/iphone_-_screen_4.png/640x0w.jpg",
 "w": 640,
 "h": 960
-}
-]
-},
-{
-"i": "unity",
-"n": "Unity",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.7304.13572577342814465.aa4740a0-66d3-433a-9b84-251888e03cc3.cf21c228-62b2-4e42-80b8-6ba47439dd72",
-"w": 1366,
-"h": 768
 }
 ]
 },
@@ -14748,33 +14425,6 @@
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "fing",
-"n": "Fing",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.49673.9007199266527375.f19e5549-9989-4c81-b11f-d2429f370d9a.d715aebb-8344-4614-93b4-083bc3198f71",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.50829.9007199266527375.0a69405d-4eac-4462-ac7e-ea9505296aa3.a5e1f86f-7957-4c1f-820a-74695eb35cb6",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.24922.9007199266527375.e13904c5-ac3b-4046-b589-1eb6dc3daa59.a4cdcb03-2b45-41ea-8538-8fcd82d15d40",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.60964.9007199266527375.c5f32cf6-59a1-414d-a310-48842b6e1cb9.e748d72a-8f58-40b9-b329-566efcd53ab8",
-"w": 768,
-"h": 1280
-}
-]
 },
 {
 "i": "kopia",
@@ -15263,23 +14913,6 @@
 ]
 },
 {
-"i": "framer",
-"n": "Framer",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.17220.14419647053286376.db6747b2-0480-43a3-a833-a0d5b035512b.1210aa4a-2110-4a28-a60a-ff2d0393a8e8",
-"w": 818,
-"h": 664
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.43469.14419647053286376.db6747b2-0480-43a3-a833-a0d5b035512b.4c7ff615-9f0b-470f-9a03-9c53defdc8ae",
-"w": 1915,
-"h": 1121
-}
-]
-},
-{
 "i": "picocrypt",
 "n": "Picocrypt",
 "src": "site",
@@ -15417,33 +15050,6 @@
 ]
 },
 {
-"i": "wox",
-"n": "Wox",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.31455.14455655764391949.10b6717d-007f-4899-a539-93d04a272197.2dabdcb2-cc50-4a92-89b9-687e7fcc8c37",
-"w": 2480,
-"h": 1200
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.22201.14455655764391949.10b6717d-007f-4899-a539-93d04a272197.7d410f6c-ca3f-4af0-a992-e75b6c581cd3",
-"w": 2880,
-"h": 1800
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.42653.14455655764391949.10b6717d-007f-4899-a539-93d04a272197.c1dcefa6-fa34-4f4c-b133-d5058c725fa4",
-"w": 2880,
-"h": 1800
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.55520.14455655764391949.10b6717d-007f-4899-a539-93d04a272197.a6e0a052-753f-4cbf-af21-8ccd607545dd",
-"w": 2880,
-"h": 1800
-}
-]
-},
-{
 "i": "httpie",
 "n": "HTTPie",
 "src": "flathub",
@@ -15533,33 +15139,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/18/a8/6818a81c-c9b9-3ad3-5612-2e6c921f1f0d/02-poster-1242x2688.png/640x0w.jpg",
 "w": 640,
 "h": 1385
-}
-]
-},
-{
-"i": "artha",
-"n": "Artha",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.40506.14282461640322288.7b1a7794-d801-4fb6-bfc9-4cd259e3f9bf.88803a48-7273-4ebb-9a58-53f34c459aa2",
-"w": 1917,
-"h": 1072
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.13341.14282461640322288.7b1a7794-d801-4fb6-bfc9-4cd259e3f9bf.a914d17a-51a5-4bbc-87c1-4d0838b73478",
-"w": 1910,
-"h": 1021
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.40397.14282461640322288.7b1a7794-d801-4fb6-bfc9-4cd259e3f9bf.bbc24b63-4431-4ff8-9a6a-310b4775ba5d",
-"w": 1917,
-"h": 1077
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.46739.14282461640322288.7b1a7794-d801-4fb6-bfc9-4cd259e3f9bf.d0d73f40-401d-4927-b40c-7e2b1cbe89ec",
-"w": 1917,
-"h": 1077
 }
 ]
 },
@@ -16081,18 +15660,6 @@
 ]
 },
 {
-"i": "pitch",
-"n": "Pitch",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.9297.14602289307474586.2f4981b5-1292-46a7-b04c-ffd4eb2ed9fc.33f79d4c-80f6-4550-a87b-1c97648c33d3",
-"w": 964,
-"h": 712
-}
-]
-},
-{
 "i": "emby",
 "n": "Emby",
 "src": "msstore",
@@ -16411,33 +15978,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "wire",
-"n": "Wire",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.64445.13510798887954901.ac900e15-4dd9-4683-ba32-ad66f7d33293.f1ce2a95-a8d7-4b84-be7d-f919fdc5a8d5",
-"w": 3840,
-"h": 2160
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.53085.13510798887954901.003b10d1-a4d0-4c67-8778-37de7da96528.8b3a3f5d-27ca-4569-8d4c-a88a8ec79427",
-"w": 3840,
-"h": 2160
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.19201.13510798887954901.c9fb77fd-75a2-4b00-ae0c-f29d8a152fd9.af30fffb-7a5c-4842-b46c-a832ab641722",
-"w": 3840,
-"h": 2160
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.61284.13510798887954901.eb6bcdb5-c62c-45af-b9f6-609978f96a7f.cf57e49d-9639-4dbf-a04a-3b05cfc70bce",
-"w": 3840,
-"h": 2160
-}
-]
 },
 {
 "i": "celestia",
@@ -17420,33 +16960,6 @@
 ]
 },
 {
-"i": "snapdrop",
-"n": "Snapdrop",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.22581.13787316393268692.656e3f9e-7bce-494b-a281-457744ff38b8.5af8f334-cb07-4253-862b-2cc7e8896084",
-"w": 1920,
-"h": 1153
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.57344.13787316393268692.656e3f9e-7bce-494b-a281-457744ff38b8.869615bb-6f0c-4901-866d-02aaa30d1915",
-"w": 1920,
-"h": 1153
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.52943.13787316393268692.656e3f9e-7bce-494b-a281-457744ff38b8.0e428997-72e9-4cce-bcf9-cd72d564f791",
-"w": 1920,
-"h": 1153
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.6522.13787316393268692.656e3f9e-7bce-494b-a281-457744ff38b8.f7e29a63-9174-4dca-9476-cb722aac0d3e",
-"w": 1920,
-"h": 1153
-}
-]
-},
-{
 "i": "wetransfer",
 "n": "WeTransfer",
 "src": "appstore",
@@ -17624,33 +17137,6 @@
 ]
 },
 {
-"i": "shift",
-"n": "Shift",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.39076.13720985791966067.5241c667-3c0c-4ec2-8c96-0a8c680019f8.6fc6a53b-aee5-4aca-9a14-3201a42639bc",
-"w": 3680,
-"h": 2160
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.55389.13720985791966067.5241c667-3c0c-4ec2-8c96-0a8c680019f8.20aa8398-bd43-4a48-8181-65e98a795195",
-"w": 3680,
-"h": 2160
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.50139.13720985791966067.5241c667-3c0c-4ec2-8c96-0a8c680019f8.363ab5c6-602d-4a53-9c7d-008d447e50f9",
-"w": 3680,
-"h": 2160
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.47647.13720985791966067.5241c667-3c0c-4ec2-8c96-0a8c680019f8.a11b6a25-2e99-4e01-8d58-b92004048950",
-"w": 3680,
-"h": 2160
-}
-]
-},
-{
 "i": "tiktok",
 "n": "TikTok",
 "src": "appstore",
@@ -17678,23 +17164,6 @@
 ]
 },
 {
-"i": "x",
-"n": "X",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.1756.13798539581762600.3133c3f5-e69e-435e-97e0-3bfe09e882f7.1d332231-dc77-4413-81da-5eafc588ddf4",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.63050.13798539581762600.3133c3f5-e69e-435e-97e0-3bfe09e882f7.da377473-4897-4931-8f8a-e03c66f38562",
-"w": 1920,
-"h": 1080
-}
-]
-},
-{
 "i": "threads",
 "n": "Threads",
 "src": "wikipedia",
@@ -17708,33 +17177,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "bluesky",
-"n": "Bluesky",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.61656.13510798887680337.fb2175eb-98e0-4202-bda9-0ffed21e6069.077f1cf3-1b09-4c1e-b03e-73f4f0052965",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.40705.13510798887680337.d4c2c556-baa7-42a6-969c-ee06780160b4.28382f1d-8a69-41c4-8b96-2483b476b756",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.20402.13510798887680337.6ca35331-f2c9-4008-91e8-5a5f4c4be6be.b4a1c474-cc8a-4945-beb6-d38c7ef3ba38",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.25342.13510798887680337.5160f198-93a5-4248-8001-089af031354a.52275b7a-6119-4537-b14c-d9cfd5221f88",
-"w": 768,
-"h": 1280
-}
-]
 },
 {
 "i": "mastodon",
@@ -18013,33 +17455,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/b7/2f/17b72f26-a844-a56c-aa3f-9b79990f74e3/4@3x.png/640x0w.jpg",
 "w": 640,
 "h": 960
-}
-]
-},
-{
-"i": "doodle",
-"n": "Doodle",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.63258.13764127178673175.6c0e0b69-4c9f-4250-80cf-d27db7450083.cc4be178-dbcc-44a0-8134-1f758c86774a",
-"w": 1366,
-"h": 697
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.59440.13764127178673175.6c0e0b69-4c9f-4250-80cf-d27db7450083.f221420d-380b-42b4-b73f-d7587c339cde",
-"w": 1365,
-"h": 693
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.47622.13764127178673175.6c0e0b69-4c9f-4250-80cf-d27db7450083.f48fff21-0dd2-4489-8d2f-16f71cea4188",
-"w": 1366,
-"h": 696
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.22111.13764127178673175.6c0e0b69-4c9f-4250-80cf-d27db7450083.e07de717-4309-460a-89ee-3129d85cee96",
-"w": 1365,
-"h": 687
 }
 ]
 },
@@ -18545,33 +17960,6 @@
 ]
 },
 {
-"i": "jira",
-"n": "Jira",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.29212.14489496797871940.59c44356-4ee2-4385-83d3-3c6b61737584.e1c5fff6-92f9-47c5-b616-d955787c8d53",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.6054.14489496797871940.59c44356-4ee2-4385-83d3-3c6b61737584.663c2a59-60f1-483b-bbc4-f7e49f0e4b23",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.31088.14489496797871940.59c44356-4ee2-4385-83d3-3c6b61737584.3ecc7940-f5c9-4300-84ba-6408dc58f13e",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.40032.14489496797871940.59c44356-4ee2-4385-83d3-3c6b61737584.8bfafbc7-c1e9-4140-94ec-953bd16ca1f6",
-"w": 1920,
-"h": 1080
-}
-]
-},
-{
 "i": "microsoft-whiteboard",
 "n": "Microsoft Whiteboard",
 "src": "site",
@@ -18943,23 +18331,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/89/1b/24891b6c-d157-739f-8533-139da8279a6b/iPhone69_USD_4.png/640x0w.jpg",
 "w": 640,
 "h": 960
-}
-]
-},
-{
-"i": "wave",
-"n": "Wave",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.53398.14240184918321243.4f7985c0-c348-48b7-b80a-d78a9f3b718e.194042a1-b499-4c62-b02f-70c7532dce32",
-"w": 3024,
-"h": 1898
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.54403.14240184918321243.4f7985c0-c348-48b7-b80a-d78a9f3b718e.beee71ba-c6dc-406a-a0c5-ac8bec8bf8fa",
-"w": 3024,
-"h": 1898
 }
 ]
 },
@@ -19571,18 +18942,6 @@
 "rv": 5
 },
 {
-"i": "immich",
-"n": "Immich",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.30831.13871383399406421.74873aec-d19c-4014-89e8-14e435f533b5.13e518fb-14a8-41be-b5e4-a68b2b126e56",
-"w": 865,
-"h": 841
-}
-]
-},
-{
 "i": "mylio-photos",
 "n": "Mylio Photos",
 "src": "appstore",
@@ -19737,33 +19096,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/f5/ce/3e/f5ce3ede-0a51-8690-f82a-519fe32ee943/a2170a6b-09a8-42dd-94ad-6f1eef93381a_Healtab.png/1280x0w.jpg",
 "w": 1280,
 "h": 960
-}
-]
-},
-{
-"i": "art",
-"n": "ART",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.64954.13608414915328238.dfdb6209-5931-4bc6-8432-3571a4e55272.2d844600-6b00-440b-a127-22d0527a10d8",
-"w": 1366,
-"h": 853
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.35735.13608414915328238.dfdb6209-5931-4bc6-8432-3571a4e55272.f127a474-d7c1-481e-ba33-02f291e80f68",
-"w": 1366,
-"h": 853
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.12053.13608414915328238.dfdb6209-5931-4bc6-8432-3571a4e55272.7f8f9ffb-d195-4f98-960b-f646f04e10ab",
-"w": 1366,
-"h": 853
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.36009.13608414915328238.dfdb6209-5931-4bc6-8432-3571a4e55272.60458788-6cc9-4f39-b908-80252e464066",
-"w": 1366,
-"h": 853
 }
 ]
 },
@@ -20471,33 +19803,6 @@
 ]
 },
 {
-"i": "studio-one",
-"n": "Studio One",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.38934.14088947093051441.ef1d9a6b-6271-4139-8027-8008b0b9c4f3.045de1f2-7478-4617-b57a-9558483670ab",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.16274.14088947093051441.ef1d9a6b-6271-4139-8027-8008b0b9c4f3.08e30cf9-ae54-4f22-aab9-35c1156a5c0f",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.38934.14088947093051441.ef1d9a6b-6271-4139-8027-8008b0b9c4f3.045de1f2-7478-4617-b57a-9558483670ab",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.38358.14088947093051441.ef1d9a6b-6271-4139-8027-8008b0b9c4f3.acd048ff-73bb-45a5-92f2-f4d725ef7ce8",
-"w": 1920,
-"h": 1080
-}
-]
-},
-{
 "i": "cakewalk",
 "n": "Cakewalk",
 "src": "appstore",
@@ -20899,33 +20204,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/94/4d/82944d65-ea0e-112c-bd98-976465a37093/490b1fb9-1072-4dd5-a805-15fa46df3566_iPad_Pro_4A.png/640x0w.jpg",
 "w": 640,
 "h": 853
-}
-]
-},
-{
-"i": "strawberry",
-"n": "Strawberry",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.60793.13510798887470956.2dbde306-78cc-4fb1-990b-c6b19656b80c.5ac0f81c-7dfc-41e9-9bde-76cfff1f9e15",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.13710.13510798887470956.179cf738-e44a-41a0-ab29-18201dabe1b1.3311bd0d-74c1-4321-a322-018b40c83674",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.12488.13510798887470956.a8d6c18a-c771-4541-9e2e-9d71b1ce3765.1783b459-9200-4963-a449-b7a0a0af05e9",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.41269.13510798887470956.22b7627b-0937-402b-8c8d-b323a792afcc.f4bca903-7c4c-4213-8c85-51f0609eef5b",
-"w": 1920,
-"h": 1080
 }
 ]
 },
@@ -21654,28 +20932,6 @@
 "rv": 5
 },
 {
-"i": "have-i-been-pwned",
-"n": "Have I Been Pwned",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.20667.13510798883203237.ba2938cd-84d5-45e1-903b-cdf20dda00b4.2c79bdb7-bddd-4b42-a07a-ab24cf9c4eb3",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.60261.13510798883203237.3e3bab6d-16cf-4ef0-bae8-32506981db0b.b50c1c2d-2118-483b-a514-bf085a9b80fe",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.56915.13510798883203237.235950c6-9040-4232-b236-bf6b8b2a1603.80ef59bd-f4c9-4788-91ac-5a50062b7424",
-"w": 768,
-"h": 1280
-}
-]
-},
-{
 "i": "firefox-monitor",
 "n": "Firefox Monitor",
 "src": "appstore",
@@ -21798,28 +21054,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "tails",
-"n": "Tails",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.33107.14226486811930268.a25bb60e-ab97-4a5e-9007-17d69e0c1f3a.708eb256-a9a4-4caa-aa17-2d5d88b80304",
-"w": 1440,
-"h": 960
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.37137.14226486811930268.a25bb60e-ab97-4a5e-9007-17d69e0c1f3a.0ca0e4f3-6d7c-4fef-a004-96c246407a67",
-"w": 1440,
-"h": 960
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.53587.14226486811930268.a25bb60e-ab97-4a5e-9007-17d69e0c1f3a.1e48d04b-7116-4bb5-a0a9-0998e6c4bdf2",
-"w": 1440,
-"h": 960
-}
-]
 },
 {
 "i": "kali-linux",
@@ -22412,33 +21646,6 @@
 ]
 },
 {
-"i": "smash",
-"n": "Smash",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.48857.13510798887429408.5d449e5d-51b1-43ac-9e95-6dd0b53d8e9e.83223391-7722-44d9-b800-2fe36f712544",
-"w": 2736,
-"h": 1744
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.10323.13510798887429408.233e6a54-87df-4967-8883-10eac628cb5f.5c5a1e04-594d-4036-a81c-6aaa369a7b76",
-"w": 2736,
-"h": 1744
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.11948.13510798887429408.a8624c5f-8015-40a9-9e96-2f7f1f337032.61c3b060-f176-4dec-9322-1d3fc367b656",
-"w": 2736,
-"h": 1744
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.43244.13510798887429408.0aa6ff01-17db-420c-a878-1e09cb5d2c8c.2173e83b-ac52-499c-aafa-d8ed7fe61481",
-"w": 720,
-"h": 1280
-}
-]
-},
-{
 "i": "swisstransfer",
 "n": "Swisstransfer",
 "src": "site",
@@ -22621,33 +21828,6 @@
 "u": "https://store-images.microsoft.com/image/apps.60444.9007199266274244.50a1ce0a-2bf0-4e21-a72d-5707d23365ea.9d66edc8-40b7-4fc3-b831-d7973641a49d",
 "w": 768,
 "h": 1280
-}
-]
-},
-{
-"i": "files",
-"n": "Files",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.27837.14617457509113513.99f1a01d-9b70-417e-84af-cd20396d2d08.8d68b72d-9ddc-4eb3-a2ac-09b3c7300bdd",
-"w": 1440,
-"h": 810
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.21094.14617457509113513.5f36a2f0-fe7c-4ff4-b4b8-fb1cd7c249b8.039baaac-2c31-47c4-95d8-8602d5cfb2f8",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.46433.14617457509113513.5f36a2f0-fe7c-4ff4-b4b8-fb1cd7c249b8.d7718d20-811f-45b3-afb1-e2ceaa2f604c",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.49738.14617457509113513.5f36a2f0-fe7c-4ff4-b4b8-fb1cd7c249b8.58bce091-d00d-4554-b14c-b58a5a5e5f6a",
-"w": 1920,
-"h": 1080
 }
 ]
 },
@@ -23026,60 +22206,11 @@
 "rv": 5
 },
 {
-"i": "displayfusion",
-"n": "DisplayFusion",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.52213.9007199266276634.b700d40c-7f81-4364-92cc-930f0e1bad94.68191a93-2cbf-43b0-b76f-570618d38d3a",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.49836.9007199266276634.164c287d-6d41-4e9c-aff9-220ca873bd38.f60cdfcd-b030-47bd-b8c7-ac690c215f1e",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.1791.9007199266276634.227312ae-9f3e-4d8b-a17c-84316fc51547.355c9990-a2c8-419c-a62f-8b00c25a5358",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.11114.9007199266276634.7db861e3-e3bb-43f4-8eca-331de1aad61f.c8625e31-4f42-47ee-a9e5-558677a4694c",
-"w": 1366,
-"h": 768
-}
-]
-},
-{
 "i": "twinkle-tray",
 "n": "Twinkle Tray",
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "autohotkey",
-"n": "AutoHotkey",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.53801.14308665483973753.711323e8-97dc-4b61-9f37-477fbfecfc2b.e16e68d1-e3f6-4550-a1b7-d892a6dbb6d0",
-"w": 952,
-"h": 432
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.43076.14308665483973753.711323e8-97dc-4b61-9f37-477fbfecfc2b.65cef944-efbd-4de9-87b0-1c04525ff67c",
-"w": 958,
-"h": 436
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.44517.14308665483973753.711323e8-97dc-4b61-9f37-477fbfecfc2b.4bb86442-08c3-4b8d-b191-c0648ce8687f",
-"w": 1231,
-"h": 876
-}
-]
 },
 {
 "i": "power-automate",
@@ -23319,23 +22450,6 @@
 "rv": 5
 },
 {
-"i": "hyper-v",
-"n": "Hyper-V",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.45150.13785422114426147.8ae629f3-486d-4234-bd5a-ecd945b4dbee.496794eb-3e41-45f9-9c19-e3a93eec8641",
-"w": 1265,
-"h": 712
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.18283.13785422114426147.ddb50e39-a444-47c8-81e4-4c8695bd410e.0a850b8d-3444-4537-a0f1-9a1c59f0d470",
-"w": 700,
-"h": 300
-}
-]
-},
-{
 "i": "gnome-boxes",
 "n": "GNOME Boxes",
 "src": "snap",
@@ -23490,18 +22604,6 @@
 ]
 },
 {
-"i": "seer",
-"n": "Seer",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.24496.14373363828233836.f3e5a45f-263a-47b3-8d53-e80a0c81c84a.22ddf123-7ab8-4e7f-a5e6-0a692ceb9ad5",
-"w": 1381,
-"h": 727
-}
-]
-},
-{
 "i": "ulauncher",
 "n": "Ulauncher",
 "src": "site",
@@ -23536,18 +22638,6 @@
 ]
 },
 {
-"i": "visual-studio",
-"n": "Visual Studio",
-"src": "msstore",
-"shots": [
-{
-"u": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxj7kCzMIlSC20SNjaJf9GmGCN91f4gUPvV60cTiclNhSS3trsonBvoxBq5L2bRgQi8nwMqVmEiLTpjXjDO6riRY-&format=source",
-"w": 1057,
-"h": 821
-}
-]
-},
-{
 "i": "xcode",
 "n": "Xcode",
 "src": "site",
@@ -23568,33 +22658,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "jupyter",
-"n": "Jupyter",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.48459.14378209975473684.055b947f-e718-495b-9edb-99cd2b6b25bb.2f4ec1f2-ca6b-45f3-8e1d-40200807265e",
-"w": 1599,
-"h": 850
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.51130.14378209975473684.055b947f-e718-495b-9edb-99cd2b6b25bb.cb7baee7-c0e4-45a1-b520-e23a4dce2287",
-"w": 1599,
-"h": 792
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.15807.14378209975473684.055b947f-e718-495b-9edb-99cd2b6b25bb.ab672d3c-0dca-4514-b156-172377b9dea7",
-"w": 1599,
-"h": 805
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.48129.14378209975473684.055b947f-e718-495b-9edb-99cd2b6b25bb.d09dae83-379c-43f2-bcf6-d07a4ea5da71",
-"w": 1599,
-"h": 850
-}
-]
 },
 {
 "i": "windsurf",
@@ -23845,23 +22908,6 @@
 ]
 },
 {
-"i": "python",
-"n": "Python",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.12142.14338862930618722.f61330d7-a1e8-429f-84ab-be6596579412.a59ffa06-d41c-4bd3-bdfb-8543da1c5e62",
-"w": 1176,
-"h": 663
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.737.14338862930618722.f61330d7-a1e8-429f-84ab-be6596579412.4df4dabf-cce5-4b31-aee7-6432dfb23968",
-"w": 1310,
-"h": 759
-}
-]
-},
-{
 "i": "java-jdk",
 "n": "Java JDK",
 "src": "site",
@@ -23941,23 +22987,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "tabby",
-"n": "Tabby",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.64148.13878232174019553.b9330122-451f-4752-a2b8-a1a541af0b37.a65fbf4a-2c4a-470a-bba6-e5e4282891a6",
-"w": 1366,
-"h": 768
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.38900.13878232174019553.b9330122-451f-4752-a2b8-a1a541af0b37.6da21f21-fad3-4306-ac32-8fa1eaff413b",
-"w": 1366,
-"h": 768
-}
-]
 },
 {
 "i": "cmder",
@@ -24140,23 +23169,6 @@
 "rv": 5
 },
 {
-"i": "xenia",
-"n": "Xenia",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.6766.14535789018900745.43fd22b3-63d8-4253-9a5a-a795900bcf4e.f61ffde7-da97-4847-8590-4656f149b180",
-"w": 1426,
-"h": 746
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.54391.14535789018900745.43fd22b3-63d8-4253-9a5a-a795900bcf4e.e33cdc9f-d2e7-4386-a9a1-a9505b18f7ae",
-"w": 1426,
-"h": 746
-}
-]
-},
-{
 "i": "mesen",
 "n": "Mesen",
 "src": "site",
@@ -24265,55 +23277,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/a7/93/75a79310-c607-e8c5-0f9f-248e265ad0a1/app_screenshot_1320x2868_4_lessons__U00281_U0029.png/640x0w.jpg",
 "w": 640,
 "h": 1391
-}
-]
-},
-{
-"i": "hearthstone",
-"n": "Hearthstone",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.43686.14502680300120920.834a7fb0-f29d-4c11-9ffd-1cc3b1d3966b.d1e8b2ae-c67b-416a-be4b-86a859ce15b9",
-"w": 1917,
-"h": 1011
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.20159.14502680300120920.834a7fb0-f29d-4c11-9ffd-1cc3b1d3966b.f541911a-ffae-442b-89d8-a3da64371c3d",
-"w": 1917,
-"h": 1012
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.14764.14502680300120920.834a7fb0-f29d-4c11-9ffd-1cc3b1d3966b.f5ff6963-17a4-479b-93a6-d0a92ddac03d",
-"w": 1919,
-"h": 1012
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.26023.14502680300120920.834a7fb0-f29d-4c11-9ffd-1cc3b1d3966b.5839e611-3457-42c1-b620-af16c9d98ab3",
-"w": 1919,
-"h": 1012
-}
-]
-},
-{
-"i": "dota-2",
-"n": "Dota 2",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.10537.13510798886160871.47251ebd-1c28-455d-9079-75c7bef445bf.6c222b96-b95b-427c-aaa2-3cd42c327b7c",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.46779.13510798886160871.cd6dd649-0f1d-4098-a2c4-1bb7169bd96f.a76ef880-2b74-4f56-87ba-6649b723d136",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.57841.13510798886160871.fb942ffb-9b15-48a4-bf7c-e272919a1601.0c74f125-8fb0-471b-9535-80d85b60df85",
-"w": 720,
-"h": 1280
 }
 ]
 },
@@ -24494,33 +23457,6 @@
 ]
 },
 {
-"i": "steamgriddb",
-"n": "SteamGridDB",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.25271.14261784425970765.040f5118-3c0e-49ca-ac61-241c1ee1e042.04b4f62c-07a1-401f-aad6-56ae7abd53d7",
-"w": 769,
-"h": 825
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.21171.14261784425970765.040f5118-3c0e-49ca-ac61-241c1ee1e042.36a3fca7-fae7-4ba9-be7a-204cc0d243b7",
-"w": 776,
-"h": 829
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.39530.14261784425970765.040f5118-3c0e-49ca-ac61-241c1ee1e042.dca87367-8406-4a9d-b76f-d57f8f99767f",
-"w": 771,
-"h": 825
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.20697.14261784425970765.040f5118-3c0e-49ca-ac61-241c1ee1e042.21116aee-f709-4215-906b-07318ba47180",
-"w": 774,
-"h": 828
-}
-]
-},
-{
 "i": "mangohud",
 "n": "MangoHud",
 "src": "site",
@@ -24632,18 +23568,6 @@
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "dsx",
-"n": "DSX",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.38026.14245969067692038.93da6b32-478f-46e9-9a8b-87fb1d863bea.7e4b8a21-b556-426e-b61f-93416fdc2a97",
-"w": 1920,
-"h": 1080
-}
-]
 },
 {
 "i": "joytokey",
@@ -24819,33 +23743,6 @@
 "u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/8d/69/718d6931-9fa0-6e28-06a5-100ff354b9c0/8151cbb8-a078-4ecf-a841-d15f0c545d4a_EN_5.5_Go_offline_ios_mobile.jpg/640x0w.jpg",
 "w": 640,
 "h": 1136
-}
-]
-},
-{
-"i": "brilliant",
-"n": "Brilliant",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.13156.13567743701579199.51335487-30ae-4899-995f-356c3abdf434.ecbab6ff-b2e2-48e1-acdd-9be1d8453568",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.65149.13567743701579199.51335487-30ae-4899-995f-356c3abdf434.646934f6-e325-4e31-bbbd-d555ab8ba9e3",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.49376.13567743701579199.51335487-30ae-4899-995f-356c3abdf434.700c670e-7535-4597-982c-d9e8033852ef",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.18188.13567743701579199.51335487-30ae-4899-995f-356c3abdf434.5e4899d3-701e-4a0d-aba2-3e138e0dc844",
-"w": 1920,
-"h": 1080
 }
 ]
 },
@@ -25299,33 +24196,6 @@
 "wv": 2
 },
 {
-"i": "mathematica",
-"n": "Mathematica",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.16932.13510798883339787.dc1a3cec-2492-4415-b795-198a75757091.776f9d7e-8ebe-4ccf-a9a3-f4e5e1bc08cc",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.53838.13510798883339787.367b0472-d6ec-41fb-bbf2-7eaa5d005675.b19b1aca-d44e-487c-bf06-e2578b1cbd31",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.59777.13510798883339787.6def5f84-f557-4d7c-ac97-42c17f7bca70.aeb185a5-adf6-45c6-bb6d-7bbd370adc8e",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.1940.13510798883339787.0754c284-532c-43e8-958e-45187f41c063.3f973c9a-9584-4ab7-9b44-d30c66626c8a",
-"w": 768,
-"h": 1280
-}
-]
-},
-{
 "i": "skysafari",
 "n": "SkySafari",
 "src": "appstore",
@@ -25544,23 +24414,6 @@
 ]
 },
 {
-"i": "mimo",
-"n": "Mimo",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.210.14010631238898414.094822de-2c4a-4ab4-b8f0-45dbc60275d8.9d33d2a6-2200-4c05-abd6-4aaed07ab7ec",
-"w": 1920,
-"h": 1008
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.9573.14010631238898414.094822de-2c4a-4ab4-b8f0-45dbc60275d8.08bb9c82-86f4-4c96-b6e0-aac9407ea072",
-"w": 1920,
-"h": 1008
-}
-]
-},
-{
 "i": "exercism",
 "n": "Exercism",
 "src": "site",
@@ -25588,18 +24441,6 @@
 }
 ],
 "wv": 2
-},
-{
-"i": "step",
-"n": "Step",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.18738.14536241787590816.c232894e-d40c-4de9-8b18-cd6e15a7c414.44f17a8d-1a76-44ed-911d-378bcf7c8f24",
-"w": 1064,
-"h": 450
-}
-]
 },
 {
 "i": "complete-anatomy",
@@ -26233,33 +25074,6 @@
 ]
 },
 {
-"i": "tv-time",
-"n": "TV Time",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.5630.13510798886739291.8dd58e64-b2b3-40ca-b7c5-88b02e54d3ae.ad28be64-6f81-47f3-aff8-86d0de4ba119",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.23839.13510798886739291.0733d285-5307-4e6b-a181-a3b61d2472ad.0a057503-3061-4059-a3ca-34146123c7d9",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.4819.13510798886739291.1eee97dc-fbc1-4084-9dde-f7ad06d2bc65.dbed349a-754a-46ac-bc9e-a4f5336b745c",
-"w": 720,
-"h": 1280
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.41195.13510798886739291.3684e28a-a684-4318-9e2b-edf6e06a5d74.5bb4fe93-90bb-4df1-98c6-3e180ade62f1",
-"w": 720,
-"h": 1280
-}
-]
-},
-{
 "i": "justwatch",
 "n": "JustWatch",
 "src": "msstore",
@@ -26340,33 +25154,6 @@
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "backblaze-b2",
-"n": "Backblaze B2",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.46192.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.a3020864-37c4-4ee7-ae2a-75f59a6985e1",
-"w": 3000,
-"h": 1904
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.52814.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.8f61d93d-0aba-40ce-90d0-56670d0b3c87",
-"w": 3000,
-"h": 1904
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.33992.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.b981b6b0-6d4b-47d1-84de-a70a0a118cc4",
-"w": 3000,
-"h": 1904
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.20651.14339337269800620.ab22be2e-7627-49a5-bb02-22c1c0afb657.64c94d46-b42d-4bec-909a-1b447bd59d4a",
-"w": 3000,
-"h": 1904
-}
-]
 },
 {
 "i": "cloudflare-r2",
@@ -26575,33 +25362,6 @@
 "rv": 5
 },
 {
-"i": "piwigo",
-"n": "Piwigo",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.microsoft.com/image/apps.35983.13510798882888942.b2c632cf-df37-4b4d-ac0d-e7ad7889f824.b194308b-6e24-402c-a388-5742b5d33aeb",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.7889.13510798882888942.a94231c1-88c3-4efa-bdb8-9c6fa04e9688.7ba2e66a-abde-437a-a00b-5b0959e5c3dc",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.25412.13510798882888942.24c80919-89d0-4ec5-98e8-8733815e72e4.f94670a7-e8d0-48b2-a9b6-6fa2fd154c36",
-"w": 768,
-"h": 1280
-},
-{
-"u": "https://store-images.microsoft.com/image/apps.8824.13510798882888942.48675181-c7fc-48e9-8006-222e9fee07c7.fff17807-bb29-40fb-889a-360c49f4aa9e",
-"w": 768,
-"h": 1280
-}
-]
-},
-{
 "i": "pairdrop",
 "n": "PairDrop",
 "src": "appstore",
@@ -26798,23 +25558,6 @@
 "src": "site",
 "shots": [],
 "rv": 5
-},
-{
-"i": "xbox-app",
-"n": "Xbox",
-"src": "msstore",
-"shots": [
-{
-"u": "https://store-images.s-microsoft.com/image/apps.1756.13798539581762600.3133c3f5-e69e-435e-97e0-3bfe09e882f7.1d332231-dc77-4413-81da-5eafc588ddf4",
-"w": 1920,
-"h": 1080
-},
-{
-"u": "https://store-images.s-microsoft.com/image/apps.63050.13798539581762600.3133c3f5-e69e-435e-97e0-3bfe09e882f7.da377473-4897-4931-8f8a-e03c66f38562",
-"w": 1920,
-"h": 1080
-}
-]
 },
 {
 "i": "msi-afterburner",
