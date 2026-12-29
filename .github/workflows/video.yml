@@ -1,0 +1,70 @@
+name: Verificare clip YouTube
+
+# Verifică zilnic dacă clipul de pe prima pagină mai e public pe YouTube.
+# Dacă a fost șters sau făcut privat, secțiunea dispare de pe site; dacă revine, reapare.
+# La erori de rețea sau ale YouTube (5xx) nu se schimbă nimic.
+
+on:
+  schedule:
+    - cron: '37 5 * * *'   # zilnic, 07:37 ora României (iarna)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizare
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Întreabă YouTube
+        id: yt
+        run: |
+          ID=$(python3 -c "import json;print(json.load(open('data/video.json'))['id'])")
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' --retry 2 --max-time 20 \
+            "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D${ID}" || echo 000)
+          echo "clip $ID -> HTTP $CODE"
+          case "$CODE" in
+            200) echo "stare=true" >> "$GITHUB_OUTPUT" ;;
+            401|403|404) echo "stare=false" >> "$GITHUB_OUTPUT" ;;
+            *) echo "stare=" >> "$GITHUB_OUTPUT"; echo "Răspuns neclar, nu schimb nimic." ;;
+          esac
+
+      - name: Actualizează doar dacă starea s-a schimbat
+        if: steps.yt.outputs.stare != ''
+        id: sch
+        run: |
+          python3 - "${{ steps.yt.outputs.stare }}" <<'PY'
+          import json, sys
+          p = 'data/video.json'; d = json.load(open(p)); nou = sys.argv[1] == 'true'
+          if d.get('public') == nou:
+              print('Nicio schimbare.'); sys.exit(0)
+          d['public'] = nou; open(p, 'w').write(json.dumps(d, ensure_ascii=False) + '\n')
+          print('clip public:', nou)
+          PY
+          git diff --quiet -- data/video.json && echo "gata=0" >> "$GITHUB_OUTPUT" || echo "gata=1" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.sch.outputs.gata == '1'
+        with:
+          node-version: '22'
+
+      - name: Reconstruiește și publică
+        if: steps.sch.outputs.gata == '1'
+        run: |
+          npm ci --no-audit --no-fund
+          ADB_NOGEN=1 python3 tema/build.py
+          git config user.name "seotoolpro"
+          git config user.email "seotoolpro@users.noreply.github.com"
+          git add data/video.json cdn/ tema/dist/
+          git commit -m "Clip YouTube: $(python3 -c "import json;print('afișat' if json.load(open('data/video.json'))['public'] else 'ascuns (indisponibil)')")"
+          git push
+          for f in adb.js adb.css; do
+            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/cdn/$f" > /dev/null && echo "golit cache $f"
+          done

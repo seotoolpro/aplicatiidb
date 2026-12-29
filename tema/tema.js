@@ -154,8 +154,10 @@
     return '<section class="wrap sec"' + (id ? ' id="' + id + '"' : '') + '><div class="sh"><div><h2>' + title + '</h2>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>' + (more ? '<a href="' + more[1] + '">' + more[0] + ' →</a>' : '') + '</div>' + body + '</section>';
   }
   /* ---------- clip tutorial YouTube (fațadă: iframe-ul se încarcă doar la clic) ---------- */
-  var YT = { id: 'AYtbcM6p_tE', t: 'Cum găsești aplicații gratuite pe AplicatiiDB', d: '2:30', img: 'https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/video-tutorial.webp' };
+  var YTC = window.ADB_YT || {};   /* din data/video.json; verificat zilnic de .github/workflows/video.yml */
+  var YT = { id: YTC.id, t: 'Cum găsești aplicații gratuite pe AplicatiiDB', d: '2:30', img: 'https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/video-tutorial.webp' };
   function videoBlock() {
+    if (!YTC.public || !YTC.id) return '';
     var ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: 'Aplicații gratuite pentru calculator: cum găsești programul potrivit pe AplicatiiDB',
       description: 'Tutorial în română: căutare, categorii, filtre Windows/Mac/Linux, pagina aplicației, alternative gratuite la Photoshop și Office și unelte AI.',
       thumbnailUrl: [YT.img], uploadDate: '2026-12-29', duration: 'PT2M30S', embedUrl: 'https://www.youtube.com/embed/' + YT.id, contentUrl: 'https://www.youtube.com/watch?v=' + YT.id };

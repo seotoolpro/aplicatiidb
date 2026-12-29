@@ -24,7 +24,12 @@ def esb(src, loader):
                           input=src, capture_output=True, text=True, check=True).stdout
 
 # pachetul JS: rulează o singură dată chiar dacă se încarcă și sursa de rezervă
-bundle = esb('if(!window.__ADB){window.__ADB=1;\n' + data + '\n' + js + '\n}', 'js')
+# clipul YouTube de pe prima pagină (data/video.json, verificat zilnic de robot)
+import json
+try: yt = json.load(open(f'{R}/data/video.json'))
+except Exception: yt = {}
+yt = {'id': str(yt.get('id', '')), 'public': bool(yt.get('public'))}
+bundle = esb('if(!window.__ADB){window.__ADB=1;\nwindow.ADB_YT=' + json.dumps(yt) + ';\n' + data + '\n' + js + '\n}', 'js')
 open(f'{R}/cdn/adb.js', 'w').write(bundle)
 open(f'{R}/cdn/adb.css', 'w').write(esb(css, 'css'))
 
