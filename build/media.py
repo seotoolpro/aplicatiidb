@@ -204,6 +204,27 @@ def post_json(url, data):
     return None
 
 
+def ms_potrivit(a, p):
+    """Produsul din Microsoft Store e chiar aplicația noastră: același nume și, când îl știm, același dezvoltator."""
+    if nm(p.get('Title')) != nm(a['n']):
+        return False
+    pub = nm(p.get('PublisherName'))
+    if not pub:
+        return False
+    # dezvoltatorul trebuie să se potrivească cu editorul din winget sau cu domeniul site-ului oficial
+    semne = []
+    wg = a.get('wg') or ''
+    if '.' in wg and not re.match(r'^[A-Z0-9]{12,14}$', wg):
+        semne.append(nm(wg.split('.')[0]))
+    d = dom(a.get('s') or '')
+    if d:
+        semne.append(nm(re.sub(r'^(www|get|app|apps)\.', '', d).split('.')[0]))
+    semne = [x for x in semne if len(x) >= 3]
+    if not semne:
+        return False
+    return any(x[:5] in pub or pub[:5] in x for x in semne) or 'microsoft' in pub and any('microsoft' in x for x in semne)
+
+
 def src_msstore(a, F):
     if not re.search('[Ww]', a.get('o', '')):
         return None
@@ -213,11 +234,13 @@ def src_msstore(a, F):
         n0 = nm(a['n'])
         cand = [(nm(d.get('PackageName')), d.get('PackageIdentifier')) for d in ((j or {}).get('Data') or [])]
         cand = [c for c in cand if re.match(r'^[A-Z0-9]{12,14}$', c[1] or '')]
-        pid = next((p for t, p in cand if t == n0), None) or next(
-            (p for t, p in cand if t.startswith(n0) and len(t) - len(n0) <= 14), None)
+        # doar numele exact: „Fing” nu e „Finger Paint”, „Git” nu e „GitHub Copilot”
+        pid = next((p for t, p in cand if t == n0), None)
     if not pid:
         return None
     p = (get(MSE + 'products/%s?market=US&locale=en-US&deviceFamily=Windows.Desktop' % pid) or {}).get('Payload') or {}
+    if not ms_potrivit(a, p):
+        return None
     if p.get('PublisherName'):
         F.setdefault('msstore', {'dezvoltator': p.get('PublisherName'), 'descriere': (p.get('Description') or '')[:2000]})
     out = [{'u': im['Url'], 'w': im.get('Width'), 'h': im.get('Height')} for im in p.get('Images') or []
