@@ -100,7 +100,7 @@
   function aiUrl(i) { return HOME + 'ai/' + encodeURIComponent(i); }
   function altUrl(i) { return HOME + 'alternative/' + encodeURIComponent(i); }
   function listUrl(pag, cur, o) { var p = new URLSearchParams(), c = ''; for (var k in o || {}) if (o[k]) { if (k === 'cat') c = o[k]; else p.set(k, o[k]); } var s = p.toString(); return HOME + (c ? cur + '/' + encodeURIComponent(c) : pag) + (s ? '?' + s : ''); }
-  function exUrl(o) { return listUrl('p/exploreaza.html', 'categorie', o); }
+  function exUrl(o) { o = o || {}; if (!o.cat && (o.os === 'android' || o.os === 'iphone')) { var r = {}; for (var k in o) if (k !== 'os') r[k] = o[k]; return listUrl('aplicatii/' + o.os, '', r); } return listUrl('p/exploreaza.html', 'categorie', o); }
   function aiListUrl(o) { return listUrl('p/ai.html', 'categorie-ai', o); }
   function free(a) { return a.p !== 'p'; }
 
