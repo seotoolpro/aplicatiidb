@@ -153,6 +153,25 @@
   function sec(title, sub, more, body, id) {
     return '<section class="wrap sec"' + (id ? ' id="' + id + '"' : '') + '><div class="sh"><div><h2>' + title + '</h2>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>' + (more ? '<a href="' + more[1] + '">' + more[0] + ' →</a>' : '') + '</div>' + body + '</section>';
   }
+  /* ---------- clip tutorial YouTube (fațadă: iframe-ul se încarcă doar la clic) ---------- */
+  var YT = { id: 'AYtbcM6p_tE', t: 'Cum găsești aplicații gratuite pe AplicatiiDB', d: '2:30', img: 'https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/video-tutorial.webp' };
+  function videoBlock() {
+    var ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: 'Aplicații gratuite pentru calculator: cum găsești programul potrivit pe AplicatiiDB',
+      description: 'Tutorial în română: căutare, categorii, filtre Windows/Mac/Linux, pagina aplicației, alternative gratuite la Photoshop și Office și unelte AI.',
+      thumbnailUrl: [YT.img], uploadDate: '2026-12-29', duration: 'PT2M30S', embedUrl: 'https://www.youtube.com/embed/' + YT.id, contentUrl: 'https://www.youtube.com/watch?v=' + YT.id };
+    return '<section class="wrap sec"><div class="vid"><div class="vid-t"><span class="vid-k">▶ Tutorial video · ' + YT.d + '</span><h2>' + esc(YT.t) + '</h2>' +
+      '<ul><li>Cauți după ce vrei să faci, nu după nume</li><li>Filtre pentru Windows, Mac, Linux și doar gratuite</li><li>Alternative gratuite la programele scumpe</li></ul>' +
+      '<a class="btn s" href="https://www.youtube.com/watch?v=' + YT.id + '" target="_blank" rel="noopener">Deschide pe YouTube</a></div>' +
+      '<button class="vid-p" type="button" data-yt="' + YT.id + '" aria-label="Pornește clipul: ' + esc(YT.t) + '"><img src="' + YT.img + '" alt="" width="960" height="540" loading="lazy" decoding="async"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></i></button>' +
+      '</div><script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script></section>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.vid-p'); if (!b) return;
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0&modestbranding=1';
+    f.title = YT.t; f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture'; f.allowFullscreen = true;
+    b.replaceWith(f);
+  });
   function ownBlock(list, title) {
     return '<section class="wrap sec"><div class="own"><div class="sh"><div><h2>' + (title || ' Aplicațiile noastre pentru Mac') + '</h2><p>Gratuite, native, făcute în România de echipa SEO Tool Pro.</p></div><a href="https://www.seotoolpro.ro/#aplicatii" rel="noopener">Toate →</a></div><div class="own-g">' +
       list.map(function (o) { return '<a class="oc" href="' + o.u + '" rel="noopener"><b><i style="--t:' + tint(o.n) + '">' + esc(o.n.charAt(0)) + '</i>' + esc(o.n) + '</b><p>' + esc(o.d) + '</p></a>'; }).join('') + '</div></div></section>';
@@ -201,6 +220,7 @@
       '<div class="chips">' + chips.map(function (c) { return '<a class="chip" href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div>' +
       '<div class="stats"><span><b>' + D.apps.length + '</b> aplicații</span><span><b>' + nG + '</b> gratuite</span><span><b>' + D.ai.length + '</b> unelte AI</span><span>actualizat ' + esc(fmtDate(D.v)) + '</span></div></div></section>' +
       '<section class="wrap sec" style="margin-top:8px"><div class="cats">' + D.cats.map(function (c) { return '<a class="cat" style="--c:' + c[3] + '" href="' + exUrl({ cat: c[0] }) + '"><i>' + cIco(c[0]) + '</i><b>' + esc(c[1]) + '</b><small>' + plural(cnt[c[0]] || 0, 'aplicație', 'aplicații') + '</small></a>'; }).join('') + '</div></section>' +
+      videoBlock() +
       sec('🔥 Cele mai populare aplicații', 'Programele folosite de cei mai mulți oameni', ['Vezi toate', exUrl({})], grid(APPS.slice(0, 8), appCard, true)) +
       adHtml('home') +
       sec('✨ Unelte AI populare', 'Asistenți, imagini, video și voce, cu inteligență artificială', ['Toate uneltele AI', aiListUrl()], grid(D.ai.slice(0, 8), aiCard, true)) +
