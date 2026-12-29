@@ -14632,19 +14632,24 @@
 "src": "appstore",
 "shots": [
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/da/ad/29/daad29ee-f569-07c5-a76e-ce41e655a190/d35293a5-63c8-43eb-8f02-6d54871aedab_Screen_Shot_2021-06-24_at_3.01.15_PM.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/b4/0d/2eb40dd5-75e8-9108-f281-101354359366/bedb99b5-5a34-4985-a609-b2da85b1a6bb_menu.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/27/5f/1c/275f1c2d-7d05-f598-0d79-d3f43b419690/mzl.etkmwuko.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/50/c0/5750c083-85d4-4665-3138-2e6788a9217d/c1cae282-61bf-45eb-89ca-13c969c32b03_Waterfall.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/bc/93/bf/bc93bfb9-7020-f3da-e20e-c5ce8cf16cbe/68163a62-3979-4839-a1e1-b20107493da2_Screen_Shot_2021-06-18_at_11.28.06_AM.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/9c/16/359c162e-639d-73c1-cc2d-e482391a74af/e5ce89ff-de24-448c-868b-a0ce14f33914_Cabin.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
+},
+{
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/d2/e4/76d2e4ca-1553-2381-37aa-0ea9a8ce2997/0bdec464-514f-4f05-aa03-bf71c60493e9_Cabin-Burned.png/1280x0w.jpg",
+"w": 1280,
+"h": 800
 }
 ]
 },
