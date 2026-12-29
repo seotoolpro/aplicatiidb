@@ -7,6 +7,7 @@
  *   /alternative/<id>        alternative la o aplicație
  *   /categorie/<cat>         aplicațiile dintr-o categorie (filtrele rămân în ?os=…&pret=…)
  *   /categorie-ai/<cat>      uneltele AI dintr-o categorie
+ *   /aplicatii/android, /aplicatii/iphone   aplicațiile pentru telefon (filtrul de preț rămâne în ?pret=…)
  *   /sitemap-aplicatii.xml   toate adresele de mai sus
  *   /robots.txt
  * Restul site-ului trece neatins spre Blogger. Adresele vechi cu ?id= nu sunt redirecționate:
@@ -16,7 +17,7 @@
  */
 
 const SITE = "https://www.aplicatiidb.ro";
-const VER = "2"; // schimbă-l ca să golești cache-ul paginilor
+const VER = "3"; // schimbă-l ca să golești cache-ul paginilor
 const CDN = ["https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb", "https://fastly.jsdelivr.net/gh/seotoolpro/aplicatiidb"];
 const RAW = "https://raw.githubusercontent.com/seotoolpro/aplicatiidb";
 const OG_IMG = "https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/og.jpg";
@@ -38,7 +39,7 @@ Sitemap: ${SITE}/sitemap-aplicatii.xml
 
 const PRET = { g: "Gratuit", f: "Are variantă gratuită", p: "Plătit" };
 const OSN = { W: "Windows", m: "Mac", l: "Linux", a: "Android", i: "iPhone", w: "Web" };
-const OSK = { windows: "W", mac: "m", linux: "l" };
+const OSK = { windows: "W", mac: "m", linux: "l", android: "a", iphone: "i" };
 const PENTRU = { s: "Studenți și elevi", c: "Creatori de conținut", a: "Afaceri mici" };
 const GREL = { "player-video": ["media-center"], "media-center": ["player-video"], "player-audio": ["muzica"], muzica: ["player-audio"], "editor-foto": ["raw", "desen"], raw: ["editor-foto"], desen: ["editor-foto", "vectorial"], vectorial: ["desen", "ui-design"], "editor-text": ["editor-cod"], "editor-cod": ["editor-text", "ide"], captura: ["inregistrare"], inregistrare: ["captura"], "chat-echipe": ["video-call"], "video-call": ["chat-echipe"], descarcari: ["torrent", "descarcare-video"], torrent: ["descarcari"] };
 const SRC_OK = (m) => m && m.src !== "site" && m.src !== "og";
@@ -133,7 +134,7 @@ async function site(req, ctx, url) {
   if (p === "/robots.txt") return new Response(ROBOTS, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
   if (p === "/sitemap-aplicatii.xml") return sitemap(ctx);
 
-  const m = /^\/(aplicatie|ai|alternative|categorie|categorie-ai)\/([a-z0-9-]+)\/?$/.exec(p);
+  const m = /^\/(aplicatie|ai|alternative|categorie|categorie-ai)\/([a-z0-9-]+)\/?$/.exec(p) || /^\/(aplicatii)\/(android|iphone)\/?$/.exec(p);
   // restul paginilor vin din Blogger; linkurile vechi din articole devin adrese curate,
   // iar adresele vechi cu ?id= primesc canonica spre adresa curată
   if (!m) return curataPagina(await fetch(req), canonicaVeche(p, url.searchParams), p === "/p/aplicatie.html" && !url.searchParams.get("id"));
@@ -146,7 +147,7 @@ async function site(req, ctx, url) {
   if (hit) return hit;
 
   const d = await catalog(ctx);
-  const pag = await (tip === "aplicatie" ? paginaApp(d, id) : tip === "ai" ? paginaAi(d, id) : tip === "alternative" ? paginaAlt(d, id) : tip === "categorie" ? paginaCat(d, id, qs) : paginaAiCat(d, id, qs));
+  const pag = await (tip === "aplicatie" ? paginaApp(d, id) : tip === "ai" ? paginaAi(d, id) : tip === "alternative" ? paginaAlt(d, id) : tip === "categorie" ? paginaCat(d, id, qs) : tip === "aplicatii" ? paginaOs(d, id, qs) : paginaAiCat(d, id, qs));
 
   const baza = await fetch(SITE + pag.baza, { headers: { "User-Agent": UA, Accept: "text/html" } });
   if (!baza.ok) return baza;
@@ -188,6 +189,7 @@ function canonicaVeche(p, q) {
   if (p === "/p/alternative.html" && id && curat.test(id)) return "/alternative/" + id;
   if (p === "/p/ai.html" && id && curat.test(id)) return "/ai/" + id;
   if (p === "/p/exploreaza.html" && cat && curat.test(cat)) return "/categorie/" + cat;
+  if (p === "/p/exploreaza.html" && !cat && /^(android|iphone)$/.test(q.get("os") || "")) return "/aplicatii/" + q.get("os");
   if (p === "/p/ai.html" && cat && curat.test(cat)) return "/categorie-ai/" + cat;
   return null;
 }
@@ -196,7 +198,7 @@ function linkCurat(href) {
   if (!m) return null;
   const q = new URLSearchParams(m[2]), nou = canonicaVeche(m[1], q);
   if (!nou) return null;
-  q.delete("id"); q.delete("cat");
+  q.delete("id"); q.delete("cat"); if (nou.indexOf("/aplicatii/") === 0) q.delete("os");
   return nou + (q.toString() ? "?" + q : "") + (m[3] || "");
 }
 function curataPagina(r, canon, sablon) {
@@ -294,6 +296,19 @@ function paginaCat(d, id, q) {
       { "@context": "https://schema.org", "@type": "ItemList", name: t, numberOfItems: L.length, itemListElement: L.slice(0, 50).map((x, k) => ({ "@type": "ListItem", position: k + 1, name: x.n, url: SITE + "/aplicatie/" + x.i })) }] };
 }
 
+function paginaOs(d, id, q) {
+  const k = OSK[id], pret = /^(gratuite|open-source)$/.test(q.get("pret") || "") ? q.get("pret") : "";
+  const L = d.APPS.filter((a) => a.o.indexOf(k) > -1 && (!pret || (pret === "gratuite" ? free(a) : a.oss)));
+  const t = "Aplicații" + (pret === "gratuite" ? " gratuite" : pret === "open-source" ? " open-source" : "") + " pentru " + OSN[k];
+  const desc = t + ": " + plural(L.length, "aplicație", "aplicații") + " explicate în română, cu preț, platforme, alternative și link spre site-ul oficial.";
+  const qsT = "?os=" + id + (pret ? "&pret=" + pret : "");
+  const html = crumbsHtml([["Acasă", "/"], ["Aplicații", "/p/exploreaza.html"], [OSN[k]]]) +
+    "<h1>" + esc(t) + "</h1><p>" + esc(desc) + "</p><ol>" + L.map((a) => '<li><a href="/aplicatie/' + esc(a.i) + '">' + esc(a.n) + "</a> · " + PRET[a.p] + " · " + esc(a.d) + "</li>").join("") + "</ol>";
+  return { ok: true, baza: "/p/exploreaza.html", qs: qsT, canon: "/aplicatii/" + id, titlu: t, desc, html,
+    ld: [crumbsLd([["Acasă", "/"], ["Aplicații", "/p/exploreaza.html"], [OSN[k], "/aplicatii/" + id]]),
+      { "@context": "https://schema.org", "@type": "ItemList", name: t, numberOfItems: L.length, itemListElement: L.slice(0, 50).map((x, n) => ({ "@type": "ListItem", position: n + 1, name: x.n, url: SITE + "/aplicatie/" + x.i })) }] };
+}
+
 function paginaAiCat(d, id, q) {
   const c = d.AICAT[id];
   const rest = new URLSearchParams(q); rest.delete("cat");
@@ -322,6 +337,7 @@ async function sitemap(ctx) {
   for (const g in d.GRP) if (d.GRP[g].length >= 3) alt.push(...d.GRP[g].slice(0, 3));
   const linii = [
     u("/", "daily", "1.0"), u("/p/exploreaza.html", "daily", "0.9"), u("/p/ai.html", "daily", "0.9"), u("/p/alternative.html", "weekly", "0.8"),
+    u("/aplicatii/android", "weekly", "0.8"), u("/aplicatii/iphone", "weekly", "0.8"),
     ...d.D.cats.map((c) => u("/categorie/" + c[0], "weekly", "0.8")),
     ...d.D.aicats.map((c) => u("/categorie-ai/" + c[0], "weekly", "0.8")),
     ...d.APPS.map((a) => u("/aplicatie/" + a.i, "weekly", "0.7")),
