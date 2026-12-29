@@ -56,6 +56,8 @@ def match_new(n,os_,site):
     if (n,'fh') in BADID: fl=''
     if (n,'wg') in BADID: wi=''
     return br,fl,wi
+# pictograme proprii (cdn/icoane/) pentru aplicațiile doar de telefon, fără pictogramă pe Flathub
+ICONS={k:'https://cdn.jsdelivr.net/gh/seotoolpro/aplicatiidb@main/cdn/icoane/'+k+'.png' for k in ('testm','internetguard','az-screen-recorder')}
 rowsall=[]
 for f in rows('aplicatii.txt',11):
     if f[2]=='browsere': f[2]='internet'
@@ -83,6 +85,7 @@ for k,((i,n,c,g,p,x,br,fl,wi,site,d),cur) in enumerate(rowsall):
     pop=math.log10(an.get(br,0)+1)+math.log10(int(fh.get(fl,{}).get('installs_last_month') or 0)*12+1)*0.8
     pop+= (200-k)/40 if cur else 1.2
     a={'i':i,'n':n,'c':c,'g':g,'p':p,'o':o,'s':site,'d':d,'pop':round(pop,2)}
+    if i in ICONS: ic=ICONS[i]
     if ic: a['ic']=ic
     else: a['dm']=urlparse(site).netloc
     if br and br in casks:

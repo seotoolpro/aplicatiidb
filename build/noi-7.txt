@@ -1,0 +1,5 @@
+# Nume|cat|grup|pret|os|site|descriere   (os: W=Windows m=Mac l=Linux a=Android i=iPhone w=Web)
+# aplicațiile din clipul TikTok „Aplicații super tari pentru telefoane cu Android” (fără cele ilegale)
+TestM|utilitare|monitor|g|a|https://play.google.com/store/apps/details?id=com.testm.app|Testează ecranul, sunetul, camera, senzorii și conexiunile telefonului și îți dă un raport complet.
+InternetGuard|securitate|firewall|f|a|https://play.google.com/store/apps/details?id=eu.sheikhsoft.internetguard|Firewall fără root: alegi ce aplicații au voie pe internet, pe Wi-Fi sau pe date mobile.
+AZ Screen Recorder|video|inregistrare|f|ai|https://play.google.com/store/apps/details?id=com.hecorat.screenrecorder.free|Înregistrează ecranul telefonului cu sunet intern și cameră frontală, fără filigran și fără limită de timp.
