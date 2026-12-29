@@ -306,11 +306,9 @@
     localsend: ['pT2CawUFjGI', 108], fing: ['pT2CawUFjGI', 140]
   };
   var PLAY = '<svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg>';
-  var AVCSS = '.avid h2{margin-bottom:14px}.avid-p,.avid iframe{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;overflow:hidden;padding:0;cursor:pointer;background:#000}.avid-p img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s,filter .3s}.avid-p svg{position:absolute;left:50%;top:50%;width:68px;height:48px;transform:translate(-50%,-50%);filter:drop-shadow(0 4px 12px rgba(0,0,0,.35));transition:transform .2s}.avid-p:hover img{transform:scale(1.02);filter:brightness(.9)}.avid-p:hover svg{transform:translate(-50%,-50%) scale(1.08)}.avid-p:focus-visible{outline:3px solid var(--ac);outline-offset:3px}.avid-f{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;font-size:.9rem;color:var(--mu)}.avid-f .btn{flex:none}@media(max-width:600px){.avid-f{flex-direction:column;align-items:flex-start}}';
   function videoBox(a) {
     var v = VIDEO[a.i];
     if (!v) return '';
-    if (!document.getElementById('avid-css')) { var st = document.createElement('style'); st.id = 'avid-css'; st.textContent = AVCSS; document.head.appendChild(st); }
     return '<section class="box avid"><h2>Video: cum funcționează ' + esc(a.n) + '</h2>' +
       '<button class="avid-p" type="button" data-yt="' + v[0] + '" data-t="' + (v[1] || 0) + '" aria-label="Pornește clipul despre ' + esc(a.n) + '">' +
       '<img src="https://i.ytimg.com/vi/' + v[0] + '/hqdefault.jpg" alt="Clip video despre ' + esc(a.n) + '" loading="lazy" width="480" height="360">' + PLAY + '</button>' +

@@ -34,13 +34,13 @@ open(f'{R}/cdn/adb.js', 'w').write(bundle)
 open(f'{R}/cdn/adb.css', 'w').write(esb(css, 'css'))
 
 # CSS de bază în temă: variabile, fundal, antet, meniu, căutare (până la „butoane”)
-crit = esb(css[:css.index('/* butoane, etichete */')], 'css')
+crit = esb(css, 'css')  # tot CSS-ul stă în temă
 
 def headcdn(base):
     # versiune zilnică: browserul ia fișierele noi cel mult o dată pe zi
     return esb("""(function(){var d=new Date(),q='?d='+d.getUTCFullYear()+('0'+(d.getUTCMonth()+1)).slice(-2)+('0'+d.getUTCDate()).slice(-2)+'b',b=%s;window.__ADBQ=q;
 var l=document.createElement('link');l.rel='preload';l.as='script';l.href=b+'adb.js'+q;document.head.appendChild(l);
-document.write('<link rel="stylesheet" href="'+b+'adb.css'+q+'" onerror="this.onerror=null;this.href=this.href.replace(\\'//cdn.\\',\\'//fastly.\\')">');})();""" % ('"' + base + '"'), 'js')
+})();""" % ('"' + base + '"'), 'js')
 
 def loader(bases):
     return esb("""(function(){var B=%s,i=0,t,ok=0;
