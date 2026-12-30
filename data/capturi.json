@@ -5220,27 +5220,12 @@
 {
 "i": "ditto",
 "n": "Ditto",
-"src": "appstore",
+"src": "readme",
 "shots": [
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/dc/7c/a0dc7cf9-63f4-9c58-be05-aaf7ac874ad1/Ditto-shot-01-EN.png/640x0w.jpg",
-"w": 640,
-"h": 960
-},
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/ed/bd/72edbde7-222f-b8e9-2313-0021717c6146/Ditto-shot-02-EN.png/640x0w.jpg",
-"w": 640,
-"h": 960
-},
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/62/e3/e562e334-dae6-4845-9606-640c0d1dd3e3/Ditto-shot-03-EN.png/640x0w.jpg",
-"w": 640,
-"h": 960
-},
-{
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/c3/ea/50c3ea25-fadd-6ac7-7ff6-4e052e00b9fc/Ditto-shot-04-EN.png/640x0w.jpg",
-"w": 640,
-"h": 960
+"u": "shots/ditto-1.webp",
+"w": 916,
+"h": 788
 }
 ]
 },
