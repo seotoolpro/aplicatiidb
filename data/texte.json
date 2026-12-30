@@ -28612,5 +28612,46 @@
    "Utilizatorii versiunii gratuite pot citi doar prima propoziție a fiecărui sfat.",
    "Istoricul complet al testelor și eliminarea reclamelor necesită achiziția TestMe Plus."
   ]
+ },
+ "organic-maps": {
+  "despre": "Organic Maps este o aplicație gratuită și open source de navigație și hărți offline, dezvoltată de o comunitate independentă pe baza datelor furnizate de OpenStreetMap. Aceasta rezolvă problema dependenței de o conexiune continuă la internet în timpul deplasărilor și protejează intimitatea utilizatorilor, funcționând fără reclame, fără colectare de date personale și fără a necesita crearea unui cont. Aplicația oferă detalii geografice precise pentru călătorii, drumeții pe trasee montane, rute de ciclism sau deplasări cu mașina și transportul public.\n\nPentru a o folosi, utilizatorii descarcă hărțile țărilor sau regiunilor dorite direct în dispozitiv, având apoi acces complet la căutarea adreselor și a punctelor de interes fără semnal de date. Se pot planifica rute adaptate pentru condus, mers pe jos sau bicicletă, salva marcaje și importa sau exporta trasee în formate populare precum GPX sau KML. De asemenea, interfața permite vizualizarea reliefului în format tridimensional și accesarea articolelor Wikipedia offline asociate locurilor de pe hartă.",
+  "functii": [
+   "Planifică rute detaliate pentru condus, ciclism, mers pe jos și transport public.",
+   "Permite căutarea offline de adrese, categorii și detalii despre diverse locuri.",
+   "Afișează terenul tridimensional cu umbre de relief și curbe de nivel.",
+   "Importă și exportă marcaje și trasee în formate KML, KMZ sau GPX.",
+   "Include articole Wikipedia offline pentru obiectivele și locurile de pe hartă.",
+   "Oferă un editor integrat pentru adăugarea sau actualizarea datelor în OpenStreetMap."
+  ],
+  "pentru": "Organic Maps se potrivește călătorilor, bicicliștilor și pasionaților de drumeții care au nevoie de navigație precisă fără acces la internet. Este o alegere potrivită pentru oricine dorește o aplicație de hărți curată, fără reclame și fără urmărirea locației.",
+  "avantaje": [
+   "Funcționare completă offline, fără consum inutil de baterie.",
+   "Confidențialitate garantată, fără reclame, fără urmărire și fără cont.",
+   "Proiect open source gratuit, bazat pe datele detaliate OpenStreetMap."
+  ],
+  "dezavantaje": [
+   "Versiunea pentru desktop nu include încă toate funcțiile aplicațiilor mobile.",
+   "Imaginile din satelit și descărcarea inițială a hărților necesită conexiune la internet."
+  ]
+ },
+ "quick-cursor": {
+  "despre": "Quick Cursor este o aplicație din categoria utilitare, dezvoltată pentru telefoanele cu sistemul de operare Android. Aceasta vine în sprijinul utilizatorilor care întâmpină dificultăți în manevrarea dispozitivelor cu ecran mare. Problema principală pe care o rezolvă este accesibilitatea zonelor superioare ale ecranului, care sunt greu de atins atunci când folosești telefonul cu o singură mână. În loc să fie nevoie să folosești ambele mâini, aplicația simplifică interacțiunea cu interfața.\n\nModul de utilizare este simplu și practic. Utilizatorul glisează din marginea telefonului, acțiune care adaugă un cursor de mouse direct pe ecran. Cu ajutorul acestui cursor, se poate ajunge cu ușurință în colțurile de sus ale unui telefon mare, folosind un singur deget. Din punctul de vedere al costurilor, Quick Cursor oferă o variantă gratuită, alături de anumite funcții plătite. Aplicația nu este open source, fiind un utilitar dedicat exclusiv platformei Android.",
+  "functii": [
+   "Afișează un cursor de mouse pe ecranul dispozitivului.",
+   "Activează cursorul printr-o glisare de la marginea telefonului.",
+   "Permite atingerea colțurilor de sus ale ecranului cu un singur deget.",
+   "Facilitează utilizarea telefoanelor cu ecran mare cu o singură mână.",
+   "Oferă acces la o serie de funcții suplimentare plătite."
+  ],
+  "pentru": "Aplicația este potrivită pentru posesorii de telefoane Android cu ecrane mari. Se adresează celor care doresc să își controleze dispozitivul comod, folosind un singur deget.",
+  "avantaje": [
+   "Facilitează folosirea telefoanelor mari cu un singur deget.",
+   "Pune la dispoziție o variantă gratuită.",
+   "Se activează rapid prin glisare de la marginea ecranului."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pe sistemul de operare Android.",
+   "Unele funcții ale aplicației necesită plată."
+  ]
  }
 }
