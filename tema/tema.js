@@ -304,7 +304,8 @@
     malwarebytes: ['9bU5Ujczo3g'], adwcleaner: ['9bU5Ujczo3g'], 'have-i-been-pwned': ['XTcmWLLBZx4'],
     testm: ['pT2CawUFjGI', 15], internetguard: ['pT2CawUFjGI', 46], 'az-screen-recorder': ['pT2CawUFjGI', 79],
     localsend: ['pT2CawUFjGI', 108], fing: ['pT2CawUFjGI', 140],
-    unigetui: ['H-PyR9t4t5Q', 15], everything: ['H-PyR9t4t5Q', 37], powertoys: ['H-PyR9t4t5Q', 54], quicklook: ['H-PyR9t4t5Q', 77], wiztree: ['H-PyR9t4t5Q', 96]
+    unigetui: ['H-PyR9t4t5Q', 15], everything: ['H-PyR9t4t5Q', 37], powertoys: ['H-PyR9t4t5Q', 54], quicklook: ['H-PyR9t4t5Q', 77], wiztree: ['H-PyR9t4t5Q', 96],
+    rectangle: ['V8zAIm4TnIU', 15], maccy: ['V8zAIm4TnIU', 37], stats: ['V8zAIm4TnIU', 58], ice: ['V8zAIm4TnIU', 74], iina: ['V8zAIm4TnIU', 93]
   };
   var PLAY = '<svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg>';
   function videoBox(a) {
