@@ -5401,11 +5401,12 @@
   "avantaje": [
    "Este o aplicație gratuită.",
    "Îmbunătățește estetica barei de meniu.",
-   "Disponibilă prin Homebrew."
+   "Disponibilă prin Homebrew.",
+   "Este open source (cod public pe GitHub)."
   ],
   "dezavantaje": [
    "Disponibilă exclusiv pentru sistemele Mac.",
-   "Nu este un proiect open source."
+   "Unele funcții avansate cer macOS 14 Sonoma sau mai nou."
   ]
  },
  "appcleaner": {

@@ -9042,22 +9042,22 @@
 {
 "i": "ice",
 "n": "Ice",
-"src": "appstore",
+"src": "readme",
 "shots": [
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple6/v4/d9/45/f4/d945f403-6e67-963b-c782-24f2e8cd6956/mzl.hbbqwddq.jpg/1280x0w.jpg",
-"w": 1280,
-"h": 800
+"u": "shots/ice-2.webp",
+"w": 1600,
+"h": 972
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple4/v4/14/ae/f6/14aef606-6012-2cde-9372-de9e5d820d80/mzl.mwfzysmf.jpg/1280x0w.jpg",
-"w": 1280,
-"h": 800
+"u": "shots/ice-1.webp",
+"w": 1600,
+"h": 529
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple4/v4/6b/6d/83/6b6d838a-aa5e-b53f-9d53-f372e132a6c3/mzl.izdchayr.jpg/1280x0w.jpg",
-"w": 1280,
-"h": 800
+"u": "shots/ice-3.webp",
+"w": 1600,
+"h": 556
 }
 ]
 },
