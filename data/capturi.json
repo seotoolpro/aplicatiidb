@@ -15498,27 +15498,27 @@
 {
 "i": "wox",
 "n": "Wox",
-"src": "appstore",
+"src": "readme",
 "shots": [
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/56/60/f8/5660f863-c80b-ee00-a48d-5d7ae6ff5ad1/38b09048-703e-4728-a617-e2b7b26d8207_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-06-19_at_12.39.20.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/readme-widgets.webp",
+"w": 1680,
+"h": 789
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/90/e3/99/90e399fb-c431-5222-9bf1-fc8f1b6b01f7/13753fdd-8577-48ab-8ff9-f8df144088e9_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-06-19_at_12.40.11.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/readme-file-preview.webp",
+"w": 1120,
+"h": 797
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b5/b1/ea/b5b1eae6-75a7-d876-37b4-abb9f1b08c32/9d5f2d79-98ce-4747-855f-9157784e8d1d_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-06-19_at_12.40.15.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/interactive_shell.webp",
+"w": 1024,
+"h": 728
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/71/93/ca/7193caa7-6bb5-31c6-e518-9e26b6e6a120/0c462066-f63a-4309-b8d1-3e2e26c084b0_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-06-19_at_12.40.21.png/640x0w.jpg",
-"w": 640,
-"h": 1136
+"u": "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/readme-clipboard.webp",
+"w": 1024,
+"h": 764
 }
 ]
 },
@@ -16321,22 +16321,22 @@
 "src": "appstore",
 "shots": [
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/fd/83/53fd83c9-d40e-0049-d8af-2da2db06bf4c/IMG_8906__U00281_U0029.PNG/640x0w.jpg",
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/43/fa/6743fa82-102a-93df-5c9a-a683928fbe85/IMG_8906__U00281_U0029.PNG/640x0w.jpg",
 "w": 640,
 "h": 960
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/83/76/0c837604-2738-d214-cee2-30d57b78a0b2/IMG_8914__U00282_U0029.PNG/640x0w.jpg",
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/81/d1/5f81d147-a5f1-b707-6c86-6896f22952af/IMG_8914__U00282_U0029.PNG/640x0w.jpg",
 "w": 640,
 "h": 960
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/20/5b/f3205bba-c394-dba8-7371-12b66c361c2d/IMG_8913__U00282_U0029.PNG/640x0w.jpg",
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/c9/17/2fc91712-f17b-d618-7573-dc982380a29a/IMG_8913__U00282_U0029.PNG/640x0w.jpg",
 "w": 640,
 "h": 960
 },
 {
-"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/66/01/426601f7-47c9-b97d-8ff7-110c70a37f65/QuONE_4_IMG_8909__U00283_U0029.PNG/640x0w.jpg",
+"u": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/ed/b9/b4edb9f5-e609-0f78-1693-8c5476e0c168/QuONE_4_IMG_8909__U00283_U0029.PNG/640x0w.jpg",
 "w": 640,
 "h": 960
 }
