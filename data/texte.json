@@ -28655,5 +28655,381 @@
    "Este disponibilă exclusiv pe sistemul de operare Android.",
    "Unele funcții ale aplicației necesită plată."
   ]
+ },
+ "cherry-studio": {
+  "despre": "Cherry Studio este un client desktop complet dedicat conversațiilor cu modele de inteligență artificială, conceput pentru a reuni diferiți furnizori de tehnologie LLM. Aplicația rezolvă problema gestionării fragmentate a platformelor de chat prin unificarea accesului la multiple servicii din cloud și modele locale pe același calculator. Utilizatorii pot astfel interacționa cu asistenți digitali variați fără să schimbe mereu uneltele de lucru sau ferestrele din navigatorul web.\n\nProgramul rulează pe sistemele de operare Windows, Mac și Linux, punând la dispoziție o interfață unificată pentru dialog. Utilizatorii configurează furnizorii doriți, având posibilitatea de a conecta servicii populare precum ChatGPT, Claude, Mistral sau Gemini, alături de soluții locale gestionate prin Ollama. În plus, aplicația include capabilități RAG și acceptă o varietate mare de modele lingvistice, servind drept asistent practic pentru productivitate zilnică și sarcini legate de dezvoltare software.",
+  "functii": [
+   "Oferă compatibilitate directă cu furnizori precum ChatGPT, Claude și Gemini.",
+   "Permite rularea și gestionarea de modele locale prin intermediul Ollama.",
+   "Integrează funcționalități avansate bazate pe tehnologia RAG.",
+   "Centralizează conversațiile cu modele multiple într-o singură interfață desktop.",
+   "Funcționează nativ pe sistemele de operare Windows, Mac și Linux."
+  ],
+  "pentru": "Aplicația este potrivită pentru dezvoltatori și creatori de conținut care utilizează frecvent modele lingvistice diverse. Le este utilă celor care doresc să combine furnizorii cloud cu rularea modelelor locale.",
+  "avantaje": [
+   "Este complet gratuită și disponibilă sub licență open-source AGPL-3.0.",
+   "Oferă suport extins atât pentru servicii cloud, cât și locale.",
+   "Asigură compatibilitate pe Windows, Mac și Linux."
+  ],
+  "dezavantaje": []
+ },
+ "fightcade": {
+  "despre": "Fightcade este o platformă gratuită de meciuri online și emulare, creată special pentru pasionații de jocuri retro și titluri clasice arcade sau pentru console de acasă. Aplicația include emulatoare dedicate, precum versiunea FightcadeFBNeo bazată pe FBNeo, oferind utilizatorilor posibilitatea de a rula jocuri vechi direct pe sistemele moderne. Aceasta rezolvă problema latenței deranjante din jocurile online prin intermediul middleware-ului de rețea GGPO și al tehnologiei moderne de tip rollback P2P.\n\nPrin intermediul acestei soluții software, jucătorii se pot conecta rapid și pot concura împotriva altor persoane de pe internet cu un lag minim sesizabil. Fightcade funcționează ca un client de matchmaking complet și reprezintă succesorul vechiului client GGPO. Utilizatorii pot găsi cu ușurință parteneri de joc în timp real pentru titluri din categoria jocurilor de lupte sau a jocurilor arcade clasice pe diverse sisteme de operare.",
+  "functii": [
+   "Facilitează organizarea de meciuri online pentru jocuri retro și arcade.",
+   "Integrează emulatorul FightcadeFBNeo bazat pe cea mai recentă versiune FBNeo.",
+   "Utilizează tehnologia GGPO rollback P2P pentru reducerea latenței de rețea.",
+   "Suportă simularea diverselor sisteme arcade și console de jocuri de acasă.",
+   "Permite conectarea rapidă a jucătorilor pentru titluri din categoria jocurilor de lupte."
+  ],
+  "pentru": "Aplicația este potrivită pentru jucătorii pasionați de jocuri retro și arcade care doresc să joace online cu alți utilizatori. Este ideală pentru cei care caută meciuri de lupte cu latență redusă pe computere moderne.",
+  "avantaje": [
+   "Utilizare complet gratuită pe Windows, Mac și Linux.",
+   "Latență redusă datorită tehnologiei GGPO rollback P2P.",
+   "Pachet complet ce include emulatoare dedicate precum FightcadeFBNeo."
+  ],
+  "dezavantaje": [
+   "Software-ul are licență proprietară și nu este open source.",
+   "Nu oferă suport pentru platformele mobile precum Android sau iOS."
+  ]
+ },
+ "boxes": {
+  "despre": "Boxes este o aplicație utilitară gratuită și open source, dezvoltată de The GNOME Project pentru distribuțiile Linux. Programul rezolvă nevoia utilizatorilor de a rula alte sisteme de operare în siguranță, facilitând crearea și gestionarea simplă a mașinilor virtuale direct pe propriul calculator. Utilizatorii pot explora și testa diverse distribuții sau medii software fără riscul de a afecta stabilitatea sau fișierele sistemului gazdă.\n\nUtilizarea este simplă și comodă, permițând descărcarea sistemelor disponibile direct din interfață sau pornirea din imagini existente în doar câteva clicuri. Boxes poate instala automat sisteme precum Ubuntu, Fedora sau Microsoft Windows și oferă opțiuni clare pentru limitarea memoriei și a spațiului de stocare consumate. În plus, comunicarea cu mașina virtuală este fluidă datorită partajării clipboard-ului, configurării folderelor comune și transferului rapid de fișiere prin tragerea lor în fereastra aplicației.",
+  "functii": [
+   "Descarcă și instalează automat sisteme de operare precum Fedora, Ubuntu sau Windows.",
+   "Creează mașini virtuale din imagini de sistem în doar câteva clicuri.",
+   "Limitează resursele de memorie și stocare consumate de mașinile virtuale.",
+   "Salvează instantanee pentru a restaura mașina virtuală la o stare anterioară.",
+   "Redirecționează dispozitivele USB de pe mașina fizică în mașinile virtuale.",
+   "Partajează foldere, fișiere și conținutul din clipboard între sisteme."
+  ],
+  "pentru": "Boxes se potrivește utilizatorilor de Linux care doresc să testeze sau să utilizeze alte sisteme de operare într-un mod simplu și fără configurări complicate.",
+  "avantaje": [
+   "Instalare automată pentru sisteme populare precum Fedora, Ubuntu sau Windows.",
+   "Partajare facilă a fișierelor și a clipboard-ului între mașini.",
+   "Aplicație open source complet gratuită sub licență LGPL-2.1+."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pe sistemul de operare Linux.",
+   "Accelerarea 3D este oferită doar pentru o parte dintre sistemele de operare acceptate."
+  ]
+ },
+ "keepingyouawake": {
+  "despre": "KeepingYouAwake este o aplicație din categoria utilitarelor, concepută special pentru utilizatorii sistemului de operare Mac. Scopul său principal este de a împiedica intrarea automată a Mac-ului în modul de repaus în momentele în care ai nevoie ca ecranul sau procesele în desfășurare să rămână active. De multe ori, setările implicite ale sistemului pot întrerupe activitatea prin trecerea automată în sleep mode, lucru ce poate deveni deranjant în timpul prezentărilor, al descărcării de fișiere sau al altor activități continue.\n\nAplicația rezolvă această problemă într-un mod extrem de simplu și eficient. KeepingYouAwake rulează direct în bara de meniu a Mac-ului, fiind accesibilă oricând printr-o simplă pictogramă. De acolo poți gestiona direct starea sistemului pentru a preveni repausul automat al computerului. Ajunsă la versiunea 1.6.8, această aplicație este gratuită și oferă o modalitate rapidă de control, eliminând necesitatea de a modifica manual setările complexe ale sistemului.",
+  "functii": [
+   "Împiedică intrarea automată a sistemului Mac în modul de repaus.",
+   "Integrează o pictogramă simplă direct în bara de meniu.",
+   "Permite activarea și dezactivarea rapidă a stării de repaus.",
+   "Oferă o soluție gratuită din categoria utilitarelor pentru macOS.",
+   "Se poate instala rapid folosind pachetul disponibil prin Homebrew."
+  ],
+  "pentru": "KeepingYouAwake se potrivește utilizatorilor de Mac care au nevoie să mențină computerul activ fără întreruperi cauzate de modul de repaus. Este ideală pentru cei care doresc un control simplu direct din bara de meniu.",
+  "avantaje": [
+   "Este complet gratuită.",
+   "Acces facil direct din bara de meniu.",
+   "Împiedică eficient intrarea automată în modul de repaus."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pentru sistemul de operare Mac.",
+   "Nu oferă suport pentru alte sisteme de operare precum Windows."
+  ]
+ },
+ "retrodeck": {
+  "despre": "RetroDECK este o platformă integrată de emulare pentru jocuri retro, creată pentru sistemele moderne de operare Linux, inclusiv dispozitive portabile precum Steam Deck, calculatoare de birou sau configurații HTPC. Aplicația rezolvă problema configurării individuale a fiecărui emulator în parte, oferind un mediu complet de jocuri clasice gata de utilizare direct după instalare. Prin reunirea emulatoarelor, motoarelor de jocuri și a interfeței într-un singur pachet, utilizatorul scapă de procedurile complicate de configurare manuală și de modificarea sistemului de operare de bază.\n\nÎn linii mari, aplicația se instalează ca un pachet unitar din centrul de software și pune la dispoziție o structură clară de fișiere pentru organizarea jocurilor și a fișierelor BIOS. Navigarea, organizarea și lansarea titlurilor se fac simplu prin interfața ES-DE, optimizată pentru controlere. În plus, instrumentul intern RetroDECK Configurator permite administrarea ușoară a setărilor pentru fiecare componentă, iar integrarea cu Steam asigură sincronizarea automată a colecției și șabloane predefinite pentru butoane.",
+  "functii": [
+   "Oferă o interfață ES-DE prietenoasă cu controlerele pentru navigarea colecției de jocuri.",
+   "Include emulatoare preconfigurate precum RetroArch, MAME, Dolphin, PCSX2, PPSSPP și xemu.",
+   "Rulează nativ motoare de jocuri precum Solarus, OpenBOR, IkemenGO și UZDoom.",
+   "Integrează PortMaster pentru instalarea și gestionarea portărilor de jocuri pentru Linux.",
+   "Permite gestionarea componentelor, a stocării și a fișierelor BIOS prin RetroDECK Configurator.",
+   "Sincronizează jocurile cu biblioteca Steam prin instrumentul integrat Steam ROM Manager."
+  ],
+  "pentru": "Aplicația se potrivește pasionaților de jocuri clasice care folosesc Linux sau Steam Deck și doresc o soluție unitară, fără configurări complicate.",
+  "avantaje": [
+   "Funcționează imediat după instalare, fără a aduce modificări sistemului de operare.",
+   "Reunește multiple emulatoare și motoare de jocuri într-o singură aplicație.",
+   "Este complet gratuită și dezvoltată ca software open source sub licența GPL-3.0."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pe sistemele de operare Linux.",
+   "Funcția RetroENGINE este destinată doar utilizatorilor avansați și dezvoltatorilor."
+  ]
+ },
+ "keycastr": {
+  "despre": "KeyCastr este o aplicație din categoria utilitare, destinată utilizatorilor de sisteme Mac, care oferă o soluție simplă pentru vizualizarea activității de la tastatură. Aplicația are rolul de a afișa direct pe ecran tastele apăsate în timp real, facilitând urmărirea comenzilor introduse în timpul utilizării calculatorului. Această funcționalitate ajută la rezolvarea unei probleme comune în timpul explicațiilor vizuale, unde spectatorilor le este adesea greu să deducă combinațiile de taste folosite.\n\nÎn linii mari, utilitarul rulează pe ecran și evidențiază instantaneu fiecare tastă sau scurtătură acționată de utilizator. KeyCastr este extrem de util în cadrul prezentărilor live, cursurilor, tutorialelor și demonstrațiilor video realizate pe sistemul Mac, unde claritatea fiecărei acțiuni este esențială. Ajuns la versiunea 0.11.1, softul funcționează ca un vizualizator de taste eficient și direct, fără a necesita configurări complicate pentru a începe afișarea activității pe ecran.",
+  "functii": [
+   "Afișează tastele apăsate pe ecran în timp real.",
+   "Vizualizează activitatea tastaturii pentru demonstrații video pe Mac.",
+   "Ajută la ilustrarea scurtăturilor folosite în cadrul prezentărilor.",
+   "Rulează pe sistemul de operare Mac ca utilitar dedicat.",
+   "Permite utilizarea versiunii actuale 0.11.1 a aplicației."
+  ],
+  "pentru": "Aplicația se potrivește persoanelor care realizează prezentări și demonstrații video pe Mac. Este utilă celor care doresc să arate clar spectatorilor tastele apăsate în timp real.",
+  "avantaje": [
+   "Aplicația este complet gratuită.",
+   "Afișează tastele apăsate în timp real pe ecran.",
+   "Este foarte utilă pentru prezentări și demonstrații video."
+  ],
+  "dezavantaje": [
+   "Aplicația funcționează exclusiv pe sistemele Mac.",
+   "Nu este disponibilă pentru alte sisteme de operare."
+  ]
+ },
+ "itsycal": {
+  "despre": "Itsycal este o aplicație din categoria birou concepută special pentru utilizatorii sistemului de operare Mac, având rolul de calendar minimalist accesibil direct din bara de meniu. Aceasta rezolvă problema gestionării rapide a timpului la calculator, eliminând complet nevoia de a deschide ferestre mari pentru a verifica programul zilnic. Utilizatorii au astfel la îndemână o soluție compactă și practică pentru a consulta datele importante chiar în timpul activităților curente de birou.\n\nÎn utilizarea de zi cu zi, programul se integrează direct în bara de meniu din macOS și afișează rapid evenimentele programate pentru fiecare perioadă. Aplicația este complet gratuită și poate fi descărcată direct sau instalată prin intermediul managerului Homebrew, punând la dispoziție versiunea 0.29.0. Prin abordarea sa concentrată pe simplitate, acest calendar ajută la o organizare optimă a activităților zilnice fără a încărca ecranul de lucru.",
+  "functii": [
+   "Afișează un calendar minimalist direct în bara de meniu din macOS.",
+   "Oferă afișarea rapidă a evenimentelor programate de utilizator.",
+   "Permite consultarea facilă a datelor din categoria birou.",
+   "Suportă instalarea și actualizarea prin intermediul sistemului Homebrew.",
+   "Asigură funcționarea dedicată pe computerele cu sistem Mac."
+  ],
+  "pentru": "Aplicația se potrivește utilizatorilor de computere Mac care au nevoie de un calendar simplu și discret pentru birou. Este utilă pentru cei care doresc să consulte rapid evenimentele programate direct din bara de meniu.",
+  "avantaje": [
+   "Utilizare complet gratuită.",
+   "Integrare minimalistă în bara de meniu.",
+   "Posibilitate de instalare prin Homebrew."
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru sistemul de operare Mac.",
+   "Nu este un proiect open source."
+  ]
+ },
+ "granola": {
+  "despre": "Granola este o aplicație de birou creată pentru gestionarea și luarea notițelor în timpul ședințelor și apelurilor telefonice. Aceasta rezolvă problema pierderii concentrării în discuții aglomerate, transcriind automat conținutul audio și generând rezumate clare cu ajutorul inteligenței artificiale. Spre deosebire de alte soluții similare, aplicația nu adaugă roboți neplăcuți în cadrul apelurilor, oferind un spațiu curat de lucru pentru utilizator și echipa sa.\n\nPentru a folosi aplicația, utilizatorul începe înregistrarea direct sau prin sincronizarea cu Google Calendar pentru întâlnirile viitoare. Pe baza discuției, Granola creează automat o sinteză cu momentele cheie, deciziile stabilite și pașii de urmat. Notițele brute pot fi editate ușor, iar utilizatorii pot pune întrebări directe textului printr-o funcție de chat pentru a clarifica detalii sau pentru a redacta mesaje de urmărire înainte de a partaja rezultatul final.",
+  "functii": [
+   "Transcrie automat conținutul audio al ședințelor și al apelurilor telefonice.",
+   "Generează rezumate structurate cu momente importante, decizii și acțiuni de urmat.",
+   "Permite adresarea de întrebări notițelor printr-un sistem de chat integrat.",
+   "Se sincronizează direct cu Google Calendar pentru lansarea rapidă a notițelor.",
+   "Oferă opțiuni simple pentru editarea și partajarea rapidă a sintezelor obținute.",
+   "Include posibilitatea pornirii rapide a înregistrării direct din ecranul principal."
+  ],
+  "pentru": "Aplicația este potrivită pentru persoanele care participă la multe ședințe consecutive, precum fondatori, recrutori sau echipe de birou.",
+  "avantaje": [
+   "Nu adaugă roboți vizibili în timpul conferințelor audio sau video.",
+   "Permite clarificarea detaliilor prin conversații directe cu notițele salvate.",
+   "Se integrează ușor cu Google Calendar pentru organizarea întâlnirilor."
+  ],
+  "dezavantaje": [
+   "Codul sursă este proprietar și nu este deschis publicului.",
+   "Accesul complet la toate capacitățile implică funcții plătite."
+  ]
+ },
+ "macdown-3000": {
+  "despre": "MacDown 3000 este o aplicație de birou dedicată utilizatorilor de Mac, creată pentru redactarea rapidă și organizată a documentelor în format Markdown. Scrierea în acest format poate deveni incomodă atunci când nu aveți o modalitate directă de a vedea rezultatul final al textului compus, iar acest editor rezolvă problema respectivă printr-o structură clară și intuitivă. Programul pune la dispoziție un mediu de lucru simplu, orientat spre eficiență, unde utilizatorul poate redacta conținut curat, fără elemente inutile care să distragă atenția de la text.\n\nUtilizarea aplicației este la îndemâna oricărei persoane care lucrează cu fișiere text pe macOS. În timp ce tastați, MacDown 3000 generează o previzualizare live a formatării, astfel încât modificările de stil, titlurile și listele sunt vizibile instantaneu pe ecran. În plus, evidențierea automată a sintaxei vă ajută să urmăriți ușor structura documentului pe parcursul scrierii, facilitând corectarea oricăror greșeli direct din fereastra de editare. Aplicația este complet gratuită și reprezintă o soluție practică pentru gestionarea notițelor și documentelor personale.",
+  "functii": [
+   "Permite redactarea facilă a textelor utilizând formatul Markdown.",
+   "Oferă previzualizare live pentru a urmări rezultatul formatării în timp real.",
+   "Include evidențierea automată a sintaxei pentru o citire mai ușoară a textului.",
+   "Funcționează dedicat pe sistemul de operare Mac.",
+   "Se distribuie și se instalează direct prin pachet de tip DMG."
+  ],
+  "pentru": "MacDown 3000 este potrivită pentru utilizatorii de Mac care scriu notițe, articole sau documente de birou în Markdown. Se adresează celor care au nevoie de un editor simplu, cu afișare instantanee a modificărilor.",
+  "avantaje": [
+   "Aplicația este complet gratuită.",
+   "Previzualizarea live afișează modificările pe măsură ce tastați.",
+   "Evidențierea de sintaxă simplifică redactarea documentelor."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pe sistemul de operare Mac.",
+   "Nu este un proiect open-source."
+  ]
+ },
+ "wave-terminal": {
+  "despre": "Wave Terminal este un emulator modern de terminal conceput pentru mediul de dezvoltare software, fiind disponibil gratuit pentru sistemele de operare Windows, Mac și Linux. Aplicația oferă o alternativă avansată la terminalele clasice bazate exclusiv pe text, integrând o interfață grafică prietenoasă care facilitează navigarea și gestionarea fluxurilor de lucru. Aceasta rezolvă problema vizualizării dificile a datelor din linia de comandă, permițând utilizatorilor să lucreze într-un mediu mai intuitiv și mai bine organizat.\n\nÎn linii mari, aplicația permite rularea comenzilor obișnuite de terminal, adăugând funcționalități moderne precum previzualizarea integrată a fișierelor și asistență bazată pe inteligență artificială. Versiunea curentă 0.14.5 aduce un plus de eficiență procesului de dezvoltare, ajutând utilizatorii să proceseze informațiile mai ușor. Software-ul se adresează tuturor celor care caută un emulator actualizat și simplu de utilizat în activitățile zilnice de programare.",
+  "functii": [
+   "Oferă un emulator modern de terminal cu interfață grafică.",
+   "Permite previzualizarea fișierelor direct în cadrul aplicației.",
+   "Integrează asistență bazată pe inteligență artificială.",
+   "Funcționează pe sistemele de operare Windows, Mac și Linux.",
+   "Permite instalarea pe sistemele Mac prin intermediul pachetului Homebrew."
+  ],
+  "pentru": "Aplicația se potrivește dezvoltatorilor software care au nevoie de un emulator de terminal modern pe Windows, Mac sau Linux. Este ideală pentru cei care doresc o interfață grafică cu previzualizare de fișiere și asistență AI.",
+  "avantaje": [
+   "Aplicația este disponibilă gratuit.",
+   "Include interfață grafică și previzualizare de fișiere.",
+   "Oferă asistență integrată bazată pe AI."
+  ],
+  "dezavantaje": [
+   "Proiectul nu este open source."
+  ]
+ },
+ "anythingllm": {
+  "despre": "AnythingLLM este o aplicație completă destinată domeniului de dezvoltare, concepută special pentru rularea modelelor AI locale direct pe propriul calculator. Această soluție rezolvă problema confidențialității datelor și a securității informațiilor personale, oferind utilizatorilor posibilitatea de a purta conversații private cu propriile documente. Software-ul elimină complet necesitatea trimiterii fișierelor sau a mesajelor către servicii externe din cloud, păstrând toate datele stocate și procesate în siguranță pe dispozitiv.\n\nÎn linii mari, aplicația se folosește pe sistemele de operare desktop suportate, oferind o interfață intuitivă pentru gestionarea modelelor de inteligență artificială. Utilizatorii trebuie doar să instaleze aplicația pe calculator, să adauge documentele dorite și să înceapă imediat sesiunile de chat privat. Cu versiunea 1.21.0, această soluție software asigură un mediu de lucru eficient și stabil, fiind potrivită pentru toți cei care doresc să utilizeze tehnologii moderne fără a compromite confidențialitatea datelor.",
+  "functii": [
+   "Permite rularea modelelor de inteligență artificială direct pe calculatorul local.",
+   "Oferă un sistem securizat de chat privat cu propriile documente.",
+   "Suportă instalarea pe sistemele de operare Windows, Mac și Linux.",
+   "Funcționează ca o aplicație completă pentru proiecte de dezvoltare.",
+   "Asigură păstrarea confidențialității datelor prin procesarea locală a informațiilor."
+  ],
+  "pentru": "AnythingLLM se potrivește dezvoltatorilor și utilizatorilor care au nevoie să lucreze cu modele AI locale. Este ideală pentru cei care doresc să poarte conversații private cu propriile documente direct pe calculator.",
+  "avantaje": [
+   "Aplicația este complet gratuită.",
+   "Este disponibilă pe Windows, Mac și Linux.",
+   "Asigură sesiuni de chat privat cu documentele personale."
+  ],
+  "dezavantaje": [
+   "Codul sursă nu este open source.",
+   "Nu este disponibilă pentru platformele mobile precum Android sau iOS."
+  ]
+ },
+ "microsoft-azure-storage-explorer": {
+  "despre": "Microsoft Azure Storage Explorer este o aplicație grafică dedicată utilizatorilor care doresc să acceseze și să administreze datele salvate în mediul cloud. Dezvoltat de compania Microsoft, acest program rezolvă problema gestionării resurselor de stocare din conturile Microsoft Azure, punând la dispoziție o interfață vizuală simplă și intuitivă. Cu ajutorul acestei aplicații, cei interesați pot inspecta, vizualiza și organiza datele stocate în infrastructura din cloud, direct de pe propriul calculator.\n\nPentru a utiliza acest instrument, utilizatorul instalează aplicația pe sistemul preferat și realizează conectarea la conturile sale de Microsoft Azure. Odată realizată conectarea, utilizatorul beneficiază de acces pentru a explora resursele disponibile și pentru a gestiona componentele de stocare din platforma de cloud computing. Aplicația este gratuită și rulează pe sistemele Windows, Mac și Linux, oferind un mod clar de lucru pentru administrarea resurselor din cloud.",
+  "functii": [
+   "Conectează utilizatorii direct la conturile lor de stocare din Microsoft Azure.",
+   "Permite explorarea vizuală a resurselor de stocare din cloud.",
+   "Oferă instrumente grafice pentru gestionarea resurselor din conturile Azure.",
+   "Funcționează pe sistemele de operare Windows, Mac și Linux.",
+   "Interacționează cu infrastructura platformei de cloud computing Microsoft Azure."
+  ],
+  "pentru": "Aplicația se adresează celor care lucrează cu servicii de stocare în Microsoft Azure și doresc să le gestioneze facil. Este potrivită pentru utilizatorii care preferă o interfață vizuală pe Windows, Mac sau Linux.",
+  "avantaje": [
+   "Este disponibilă gratuit.",
+   "Rulează pe Windows, Mac și Linux.",
+   "Oferă o interfață grafică pentru administrarea resurselor de stocare."
+  ],
+  "dezavantaje": [
+   "Nu este un produs open source.",
+   "Nu oferă suport pentru platformele mobile."
+  ]
+ },
+ "draw-things": {
+  "despre": "Draw Things este o aplicație gratuită din categoria foto și video, dezvoltată special pentru dispozitivele Apple, cum ar fi sistemele Mac, iPhone și iPad. Aceasta rezolvă problema dependenței de o conexiune la internet sau de abonamente lunare pentru generarea de conținut vizual cu inteligență artificială. Aplicația permite rularea modelelor precum Stable Diffusion direct pe dispozitivul dumneavoastră, garantând confidențialitatea totală a datelor, deoarece textele introduse și imaginile generate rămân salvate în siguranță pe stocarea locală.\n\nAplicația este optimizată pentru a oferi performanțe ridicate pe cipuri Apple Silicon M1, M2 și M3, fără reclame sau limite de jetoane. În linii mari, utilizatorii introduc cerințe textuale sau schițe pentru a genera imagini ori materiale video. Procesul permite importarea modelelor personalizate din comunitate, antrenarea locală LoRA și editarea precisă prin funcții precum inpainting, outpainting, editarea poziției și o pânză infinită de lucru.",
+  "functii": [
+   "Generează imagini și conținut video offline direct pe dispozitivul Apple.",
+   "Oferă suport pentru conversia schițelor sau textului în imagini de calitate.",
+   "Permite antrenarea locală LoRA și suport complet pentru tehnologia ControlNet.",
+   "Include instrumente avansate de editare precum inpainting, outpainting și pânză infinită.",
+   "Permite importul facil de modele de difuzie și LoRA din comunitate.",
+   "Suportă modele avansate precum SDXL, FLUX.1, Wan 2.2 și Qwen Image."
+  ],
+  "pentru": "Aplicația este potrivită pentru artiști, designeri, creatori de conținut și pasionați de inteligență artificială. Se adresează utilizatorilor de dispozitive Apple care își doresc un instrument de creare privat și gratuit.",
+  "avantaje": [
+   "Funcționează 100% offline și păstrează datele private pe dispozitiv.",
+   "Nu conține reclame și nu impune limite pentru generarea locală.",
+   "Este optimizată pentru performanță ridicată pe procesoare Apple Silicon."
+  ],
+  "dezavantaje": [
+   "Este disponibilă doar pe dispozitivele Mac, iPhone și iPad.",
+   "Aplicația nu este disponibilă sub o licență open source."
+  ]
+ },
+ "nvidia-geforce-now": {
+  "despre": "NVIDIA GeForce NOW este o platformă de cloud gaming dezvoltată de NVIDIA Corporation, care permite utilizatorilor să ruleze jocuri PC deținute direct pe diverse dispozitive. Aplicația rezolvă problema cerințelor hardware ridicate ale jocurilor moderne, transformând laptopurile, sistemele desktop, dispozitivele Mac, precum și telefoanele sau tabletele cu Android și iPhone sau iPad în calculatoare capabile să le execute la distanță. Prin intermediul tehnologiei de streaming video, conținutul este rulat pe serverele companiei și transmis direct pe ecranul utilizatorului.\n\nPentru a folosi serviciul, utilizatorii se conectează la magazinele digitale de jocuri pe care le folosesc deja, cum ar fi Steam, Blizzard Battle.net sau Uplay, unde pot accesa propria bibliotecă de titluri. Aplicația oferă o interfață simplă și acces la un calculator virtual unde jocurile sunt lansate de la distanță. În acest fel, sesiunile de joc pot fi continuate pe mai multe dispozitive compatibile, fără a necesita spațiu local mare de stocare.",
+  "functii": [
+   "Transmite prin streaming jocurile deținute pe platformele digitale compatibile.",
+   "Conectează conturile din magazine precum Steam, Blizzard Battle.net și Uplay.",
+   "Permite rularea jocurilor PC pe dispozitive Windows, Mac, Android și iOS.",
+   "Oferă acces la un calculator virtual pentru lansarea jocurilor de la distanță.",
+   "Pune la dispoziție un maus și o tastatură virtuală în aplicația SHIELD."
+  ],
+  "pentru": "Aplicația se potrivește pasionaților de jocuri PC care doresc să își acceseze propria bibliotecă de pe diverse dispozitive, fără a depinde de specificațiile hardware ale acestora.",
+  "avantaje": [
+   "Permite accesul la jocurile deja cumpărate pe platformele digitale.",
+   "Funcționează pe o gamă variată de sisteme de operare și dispozitive.",
+   "Are disponibilă o variantă gratuită de utilizare."
+  ],
+  "dezavantaje": [
+   "Anumite opțiuni și funcții sunt oferite exclusiv în abonamentul plătit.",
+   "Tastatura virtuală din aplicația SHIELD este limitată la limba engleză US."
+  ]
+ },
+ "goverlay": {
+  "despre": "Goverlay este o aplicație gratuită și open-source destinată utilizatorilor sistemului de operare Linux, fiind creată de dezvoltatorul Benjamim Gois și distribuită sub licența GPL-3.0. Aceasta rezolvă problema configurării complexe a instrumentelor folosite în jocuri, oferind o interfață grafică simplă și intuitivă. În loc să fie necesară editarea manuală a fișierelor de configurare, software-ul îți permite să ajustezi toate opțiunile dorite rapid, prin doar câteva clicuri simple.\n\nCu ajutorul aplicației Goverlay, jucătorii pe Linux pot configura facil instrumente precum MangoHud, vkBasalt, OptiScaler și Lossless Scaling. Prin intermediul acestui panou de control, pot fi gestionate suprapunerile pentru monitorizarea performanței în timp real, îmbunătățirile vizuale și tehnologiile de upscaling DLSS sau FSR, alături de opțiunile pentru generarea cadrelor. În acest mod, pasionații de jocuri își pot optimiza sistemele pentru a obține o experiență de joc mai bună.",
+  "functii": [
+   "Oferă o interfață grafică pentru configurarea facilă a instrumentului MangoHud.",
+   "Permite ajustarea simplă a setărilor pentru afișarea performanței în jocuri.",
+   "Facilitează configurarea instrumentului vkBasalt pentru îmbunătățiri vizuale.",
+   "Ajustează opțiunile pentru tehnologiile de upscaling DLSS și FSR.",
+   "Permite configurarea instrumentelor OptiScaler și Lossless Scaling.",
+   "Setează opțiunile necesare pentru funcția de generare a cadrelor."
+  ],
+  "pentru": "Goverlay se potrivește jucătorilor de pe Linux care doresc să își configureze rapid și ușor instrumentele de monitorizare și optimizare a jocurilor. Este ideală pentru cei care preferă o interfață grafică intuitivă în locul editării manuale a fișierelor.",
+  "avantaje": [
+   "Interfață grafică intuitivă care simplifică configurarea din câteva clicuri.",
+   "Este o aplicație complet gratuită și open-source distribuită sub licența GPL-3.0.",
+   "Centralizează configurarea mai multor instrumente populare de gaming într-un singur loc."
+  ],
+  "dezavantaje": [
+   "Este disponibilă doar pentru sistemul de operare Linux.",
+   "Depinde de prezența și compatibilitatea instrumentelor terțe pe care le configurează."
+  ]
+ },
+ "zed-attack-proxy": {
+  "despre": "Zed Attack Proxy este un instrument de securitate conceput pentru detectarea vulnerabilităților și testarea securității aplicațiilor web. Aplicația rezolvă problema identificării punctelor slabe dintr-un site sau o aplicație web, oferind utilizatorilor posibilitatea de a analiza în detaliu riscurile de securitate. Aceasta este disponibilă pentru sistemele de operare Windows, Mac și Linux, fiind oferită gratuit sub o licență Apache.\n\nModul de utilizare variază în funcție de nevoile fiecărui proiect. Atunci când este folosită ca server proxy, aplicația permite interceptarea și manipularea întregului trafic care trece prin ea, inclusiv a traficului criptat de tip HTTPS. În plus, Zed Attack Proxy poate funcționa și în modul daemon, situație în care poate fi controlată de la distanță prin intermediul unei interfețe API bazate pe arhitectura REST. Această flexibilitate facilitează integrarea sa în diferite fluxuri de lucru pentru verificarea securității.",
+  "functii": [
+   "Detectează vulnerabilitățile existente în cadrul aplicațiilor web.",
+   "Permite testarea dinamică a securității aplicațiilor.",
+   "Interceptează și manipulează traficul care trece prin serverul proxy.",
+   "Analizează traficul web criptat prin protocoale de tip HTTPS.",
+   "Rulează în modul daemon pentru o funcționare automatizată.",
+   "Oferă posibilitatea de control prin intermediul unei interfețe API REST."
+  ],
+  "pentru": "Aplicația se potrivește utilizatorilor care doresc să evalueze și să testeze securitatea aplicațiilor web. Este utilă pentru cei care au nevoie de un instrument de scanare a vulnerabilităților pe Windows, Mac sau Linux.",
+  "avantaje": [
+   "Este o aplicație gratuită distribuită sub licență Apache.",
+   "Suportă interceptarea și manipularea traficului criptat HTTPS.",
+   "Poate fi controlată prin API REST în modul daemon."
+  ],
+  "dezavantaje": []
+ },
+ "apostrophe": {
+  "despre": "Apostrophe este un editor de text bazat pe limbajul Markdown, conceput special pentru utilizatorii mediului desktop GNOME. Aplicația oferă un spațiu de lucru minimalist și elegant, creat pentru a elimina distragerile în timpul procesului de scriere. Aceasta este o soluție open source gratuită, ideală pentru cei care doresc să se concentreze exclusiv pe conținutul documentelor lor, beneficiind de o interfață curată și intuitivă.\n\nUtilizarea aplicației este simplă, utilizatorul putând scrie textul în format Markdown în timp ce vizualizează rezultatul final printr-o funcție de previzualizare în timp real. Apostrophe include opțiuni pentru teme vizuale precum dark, light sau sepia, adaptându-se preferințelor de lectură ale fiecăruia. În plus, aplicația integrează instrumente esențiale pentru redactare, cum ar fi verificarea ortografică și statistici detaliate despre document. La finalizarea textului, utilizatorii pot exporta fișierele într-o varietate de formate, inclusiv PDF, Word, LibreOffice, LaTeX sau prezentări HTML, asigurând astfel o flexibilitate ridicată în gestionarea și partajarea documentelor create.",
+  "functii": [
+   "Interfață minimalistă creată pentru a evita distragerile în timpul scrierii.",
+   "Previzualizare în timp real a textului scris în format Markdown.",
+   "Suport pentru teme vizuale dark, light și sepia.",
+   "Instrumente integrate pentru verificarea ortografică și statistici de text.",
+   "Exportarea documentelor în formate precum PDF, Word, LaTeX sau HTML."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de Linux care caută un editor de text simplu și eficient pentru mediul GNOME.",
+  "avantaje": [
+   "Interfață curată și fără distrageri",
+   "Compatibilitate cu multiple formate de export",
+   "Aplicație complet gratuită și open source"
+  ],
+  "dezavantaje": [
+   "Disponibilă exclusiv pentru sistemele de operare Linux"
+  ]
+ },
+ "charles": {
+  "despre": "Charles este o aplicație de tip proxy HTTP, monitor de rețea și Reverse Proxy, dezvoltată de XK72. Aplicația este concepută pentru a ajuta dezvoltatorii să analizeze și să depaneze traficul web și mobil dintre propriul dispozitiv și internet. Charles permite vizualizarea detaliată a tuturor cererilor și răspunsurilor HTTP și HTTPS, inclusiv a antetelor care conțin date despre cookie-uri și memoria cache.\n\nPentru versiunea de mobil, aplicația creează un VPN local pe dispozitivul iOS, direcționând traficul fără a trimite date către un server la distanță, menținând informațiile private. Utilizatorii pot porni înregistrarea în fundal în timp ce testează o aplicație sau un site, iar ulterior pot inspecta datele direct pe telefon sau pot transfera sesiunile înregistrate pe un calculator pentru o analiză mai detaliată. În plus, instrumentul permite modificarea cererilor și măsurarea performanței rețelei.",
+  "functii": [
+   "Monitorizează și înregistrează traficul HTTP și HTTPS în fundal.",
+   "Permite vizualizarea antetelor, cookie-urilor și informațiilor de stocare cache.",
+   "Oferă funcție de SSL Proxying pentru citirea cererilor criptate în text clar.",
+   "Evidențiază sintaxa pentru corpul cererilor și răspunsurilor de tip text.",
+   "Permite blocarea cererilor către gazde specificate și falsificarea adreselor DNS.",
+   "Facilitează transferul sesiunilor înregistrate pe iOS către un calculator."
+  ],
+  "pentru": "Aplicația este potrivită pentru dezvoltatorii web și de aplicații mobile care au nevoie să depaneze problemele de rețea.",
+  "avantaje": [
+   "Este disponibilă pe desktop pentru Windows, Mac și Linux, având și versiune iOS.",
+   "Păstrează datele private pe mobil folosind un VPN local fără servere la distanță.",
+   "Oferă posibilitatea de a inspecta și modifica cererile și răspunsurile din rețea."
+  ],
+  "dezavantaje": [
+   "Aplicația este un produs cu plată și nu este open-source.",
+   "Versiunea pentru iOS este contra cost, având prețul de 8.99 dolari."
+  ]
+ },
+ "osu": {
+  "despre": "osu! este un joc de ritm comunitar extrem de popular, creat inițial de dezvoltatorul australian Dean Herbert și lansat pentru prima dată pentru Windows în septembrie 2007. Aplicația este concepută pentru a testa reflexele rapide și acuratețea jucătorilor direct pe ritmul melodiilor preferate. Modul de joc principal implică țintirea, apăsarea și menținerea unor cercuri pe ecran la momentul potrivit, funcționând excelent atât cu mouse-ul sau tastatura, cât și prin intermediul ecranelor tactile de pe dispozitivele mobile.\n\nPe lângă modul de joc original inspirat din seria Osu! Tatakae! Ouendan, titlul oferă alte trei moduri oficiale adăugate ulterior. Nivelurile din joc, cunoscute sub numele de beatmaps, sunt create și încărcate direct de către comunitate prin intermediul unui editor integrat în aplicație. Cu zeci de milioane de utilizatori înregistrați la nivel global, jocul are o legătură strânsă cu cultura japoneză și muzica anime, iar comunitatea organizează în mod regulat turnee de competiție între jucători.",
+  "functii": [
+   "Oferă un mod principal bazat pe țintirea și apăsarea cercurilor pe muzică.",
+   "Include un editor integrat pentru crearea și încărcarea de niveluri numite beatmaps.",
+   "Pune la dispoziție patru moduri oficiale de joc cu reguli diferite.",
+   "Suportă controlul prin tastatură, mouse sau prin intermediul ecranelor tactile.",
+   "Permite participarea la turnee frecvente organizate în cadrul comunității globale."
+  ],
+  "pentru": "Aplicația se potrivește pasionaților de jocuri muzicale și de ritm care doresc să își testeze reflexele. Este potrivită și pentru jucătorii interesați să își creeze propriile hărți muzicale.",
+  "avantaje": [
+   "Este disponibil gratuit pe platformele desktop și mobile.",
+   "Permite crearea de niveluri proprii prin editorul inclus.",
+   "Oferă acces la o comunitate mare și turnee organizate."
+  ],
+  "dezavantaje": []
  }
 }
