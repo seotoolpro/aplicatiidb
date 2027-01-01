@@ -29089,5 +29089,25 @@
    "Suport multiplatformă pentru Windows, Mac și Linux"
   ],
   "dezavantaje": []
+ },
+ "mac-mouse-fix": {
+  "despre": "Mac Mouse Fix este o aplicație din categoria utilitarelor, creată special pentru utilizatorii de computere Mac care folosesc mouși obișnuiți, proveniți de la diverși producători terți. Adesea, perifericele clasice nu se integrează la fel de bine cu acest sistem de operare. Utilitarul rezolvă această problemă și îmbunătățește modul de interacțiune, oferind o derulare lină pe ecran, alături de posibilitatea de a folosi gesturi personalizate direct cu ajutorul mouse-ului.\n\nAplicația a ajuns la versiunea 3.1.0 și poate fi instalată ușor, fiind distribuită inclusiv prin intermediul managerului de pachete Homebrew. Utilizatorii au la dispoziție o variantă gratuită pentru nevoile de bază, dar există și funcții plătite pentru capabilități extinse. Odată configurată pe Mac, aplicația transformă comportamentul mouse-ului obișnuit, permițând asocierea unor gesturi utile și asigurând o navigare mult mai cursivă și plăcută pe parcursul întregii zile.",
+  "functii": [
+   "Adaugă derulare lină pentru mouși obișnuiți pe computerele Mac.",
+   "Activează gesturi personalizate pentru utilizarea moușilor terți pe Mac.",
+   "Oferă o variantă gratuită ce permite utilizarea funcțiilor esențiale.",
+   "Include funcții plătite pentru opțiuni avansate de personalizare.",
+   "Permite instalarea facilă pe Mac prin intermediul pachetului Homebrew."
+  ],
+  "pentru": "Aplicația este potrivită pentru utilizatorii de computere Mac care folosesc mouși obișnuiți de la producători terți. Se adresează celor care doresc derulare lină și gesturi personalizate în utilizarea zilnică.",
+  "avantaje": [
+   "Permite derularea lină pe mouși terți.",
+   "Oferă suport pentru gesturi personalizate pe Mac.",
+   "Include o variantă gratuită pentru utilizare de bază."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pe sistemul de operare Mac.",
+   "Accesul complet la toate capabilitățile necesită funcții plătite."
+  ]
  }
 }
