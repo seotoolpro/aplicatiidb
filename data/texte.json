@@ -29031,5 +29031,63 @@
    "Oferă acces la o comunitate mare și turnee organizate."
   ],
   "dezavantaje": []
+ },
+ "applite": {
+  "despre": "Applite este un instrument gratuit încadrat în categoria utilitarelor, creat special pentru utilizatorii sistemului de operare Mac. Această aplicație oferă o interfață grafică simplă și prietenoasă pentru sistemul Homebrew, aducând o modalitate vizuală modernă de administrare a software-ului pe macOS. Proiectul elimină definitiv necesitatea utilizării liniilor de comandă complicate, făcând întregul proces de gestionare mult mai accesibil și mai intuitiv pentru oricine.\n\nAplicația rezolvă problema complexității managerului de pachete prin centralizarea funcțiilor esențiale într-o interfață curată și ușor de navigat. Prin intermediul său, poți să cauți rapid aplicații noi, să le instalezi pe calculator și să efectuezi actualizări periodice pentru programele existente. Ajunsă la versiunea 1.4.2, Applite transformă interacțiunea cu Homebrew într-o experiență confortabilă, oferind o soluție eficientă și practică pentru organizarea zilnică a aplicațiilor pe Mac.",
+  "functii": [
+   "Căutarea rapidă a aplicațiilor disponibile prin intermediul sistemului Homebrew.",
+   "Instalarea simplă a programelor noi direct din interfața grafică.",
+   "Actualizarea aplicațiilor existente pe macOS la cele mai recente versiuni.",
+   "Furnizarea unei interfețe grafice prietenoase pentru gestionarea pachetelor software.",
+   "Administrarea eficientă a programelor fără utilizarea comenzilor din terminal."
+  ],
+  "pentru": "Applite se potrivește utilizatorilor de Mac care doresc să folosească sistemul Homebrew printr-o interfață vizuală simplă. Este ideală pentru cei care preferă să caute, să instaleze și să actualizeze aplicații fără să lucreze în terminal.",
+  "avantaje": [
+   "Aplicația este gratuită.",
+   "Oferă o interfață grafică simplă și ușor de utilizat.",
+   "Simplifică procesul de instalare și actualizare a aplicațiilor pe Mac."
+  ],
+  "dezavantaje": [
+   "Este disponibilă exclusiv pentru sistemul de operare Mac.",
+   "Nu este un software open-source."
+  ]
+ },
+ "aldente": {
+  "despre": "AlDente este o aplicație din categoria utilitarelor creată special pentru calculatoarele Mac, având ca scop principal protejarea sănătății bateriei pe termen lung. Multe computere portabile tind să rămână încărcate la capacitate maximă atunci când sunt conectate în mod continuu la o sursă de alimentare, lucru ce poate grăbi degradarea acumulatorului în timp. AlDente rezolvă această dificultate tehnică prin oferirea posibilității de a limita procentul maxim până la care se realizează încărcarea.\n\nAplicația funcționează ca un instrument practic și discret, fiind accesibilă direct din bara de meniu a sistemului Mac. Prin configurarea facilă a unei limite maxime de încărcare, utilizatorii pot gestiona eficient modul în care bateria își păstrează proprietățile de-a lungul timpului. Utilitarul a ajuns la versiunea 1.40.3 și oferă o variantă gratuită pentru funcțiile de bază, precum și opțiuni suplimentare plătite.",
+  "functii": [
+   "Limitează procentul maxim de încărcare al bateriei pe Mac.",
+   "Rulează ca utilitar accesibil direct din bara de meniu.",
+   "Protejează sănătatea bateriei dispozitivului pe termen lung.",
+   "Pune la dispoziție o variantă gratuită de utilizare.",
+   "Permite accesul la caracteristici suplimentare în versiunea plătită."
+  ],
+  "pentru": "AlDente se adresează utilizatorilor de Mac care doresc să prelungească durata de viață a bateriei. Este util celor care își folosesc laptopul conectat frecvent la sursa de curent.",
+  "avantaje": [
+   "Se integrează direct în bara de meniu a sistemului Mac.",
+   "Ajută la protejarea sănătății bateriei pe termen lung.",
+   "Oferă o versiune gratuită pentru utilizare."
+  ],
+  "dezavantaje": [
+   "Este disponibil exclusiv pentru sistemele de operare Mac.",
+   "Anumite funcții sunt accesibile doar în varianta plătită."
+  ]
+ },
+ "neovide": {
+  "despre": "Neovide este o interfață grafică avansată și rapidă pentru Neovim, fiind concepută ca un client modern fără complicații, dezvoltat în limbajul Rust. Aplicația rezolvă problema interfețelor de editare rigide sau lente prin integrarea randării accelerate hardware. Utilizând puterea de procesare oferită de GPU și biblioteca grafică Skia, Neovide oferă un mediu de lucru fluid și rapid, optimizat pentru activități din domeniul dezvoltării software.\n\nDin punct de vedere al utilizării, Neovide funcționează ca o interfață grafică completă pentru Neovim, aducând multiple îmbunătățiri vizuale peste funcțiile existente. Aceasta oferă un cursor animat, derulare fluidă a textului, ferestre animate și ferestre plutitoare cu efect de estompare. În plus, aplicația include suport pentru afișarea emoticoanelor și este distribuită ca proiect open-source sub licența MIT. Neovide este disponibilă gratuit pentru sistemele de operare Windows, Mac și Linux, ajungând la versiunea 0.17.7.",
+  "functii": [
+   "Utilizează randare accelerată hardware prin GPU și biblioteca Skia.",
+   "Afișează un cursor animat în timpul editării de text.",
+   "Asigură o derulare fluidă a conținutului în ferestre.",
+   "Include animații vizuale pentru ferestrele din interfață.",
+   "Oferă ferestre plutitoare cu efect de estompare.",
+   "Suportă afișarea emoticoanelor în cadrul interfeței."
+  ],
+  "pentru": "Aplicația se adresează dezvoltatorilor și utilizatorilor Neovim care își doresc o interfață grafică rapidă, cu animații fluide și randare accelerată hardware.",
+  "avantaje": [
+   "Randare accelerată hardware prin intermediul GPU și Skia",
+   "Licență open-source MIT și distribuție complet gratuită",
+   "Suport multiplatformă pentru Windows, Mac și Linux"
+  ],
+  "dezavantaje": []
  }
 }
