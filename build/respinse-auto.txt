@@ -60,3 +60,61 @@ Grandstream Wave|pagină dispărută
 Microsoft Lens|aplicație retrasă de Microsoft
 Grasshopper|aplicație închisă de Google
 Sora
+Helium|browser obscur cu notorietate redusă
+LACT|utilitar de nișă pentru reglarea plăcilor video pe Linux
+Hidamari|utilitar obscur de nișă pentru fundaluri video
+MacPacker|manager de arhive obscur fără notorietate
+Unsloth Desktop|instrument de nișă pentru reglarea modelelor AI
+ISO Image Writer|utilitar generic de sistem cu funcționalitate de bază
+Tinycast|lansator obscur fără notorietate
+magpie|utilitar de nișă pentru agenți AI
+TablePro|client de baze de date obscur, fără notorietate
+supacode|utilitar de nișă pentru agenți AI
+Mocktail|proiect neoficial de nișă
+Superwhisper|utilitar de nișă fără notorietate largă
+Devin Desktop|utilitar pentru agenți AI cu acces restrâns
+Mole|utilitar obscur de curățare
+SolidCraft|program CAD obscur, fără notorietate
+Contacts|aplicație de sistem GNOME cu nume generic
+MiddleClick|mic utilitar de sistem de nișă
+VoiceInk|proiect indie recent de nișă, fără notorietate largă
+Bootqt|utilitar obscur pentru crearea de stick-uri bootabile
+Secretive|utilitar tehnic de nișă pentru chei SSH
+Ultimate Media Downloader|proiect obscur pe GitHub, simplu wrapper peste yt-dlp
+Quadra|proiect neoficial obscur pentru Roblox pe Linux
+XClicker|utilitar minor de autoclicker pentru Linux, fără notorietate
+Connections|aplicație de sistem GNOME cu nume generic
+Osaurus|utilitar tehnic de nișă pentru rulat LLM-uri pe Apple Silicon
+Ignition|utilitar de nișă pentru Linux
+Übersicht|utilitar de nișă pentru personalizarea desktopului prin scripturi
+Speech Note|aplicație de nișă pentru Linux
+4KTUBE|aplicație obscură
+Space Cadet Pinball|port al unui joc individual
+Markdown Preview|utilitar minor de previzualizare
+Rex|utilitar de nișă pentru terminal
+AgentsView|utilitar de nișă pentru agenți AI
+Conductor|unealtă de nișă pentru dezvoltare AI
+OpenSuperWhisper|proiect de nișă fără notorietate
+Tencent Meeting|serviciu dedicat pieței din China
+Desktop Plus|proiect de nișă fără notorietate
+Rosalie's Mupen GUI|emulator de nișă cu notorietate redusă
+macshot|utilitar obscur fără notorietate
+Authenticator|aplicație de sistem cu nume generic și utilizare restrânsă
+Feishu|serviciu dedicat pieței din China
+Fluxer|aplicație obscură fără notorietate
+Syntax Highlight|extensie pentru vizualizarea rapidă QuickLook
+Trayscale|utilitar neoficial de nișă
+UnnaturalScrollWheels|utilitar minor de nișă
+Red|wrapper neoficial de nișă
+Baidu NetDisk|serviciu de stocare dedicat pieței din China
+OmniWM|utilitar de nișă pentru gestionarea ferestrelor pe Mac
+OpenUsage|utilitar de nișă pentru monitorizarea consumului de tokeni AI
+PhotoCraft|aplicație obscură fără notorietate
+USB Imager|unealtă de nișă pentru scrierea multiplă de stickuri USB
+waywallen|utilitar obscur de sistem pentru Linux
+Eden|proiect nou și obscur fără recunoaștere largă
+WiVRn server|componentă de server VR de nișă extremă
+Cua Driver|driver și utilitar de automatizare pentru agenți AI
+WhatCable|utilitar minor de bară de meniu pentru diagnostic cabluri
+KCalc|calculator generic de sistem integrat în KDE
+Legacy Launcher|lansator terț asociat cu versiuni piratate de jocuri

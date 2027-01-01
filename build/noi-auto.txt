@@ -31,3 +31,27 @@ Tunnelblick|internet|vpn|g|m|https://www.tunnelblick.net/|Client gratuit și ope
 Portal for Teams|comunicare|chat-echipe|g|l|https://github.com/IsmaelMartinez/teams-for-linux|Client neoficial Microsoft Teams pentru Linux cu suport pentru chat și apeluri video.
 Linear|birou|proiecte|f|m|https://linear.app/|Platformă modernă pentru urmărirea sarcinilor și a problemelor în echipele de dezvoltare.
 coconutBattery|utilitare|baterie|f|m|https://www.coconut-flavour.com/coconutbattery/|Aplicație pentru monitorizarea stării și a duratei de viață a bateriei dispozitivelor Apple.
+# 2027-01
+AlDente|utilitare|baterie|f|m|https://apphousekitchen.com/|Limitează nivelul maxim de încărcare a bateriei pe Mac pentru a-i proteja sănătatea în timp.
+Fightcade|jocuri|emulatoare|g|Wml|https://www.fightcade.com|Platformă de meciuri online și emulare pentru jocuri clasice arcade și titluri retro de lupte.
+KeepingYouAwake|utilitare|sistem|g|m|https://keepingyouawake.app/|Împiedică intrarea automată a Mac-ului în modul de repaus printr-o simplă pictogramă în bara de meniu.
+Applite|utilitare|instalare|g|m|https://applite.app/|Interfață grafică simplă pentru căutarea, instalarea și actualizarea aplicațiilor prin Homebrew pe macOS.
+Boxes|utilitare|virtualizare|g|l|https://useboxes.org|Aplicație simplă pentru crearea și gestionarea mașinilor virtuale pe distribuțiile Linux.
+KeyCastr|utilitare|ecran|g|m|https://github.com/keycastr/keycastr|Afișează pe ecran tastele apăsate în timp real, fiind util pentru prezentări și demonstrații video pe Mac.
+RetroDECK|jocuri|emulatoare|g|l|https://retrodeck.net|Platformă integrată de emulare pentru jocuri retro, optimizată pentru Linux și Steam Deck.
+Mac Mouse Fix|utilitare|periferice|f|m|https://macmousefix.com/|Adaugă derulare lină și gesturi personalizate pentru mouși obișnuiți pe computerele Mac.
+Itsycal|birou|calendar|g|m|https://www.mowglii.com/itsycal/|Calendar minimalist pentru bara de meniu din macOS, cu afișarea rapidă a evenimentelor programate.
+Cherry Studio|dezvoltare|ai-local|g|Wml|https://www.cherry-ai.com/|Client desktop complet pentru conversații cu inteligență artificială, compatibil cu multiple modele locale și cloud.
+AnythingLLM|dezvoltare|ai-local|g|Wml|https://anythingllm.com/|Aplicație completă pentru rularea modelelor AI locale și chat privat cu documente.
+Granola|birou|notite|f|Wm|https://www.granola.ai/|Aplicație de notițe pentru ședințe, care transcrie audio și generează rezumate cu ajutorul AI.
+MacDown 3000|birou|markdown|g|m|https://macdown.app/|Editor Markdown simplu și open-source pentru macOS, cu previzualizare live și evidențiere de sintaxă.
+Wave Terminal|dezvoltare|terminal|g|Wml|https://www.waveterm.dev/|Emulator modern de terminal cu interfață grafică, previzualizare de fișiere și asistență AI.
+Microsoft Azure Storage Explorer|cloud|stocare|g|Wml|https://azure.microsoft.com/en-us/features/storage-explorer/|Aplicație grafică pentru conectarea, explorarea și gestionarea resurselor de stocare din conturile Microsoft Azure.
+NVIDIA GeForce NOW|jocuri|cloud-gaming|f|Wmai|https://www.nvidia.com/en-us/geforce-now/download/|Platformă de cloud gaming care permite rularea la distanță a jocurilor PC deținute pe aproape orice dispozitiv.
+Draw Things|foto|ai-foto|g|mi|https://drawthings.ai/|Aplicație gratuită pentru generarea locală de imagini cu modele Stable Diffusion pe dispozitive Apple.
+Zed Attack Proxy|securitate|pentest|g|Wml|https://www.zaproxy.org/|Scaner de securitate open-source pentru detectarea vulnerabilităților și testarea securității aplicațiilor web.
+Charles|dezvoltare|unelte-dev|p|Wml|https://www.charlesproxy.com/|Proxy HTTP și monitor de rețea pentru dezvoltatori, util la depanarea și testarea traficului web și mobil.
+osu!|jocuri|jocuri-pc|g|Wmlai|https://osu.ppy.sh|Joc ritmic comunitar extrem de popular, bazat pe acuratețe și reflexe rapide pe ritmul muzicii.
+Goverlay|jocuri|gaming-tools|g|l|https://github.com/benjamimgois/goverlay|Aplicație pentru Linux destinată configurării ușoare a instrumentelor de monitorizare a performanței în jocuri.
+Neovide|dezvoltare|editor-cod|g|Wml|https://github.com/neovide/neovide|Interfață grafică rapidă pentru Neovim, cu animații fluide și randare accelerată hardware.
+Apostrophe|birou|markdown|g|l|https://apps.gnome.org/Apostrophe/|Editor de Markdown simplu și elegant, creat special pentru mediul desktop GNOME.
