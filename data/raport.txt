@@ -1,4 +1,4 @@
-Aplicații: 1436 (verificate acum 111, în 1072 s)
+Aplicații: 1436 (verificate acum 111, în 1070 s)
   flathub      405  (28.2%)
   wikipedia    138  (9.6%)
   appstore     450  (31.3%)
